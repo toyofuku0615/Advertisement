@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:57:42Z",
+  "generatedAt": "2026-12-23T07:19:07Z",
   "providerStatus": {
     "status": "disabled",
     "provider": "none",
     "model": "",
     "message": "新しい話題のAI解説は未生成です。保存済み解説と、見出しからの手がかりを利用できます。",
-    "checkedAt": "2026-12-22T19:57:42Z"
+    "checkedAt": "2026-12-23T07:19:07Z"
   },
   "explanations": [
     {
@@ -6845,7 +6845,7 @@
     },
     {
       "topicId": "topic-0d889b1426d798e07c07a705",
-      "inputHash": "c17d16df0efa59becbd4b7f30c7bf8e8ce93c601f6fe2050d881368132a3d1db",
+      "inputHash": "78799e8a3c698058d735b0d14c85dfc1fe4c14b34459ce9bc3c48c7b8b2a223e",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -6897,6 +6897,42 @@
           "observedAt": "2026-12-21T06:10:00Z",
           "fetchedAt": "2026-12-21T07:17:33Z",
           "observationId": "d822d8b471bfa6597cf4fcf2"
+        },
+        {
+          "id": "obs-da40ecaf5f5182a1d8338d17",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "paul atreides",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "da40ecaf5f5182a1d8338d17"
+        },
+        {
+          "id": "news-da40ecaf5f5182a1d8338d17-0",
+          "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+          "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "da40ecaf5f5182a1d8338d17"
+        },
+        {
+          "id": "news-da40ecaf5f5182a1d8338d17-1",
+          "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times",
+          "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "da40ecaf5f5182a1d8338d17"
+        },
+        {
+          "id": "news-da40ecaf5f5182a1d8338d17-2",
+          "url": "https://www.wboc.com/features/the_m_report/movie-review---dune-part-three/article_c9f51157-2d6c-47c8-b8e1-3a594845595b.html",
+          "title": "Movie Review - Dune: Part Three",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "da40ecaf5f5182a1d8338d17"
         }
       ]
     },
@@ -8244,6 +8280,36 @@
           "observedAt": "2026-12-10T03:30:00Z",
           "fetchedAt": "2026-12-10T04:11:28Z",
           "observationId": "4a84e0bdec1d0e00e51f333a"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-119c25a71fa8d68a4367724e",
+      "inputHash": "613359381a8fed9c530c0b14625aa807e38bc651c7d5ea0356b816e2ebe9d095",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-19374fac1c7bd0c1486ccf85",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "ios 脆弱 性",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "19374fac1c7bd0c1486ccf85"
         }
       ]
     },
@@ -11161,63 +11227,6 @@
       ]
     },
     {
-      "topicId": "topic-185fb568131b9ae81a72d2a4",
-      "inputHash": "b9fe02393c5a2c8d2faaf0ffaa9e2cc2e3ea6f6f65f61a999339b1f680adbb21",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-1d9cbcb6df8bb41e75958191",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "長野 久義",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1d9cbcb6df8bb41e75958191"
-        },
-        {
-          "id": "news-1d9cbcb6df8bb41e75958191-0",
-          "url": "https://news.yahoo.co.jp/articles/96bf380e1302c7364369812bc1872980c49ed566",
-          "title": "長野久義氏 FAの人的補償に思い「僕はカープで凄くいい経験、良かったなって本当に思う」（スポニチアネックス）",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1d9cbcb6df8bb41e75958191"
-        },
-        {
-          "id": "news-1d9cbcb6df8bb41e75958191-1",
-          "url": "https://www.nikkansports.com/m/baseball/news/202611220000326_m.html?mode=all",
-          "title": "上原浩治氏が新FA制度に私見「ドラフト１巡目でいいんじゃないか」人的補償廃止の代替案に持論",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1d9cbcb6df8bb41e75958191"
-        },
-        {
-          "id": "news-1d9cbcb6df8bb41e75958191-2",
-          "url": "https://dot.asahi.com/articles/-/298097?page=1",
-          "title": "日本ハム・田中正義、広島・赤松、ヤクルト・福地… 「人的補償」から覚醒した男たち",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1d9cbcb6df8bb41e75958191"
-        }
-      ]
-    },
-    {
       "topicId": "topic-186c55c1c68af9ba47b1f6a2",
       "inputHash": "d96cf0dca706b641fc83c86a40cfc4297433515b080e2a59387a1240eadd3d00",
       "generatedAt": "",
@@ -11617,6 +11626,63 @@
       ]
     },
     {
+      "topicId": "topic-1a66c71c192c3ce22be82475",
+      "inputHash": "b58b7b8b7919dabbb530391740d6ba20cc1401dd3ae1b3c383d4485c373a1e50",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-c3536b5067f89e85fc6f8181",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "silksong steelslayer",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c3536b5067f89e85fc6f8181"
+        },
+        {
+          "id": "news-c3536b5067f89e85fc6f8181-0",
+          "url": "https://www.teamcherry.com.au/blog/holiday2026",
+          "title": "Silksong’s Second Expansion! Music from the Undersea! And More!",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c3536b5067f89e85fc6f8181"
+        },
+        {
+          "id": "news-c3536b5067f89e85fc6f8181-1",
+          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+          "title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c3536b5067f89e85fc6f8181"
+        },
+        {
+          "id": "news-c3536b5067f89e85fc6f8181-2",
+          "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+          "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c3536b5067f89e85fc6f8181"
+        }
+      ]
+    },
+    {
       "topicId": "topic-1ae42fdadfdfffb95bf49a18",
       "inputHash": "545f484bb913942e460ad02527b0868bcedb2bbe4623fa1988dae92f87d5c1e0",
       "generatedAt": "",
@@ -11820,63 +11886,6 @@
           "observedAt": "2026-12-22T06:00:00Z",
           "fetchedAt": "2026-12-22T07:34:46Z",
           "observationId": "22f56f192caeb0e61fa9cc67"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-1afc112dce96710ab98b52b6",
-      "inputHash": "06e0c19a2b991d5f1c06647678b89e8dc1a79926dd85583d12d40784121480ba",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-1754f577fa29c3ba38e1bd31",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "千葉百音",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1754f577fa29c3ba38e1bd31"
-        },
-        {
-          "id": "news-1754f577fa29c3ba38e1bd31-0",
-          "url": "https://news.tv-asahi.co.jp/news_sports/articles/000549807.html",
-          "title": "【動画】島田麻央がSP首位発進！「思いっきり攻めの姿勢で」4回転に挑む",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1754f577fa29c3ba38e1bd31"
-        },
-        {
-          "id": "news-1754f577fa29c3ba38e1bd31-1",
-          "url": "https://news.yahoo.co.jp/articles/a45fb2c80a2d0137fc0e3761c6d06f207d1d1f2f",
-          "title": "【フィギュア】友野一希 意地の逆転3位「自分なりに命を燃やしてやった」（スポニチアネックス）",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1754f577fa29c3ba38e1bd31"
-        },
-        {
-          "id": "news-1754f577fa29c3ba38e1bd31-2",
-          "url": "https://www.sankei.com/article/20261122-OMFGIRAK3BLXREEHRZ2GK2JOLE/",
-          "title": "友野一希が3位、フィギュアGPフィンランディア杯、男子フリー4位でSPから上昇",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1754f577fa29c3ba38e1bd31"
         }
       ]
     },
@@ -12910,6 +12919,63 @@
       ]
     },
     {
+      "topicId": "topic-1ef35910cbf99b9c0a1a850b",
+      "inputHash": "35c247b63b1615624376fc7c22d558a7a4ec978db5b9c1427ec73dd7a6d6ebb8",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-65f783e7f7a1e357e5eb69bf",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "weather springfield mo",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "65f783e7f7a1e357e5eb69bf"
+        },
+        {
+          "id": "news-65f783e7f7a1e357e5eb69bf-0",
+          "url": "https://kvoe.com/2026/12/22/weather-advisories-sweep-across-kvoe-listening-area/",
+          "title": "Weather advisories sweep across KVOE listening area",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "65f783e7f7a1e357e5eb69bf"
+        },
+        {
+          "id": "news-65f783e7f7a1e357e5eb69bf-1",
+          "url": "https://www.wqow.com/weather/areas-of-drizzle-and-showers-tuesday-tracking-a-winter-storm-system-for-late-tonight-into/article_c112c5a2-1708-493e-8d44-89fad85a170e.html",
+          "title": "Areas of drizzle and showers Tuesday; tracking a winter storm system for late tonight into Wednesday",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "65f783e7f7a1e357e5eb69bf"
+        },
+        {
+          "id": "news-65f783e7f7a1e357e5eb69bf-2",
+          "url": "https://www.ksnt.com/weather/temperatures-plummet-tonight-as-storms-give-way-to-snow-and-blowing-snow-by-morning/",
+          "title": "Temperatures plummet tonight as storms give way to snow and blowing snow by morning",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "65f783e7f7a1e357e5eb69bf"
+        }
+      ]
+    },
+    {
       "topicId": "topic-1f1a4d92af8fbe2e099df1ef",
       "inputHash": "8c68aac6fd66aa5ea85f70a93f0ab4c835805e19adb5b3e946e1688b86b5a622",
       "generatedAt": "",
@@ -13542,6 +13608,63 @@
           "observedAt": "2026-11-25T21:10:00Z",
           "fetchedAt": "2026-11-25T22:34:33Z",
           "observationId": "d288b092dfe462bf8701e8bc"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-20b4e29d77e8ddfde847150b",
+      "inputHash": "c9e62ad70d59e0a361c3c1f3ee1f9d5b2442b6d7bf4ee49e7f2602cd6b40dfef",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-e421d6067844d002c189900c",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "morez johnson jr.",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e421d6067844d002c189900c"
+        },
+        {
+          "id": "news-e421d6067844d002c189900c-0",
+          "url": "https://sports.yahoo.com/nba/articles/mavericks-fans-may-worried-morez-184006061.html",
+          "title": "Mavericks Fans May Be Worried About Morez Johnson Jr., But Dusty May Isn't",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e421d6067844d002c189900c"
+        },
+        {
+          "id": "news-e421d6067844d002c189900c-1",
+          "url": "https://www.si.com/nba/draft/nba-rookies/nba-rookies-morez-johnson-jr-off-to-slow-start-with-mavericks",
+          "title": "NBA Rookies: Morez Johnson Jr. off to Slow Start with Mavericks",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e421d6067844d002c189900c"
+        },
+        {
+          "id": "news-e421d6067844d002c189900c-2",
+          "url": "https://www.espn.com/video/clip/_/id/50834042/morez-johnson-jr-gets-alley-oop-vs-chicago-bulls",
+          "title": "Morez Johnson Jr. gets up for alley-oop vs. Chicago Bulls",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e421d6067844d002c189900c"
         }
       ]
     },
@@ -16576,6 +16699,63 @@
       ]
     },
     {
+      "topicId": "topic-27d501287128505c30e905b6",
+      "inputHash": "e73296981793467a3dacef9a651be05538a1b39dc0a94baa113b82fb7cb92c6e",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-47a1dc364ff67a57034521b1",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "군용 수송기",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "47a1dc364ff67a57034521b1"
+        },
+        {
+          "id": "news-47a1dc364ff67a57034521b1-0",
+          "url": "https://www.mk.co.kr/news/business/12241055",
+          "title": "새 軍 수송기 덕에 부품 수출길도…국내 기업들, 글로벌 공급망 진입",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "47a1dc364ff67a57034521b1"
+        },
+        {
+          "id": "news-47a1dc364ff67a57034521b1-1",
+          "url": "https://www.jodaleconomy.com/news/articleView.html?idxno=3796",
+          "title": "공군 C-390 1호기 도입…터보팬 대형수송기, 2027년 말까지 3대",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "47a1dc364ff67a57034521b1"
+        },
+        {
+          "id": "news-47a1dc364ff67a57034521b1-2",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894262",
+          "title": "화물 26t 싣고 2천 ㎞ 비행…공군 첫 제트 수송기 C-390 도입",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "47a1dc364ff67a57034521b1"
+        }
+      ]
+    },
+    {
       "topicId": "topic-280e5a4f4f1ba6ef13d8b849",
       "inputHash": "caba0033634b79d201bbd87203d42872274ba8fbcee4fe03348c526d56d35c9f",
       "generatedAt": "",
@@ -16914,6 +17094,63 @@
           "observedAt": "2026-12-13T04:50:00Z",
           "fetchedAt": "2026-12-13T05:14:16Z",
           "observationId": "223010fa0bbd34344f9447de"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-2898bfd8bf802b4c42f4f52f",
+      "inputHash": "d541cb2228529c86935298eb36a1f404db953c5bcc771f84223927634fdc2eac",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-d0026e189aa9afb09d97266b",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "충남 혁신 도시",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "d0026e189aa9afb09d97266b"
+        },
+        {
+          "id": "news-d0026e189aa9afb09d97266b-0",
+          "url": "https://www.yna.co.kr/view/AKR20261223110600064",
+          "title": "2차 공공기관 이전 결과에 충북 중부권 '웃고' 북부권 '반발'",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "d0026e189aa9afb09d97266b"
+        },
+        {
+          "id": "news-d0026e189aa9afb09d97266b-1",
+          "url": "https://www.ekn.kr/web/view.php?key=20261223021217303",
+          "title": "충남에 공공기관 12곳 이전…환경·가족친화·국방 기능 배치",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "d0026e189aa9afb09d97266b"
+        },
+        {
+          "id": "news-d0026e189aa9afb09d97266b-2",
+          "url": "https://www.khan.co.kr/article/202612231453001",
+          "title": "대한체육회·국민체육진흥공단 충북으로 이전…대한장애인체육회는 서울 잔류",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "d0026e189aa9afb09d97266b"
         }
       ]
     },
@@ -18234,6 +18471,63 @@
           "observedAt": "2026-12-18T15:50:00Z",
           "fetchedAt": "2026-12-18T18:08:30Z",
           "observationId": "f9a628841e85186871bfd782"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-2bb6898df8853664a2acf2f1",
+      "inputHash": "2fccf9a410d9d7665e109fae6e938a860923006e116184b8b16ffef9a70f330f",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-5a94bb9ea5d18ca687429141",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "김수현",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5a94bb9ea5d18ca687429141"
+        },
+        {
+          "id": "news-5a94bb9ea5d18ca687429141-0",
+          "url": "https://www.mk.co.kr/news/hot-issues/12241014",
+          "title": "김수현, 60억 손배설 1년 만에…대만 벚꽃 축제 무대 선다",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5a94bb9ea5d18ca687429141"
+        },
+        {
+          "id": "news-5a94bb9ea5d18ca687429141-1",
+          "url": "https://sports.khan.co.kr/article/202612230840003",
+          "title": "‘60억 배상설’ 대만···김수현 다시 불렀다, 팬미팅 개최",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5a94bb9ea5d18ca687429141"
+        },
+        {
+          "id": "news-5a94bb9ea5d18ca687429141-2",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529059",
+          "title": "김수현, 다시 대만으로…내년 3월 무대 등판 [투데이픽]",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5a94bb9ea5d18ca687429141"
         }
       ]
     },
@@ -19777,63 +20071,6 @@
       ]
     },
     {
-      "topicId": "topic-3006c8bf2c2098b383d55f4d",
-      "inputHash": "abd36f0929736818bbe2147e9f5837088f9e858f2cda4d5d7ac86d0d6668ca31",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-19f4f757149e719357e32f50",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "吉井明子",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "19f4f757149e719357e32f50"
-        },
-        {
-          "id": "news-19f4f757149e719357e32f50-0",
-          "url": "https://news.yahoo.co.jp/articles/79ee70f9b5267e3cd9be9ba33633f02f2eae6301",
-          "title": "慶大卒の美人気象予報士、ピタピタ黒ワンピで抜群スタイル披露…ファン興奮「ダメだ…綺麗すぎます」４６歳・吉井明子",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "19f4f757149e719357e32f50"
-        },
-        {
-          "id": "news-19f4f757149e719357e32f50-1",
-          "url": "https://www.nikkansports.com/entertainment/news/202611220001612.html",
-          "title": "吉井明子さんボディーラインあらわノースリーブ姿公開「かわセクシー」「美しすぎる」「大好き」",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "19f4f757149e719357e32f50"
-        },
-        {
-          "id": "news-19f4f757149e719357e32f50-2",
-          "url": "https://article.auone.jp/a9d7c21e-0b72-4eb0-94cf-24fd3cba512c",
-          "title": "《グラビアデビュー時はNHKが異例の対応》グラマラス気象予報士（46） 写真集発売で大胆な姿を披露…人気急上昇の陰で囁かれる“懸念”",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "19f4f757149e719357e32f50"
-        }
-      ]
-    },
-    {
       "topicId": "topic-3024dd9c84880867a38c2a00",
       "inputHash": "acb155518e98b047ad5d3c47630254c43afbcdd2acb357a7d647e6201730bdd4",
       "generatedAt": "",
@@ -20391,6 +20628,63 @@
           "observedAt": "2026-11-26T07:10:00Z",
           "fetchedAt": "2026-11-26T09:33:12Z",
           "observationId": "d0eaaff181e849d4dd7b05f5"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-31611159e7e6ff7843ea4627",
+      "inputHash": "9626b274aefa3fb37efccd75c26ee7f57eea6fdbd60843c0dadf8ad318cc8ac6",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-2882152a6308d01f6def7661",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "jack",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "2882152a6308d01f6def7661"
+        },
+        {
+          "id": "news-2882152a6308d01f6def7661-0",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
+          "title": "Hegseth Summoned to Testify Before Senate Panel in January",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "2882152a6308d01f6def7661"
+        },
+        {
+          "id": "news-2882152a6308d01f6def7661-1",
+          "url": "https://www.cnn.com/2026/12/22/politics/hegseth-summoned-testify-congress-iran-war",
+          "title": "Hegseth summoned to testify before Congress on Iran war",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "2882152a6308d01f6def7661"
+        },
+        {
+          "id": "news-2882152a6308d01f6def7661-2",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+          "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "2882152a6308d01f6def7661"
         }
       ]
     },
@@ -21478,6 +21772,63 @@
       ]
     },
     {
+      "topicId": "topic-341234c683bda38e612f5ed1",
+      "inputHash": "5b53802a7546e2cae41552337d8648b447cc6fa172985776841c306456b4ea25",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-72e21c105339d838d231311a",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "ショウナン ガレオン",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "72e21c105339d838d231311a"
+        },
+        {
+          "id": "news-72e21c105339d838d231311a-0",
+          "url": "https://sports.yahoo.co.jp/official/detail/2026122300058-spnaviow",
+          "title": "【重賞見どころ・ホープフルS】武豊騎手、豪脚オンユアマークスでJRA平地GI完全制覇を狙う",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "72e21c105339d838d231311a"
+        },
+        {
+          "id": "news-72e21c105339d838d231311a-1",
+          "url": "https://www.tv-tokyo.co.jp/sports/articles/2026/12/044638.html",
+          "title": "【ホープフルS】武豊騎手史上初のJRA平地GI完全制覇へ！2歳中距離王決定戦をガチ予想！『キャプテン渡辺の自腹で目指せ100万円！』",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "72e21c105339d838d231311a"
+        },
+        {
+          "id": "news-72e21c105339d838d231311a-2",
+          "url": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612220002169-1.html",
+          "title": "【ホープフルＳ】デアグランツが無敗進撃だ「小回りで器用な競馬ができる」中山もプラスに - ２歳馬特集 | 競馬写真ニュース",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "72e21c105339d838d231311a"
+        }
+      ]
+    },
+    {
       "topicId": "topic-3417c8465b8307dd9cf6ddf5",
       "inputHash": "9806742b5607dd8408a4943416e45bd98718c5ee0f2f7667ccc7c904d6b88555",
       "generatedAt": "",
@@ -22504,6 +22855,63 @@
       ]
     },
     {
+      "topicId": "topic-37e84f53b8acf0dcbe51ac58",
+      "inputHash": "dd7960943ae687cdd03651082dffa90b4d8ccf99e4571ca372d525d36ef962b7",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-8ea55e9ef426ef213cfd8576",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "파면",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8ea55e9ef426ef213cfd8576"
+        },
+        {
+          "id": "news-8ea55e9ef426ef213cfd8576-0",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002635_36918.html",
+          "title": "전국 교수·연구자 5백여 명 \"조희대 대법원장 정년 전 파면해야\"",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8ea55e9ef426ef213cfd8576"
+        },
+        {
+          "id": "news-8ea55e9ef426ef213cfd8576-1",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231560",
+          "title": "2026년 겨울, 法治의 위기",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8ea55e9ef426ef213cfd8576"
+        },
+        {
+          "id": "news-8ea55e9ef426ef213cfd8576-2",
+          "url": "https://www.yna.co.kr/view/AKR20261223075200001",
+          "title": "국힘, '曺탄핵' 출근길 여론전 총출동…\"민심 심판 이미 시작\"",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8ea55e9ef426ef213cfd8576"
+        }
+      ]
+    },
+    {
       "topicId": "topic-38421d67c100ee120baf5d02",
       "inputHash": "93c2f0cbe4904063e06c34e526448af951220079e6f4daa4cba6ffe1493cb129",
       "generatedAt": "",
@@ -22959,63 +23367,6 @@
           "observedAt": "2026-11-30T08:20:00Z",
           "fetchedAt": "2026-11-30T09:53:46Z",
           "observationId": "86a474b4bfcd1cdaff11894b"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-3a361dd82e9b2f91c692ab3e",
-      "inputHash": "1a78dd69e59e1099e240b67bbdf34dc5d03b46aa8cb73829e4d2207813393c1b",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-66372fd0436b9b7cf00d83d4",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "cmeグループ ツアー選手権",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "66372fd0436b9b7cf00d83d4"
-        },
-        {
-          "id": "news-66372fd0436b9b7cf00d83d4-0",
-          "url": "https://news.yahoo.co.jp/articles/a819774f161934c973f72b9f70e9d718b447f071",
-          "title": "速報＞岩井明愛が首位と1打差で残り3ホール ジーノ・ティティクルが単独トップ（ゴルフ総合サイト ALBA Net）",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "66372fd0436b9b7cf00d83d4"
-        },
-        {
-          "id": "news-66372fd0436b9b7cf00d83d4-1",
-          "url": "https://www.okinawatimes.co.jp/articles/-/1972292",
-          "title": "吉田 2位で最終日へ 米女子ゴルフ",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "66372fd0436b9b7cf00d83d4"
-        },
-        {
-          "id": "news-66372fd0436b9b7cf00d83d4-2",
-          "url": "https://www.alba.co.jp/articles/category/tour/lpga/post/ohi81qktm7l7/",
-          "title": "年間女王＆ベアトロフィーのダブル戴冠へ 山下美夢有「淡々と頑張りたい」",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "66372fd0436b9b7cf00d83d4"
         }
       ]
     },
@@ -25088,7 +25439,7 @@
     },
     {
       "topicId": "topic-3ecd51adbe3a1c30f58b63e3",
-      "inputHash": "e313b0180f7776af5fab0e56f2e6b488c2d224b641210f199e5f9432c1109d25",
+      "inputHash": "7c63d0009c50bd5b958a5091251f4f3752b7110c2a7e63bdcadd8317874935a5",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -25105,42 +25456,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-2006bbc9e660864a2033df63",
-          "url": "https://www.nbclosangeles.com/news/national-international/products-food-inspired-colors-matcha-ube-unexpected-places/3973979/",
-          "title": "Products in food - inspired colors are popping up everywhere – NBC Los Angeles",
-          "source": "gdelt",
-          "observedAt": "2026-11-22T20:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "2006bbc9e660864a2033df63"
-        },
-        {
-          "id": "obs-4cd45ca991bbbceb167378fd",
-          "url": "https://www.nbcwashington.com/news/national-international/products-food-inspired-colors-matcha-ube-unexpected-places/4186743/",
-          "title": "Products in food - inspired colors are popping up everywhere – NBC4 Washington",
-          "source": "gdelt",
-          "observedAt": "2026-11-22T21:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "4cd45ca991bbbceb167378fd"
-        },
-        {
-          "id": "obs-35a70b317990586b4a75c2cb",
-          "url": "https://www.orientaldaily.com.my/news/ufood-food/2026/11/23/863794",
-          "title": "吉隆坡唐人街福朋喜来登酒店推圣诞盛宴 烤火鸡 、 海鲜 、 节庆甜点一次吃遍 | 食记 | U玩食",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "35a70b317990586b4a75c2cb"
-        },
-        {
-          "id": "obs-66592f3c810d6481a29de655",
-          "url": "https://www.orientaldaily.com.my/news/ufood-food/2026/11/21/864561",
-          "title": "Dunkin  全新  Yes All Day  菜单登场 草莓特调饮品 、 紫薯抹茶与咸食选择全面升级 | 食记 | U玩食",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "66592f3c810d6481a29de655"
-        },
         {
           "id": "obs-768e5022a109ce13cc2ca6c9",
           "url": "http://www.hngnews.com/nation_world/ap-joy-wonder-discovery-summarybrief-at-6-56-p-m-est/article_d3e74ec1-abf6-50db-9b0b-e25afc555857.html",
@@ -26133,36 +26448,6 @@
           "observedAt": "2026-12-06T21:00:00Z",
           "fetchedAt": "2026-12-06T21:18:40Z",
           "observationId": "f773c33b99423c2eea064ee3"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-407771e0aa2eb7f708bcc2c6",
-      "inputHash": "52fa6423187995fc3a96e9fdc5438f26acd3d8db6586406802b696e4e006a235",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-fdb00a9fcdf070ad30af64bd",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "江川 卓",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "fdb00a9fcdf070ad30af64bd"
         }
       ]
     },
@@ -28041,63 +28326,6 @@
           "observedAt": "2026-11-27T21:20:00Z",
           "fetchedAt": "2026-11-27T21:58:36Z",
           "observationId": "e07467b9c3fbaf690ebb7088"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-450e39a1796c407c0d5fe5d0",
-      "inputHash": "8a1a7b4e46064c8321565aaa0e11e08b1bfe56c2f38bf92e9c2140d41ac9b19e",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-beca37697d9320ef3689d5f8",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "calley means",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "beca37697d9320ef3689d5f8"
-        },
-        {
-          "id": "news-beca37697d9320ef3689d5f8-0",
-          "url": "https://www.politico.com/news/2026/11/22/rfk-jr-ally-calley-means-glyphosate-study-maha-01179587",
-          "title": "RFK Jr. ally says new glyphosate study 'backs EPA into a corner'",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "beca37697d9320ef3689d5f8"
-        },
-        {
-          "id": "news-beca37697d9320ef3689d5f8-1",
-          "url": "https://geneticliteracyproject.org/2026/11/18/challenging-glyphosate-fear-mongering-statewide-nebraska-study-finds-no-link-between-weedkiller-use-and-non-hodgkin-lymphoma/",
-          "title": "Challenging glyphosate fear-mongering: Statewide Nebraska study finds no link between weedkiller use and non-Hodgkin lymphoma",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "beca37697d9320ef3689d5f8"
-        },
-        {
-          "id": "news-beca37697d9320ef3689d5f8-2",
-          "url": "https://www.canadiancattlemen.ca/daily/new-study-finds-no-link-between-glyphosate-and-non-hodgkins-lymphoma/",
-          "title": "New study finds no link between glyphosate and non-Hodgkin’s lymphoma",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "beca37697d9320ef3689d5f8"
         }
       ]
     },
@@ -32465,7 +32693,7 @@
     },
     {
       "topicId": "topic-4ede43c67d954f559977af4f",
-      "inputHash": "06096fde0b1e12cbfba902e0a0a16a7b1921628f3c6b90a0428ccd506bafefca",
+      "inputHash": "3940ee8f8302c76411e253b1c5c45d7536ebd2d3fef5ec3c6d5aec76e6414c4b",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -32517,6 +32745,42 @@
           "observedAt": "2026-11-23T23:10:00Z",
           "fetchedAt": "2026-11-24T00:54:31Z",
           "observationId": "f32fa5bdc2702dab65223a3a"
+        },
+        {
+          "id": "obs-8bdfe9fc027def1c74352344",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "ralph fiennes",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8bdfe9fc027def1c74352344"
+        },
+        {
+          "id": "news-8bdfe9fc027def1c74352344-0",
+          "url": "https://www.upi.com/Entertainment_News/Photos/Ralph-Fiennes-turns-64-25-images-of-the-award-winning-actor/13562/",
+          "title": "In photos: Ralph Fiennes turns 64: 25 images of the award-winning actor - All Photos",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8bdfe9fc027def1c74352344"
+        },
+        {
+          "id": "news-8bdfe9fc027def1c74352344-1",
+          "url": "https://news.jkn.co.kr/editions/english/post/1186081",
+          "title": "10 Things You Must Know About Ralph Fiennes",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8bdfe9fc027def1c74352344"
+        },
+        {
+          "id": "news-8bdfe9fc027def1c74352344-2",
+          "url": "https://www.newsbreak.com/upi-news-510013/5085058803206-ralph-fiennes-turns-64-25-images-of-the-award-winning-actor",
+          "title": "Ralph Fiennes turns 64: 25 images of the award-winning actor",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "8bdfe9fc027def1c74352344"
         }
       ]
     },
@@ -32574,6 +32838,63 @@
           "observedAt": "2026-12-22T16:30:00Z",
           "fetchedAt": "2026-12-22T19:55:27Z",
           "observationId": "d46abb02b9b1bf83ea3320da"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-4f7a999ca99fd688af2a7c09",
+      "inputHash": "76b5eb8fcc59d8afca02cfb73893f9012b7cacc59aa80112246dd8d92103497c",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-ba41d90c0e76921b25249732",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "warriors vs mavericks",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "ba41d90c0e76921b25249732"
+        },
+        {
+          "id": "news-ba41d90c0e76921b25249732-0",
+          "url": "https://www.reutersconnect.com/item/nba-dallas-mavericks-vs-golden-state-warriors-in-san-francisco/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwREIzQlNP",
+          "title": "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "ba41d90c0e76921b25249732"
+        },
+        {
+          "id": "news-ba41d90c0e76921b25249732-1",
+          "url": "https://www.redbluffdailynews.com/2026/12/22/warriors-down-curry-and-green-get-creative-in-loss-to-mavericks/",
+          "title": "Warriors, down Curry and Green, get creative in loss to Mavericks",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "ba41d90c0e76921b25249732"
+        },
+        {
+          "id": "news-ba41d90c0e76921b25249732-2",
+          "url": "https://bluemanhoop.com/steve-kerr-pregame-madness-screamed-for-warriors-make-a-trade",
+          "title": "Steve Kerr’s pregame madness screamed for Warriors to make a trade",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "ba41d90c0e76921b25249732"
         }
       ]
     },
@@ -33869,7 +34190,7 @@
     },
     {
       "topicId": "topic-5318495d6e1112b84482eed0",
-      "inputHash": "6bb1e87ce6ffc1d8195f25dd9642a7a5f1c1ca2a36afdf5a5f8ca4274099f63f",
+      "inputHash": "d7b6b8ca49995ca2ceee338e734c2018e19602a1688d2bd502abc59acd4057b0",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -33921,6 +34242,42 @@
           "observedAt": "2026-12-17T07:00:00Z",
           "fetchedAt": "2026-12-17T07:19:49Z",
           "observationId": "18e20f36f32c588c4125ef04"
+        },
+        {
+          "id": "obs-e38e78dd8a1dbd03a217a654",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "みずほフィナンシャルグループ",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e38e78dd8a1dbd03a217a654"
+        },
+        {
+          "id": "news-e38e78dd8a1dbd03a217a654-0",
+          "url": "https://www.nikkei.com/article/DGXZQOUB2338X0T21C26A2000000/",
+          "title": "みずほ、国内最大級3兆円ファンド 買収資金提供で企業再編後押し",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e38e78dd8a1dbd03a217a654"
+        },
+        {
+          "id": "news-e38e78dd8a1dbd03a217a654-1",
+          "url": "https://news.yahoo.co.jp/articles/ef65296b8c97aee68c1e787fd62ab1bfa7561745",
+          "title": "みずほ、新興企業向けファンド設立（時事通信）",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e38e78dd8a1dbd03a217a654"
+        },
+        {
+          "id": "news-e38e78dd8a1dbd03a217a654-2",
+          "url": "https://www.bloomberg.com/jp/news/articles/2026-12-23/TQFO4PKK3NY900",
+          "title": "みずほFGが描く「オールジャパン」のM&Aファンド構想－1兆円の融資をあえて手放す狙いとは",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e38e78dd8a1dbd03a217a654"
         }
       ]
     },
@@ -34509,63 +34866,6 @@
           "observedAt": "2026-12-15T10:00:00Z",
           "fetchedAt": "2026-12-15T10:50:26Z",
           "observationId": "b04d7c7f0f4ed7740dc9826d"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-54b9781b2426056ebae4adaa",
-      "inputHash": "748c46e7910bf4d3ac57031d27d7b66218dafd98077b9bb95c5f8c54da1440ad",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-feed94023dbce74b29c596df",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "bucky irving",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "feed94023dbce74b29c596df"
-        },
-        {
-          "id": "news-feed94023dbce74b29c596df-0",
-          "url": "https://sports.yahoo.com/articles/bucky-irving-week-11-expectations-120245039.html",
-          "title": "Bucky Irving Week 11 Expectations: What to Expect From Bucs RB at Lions",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "feed94023dbce74b29c596df"
-        },
-        {
-          "id": "news-feed94023dbce74b29c596df-1",
-          "url": "https://www.joebucsfan.com/2026/11/the-bucs-offense-runs-through-bucky-irving/",
-          "title": "The Bucs Offense Runs Through Bucky Irving",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "feed94023dbce74b29c596df"
-        },
-        {
-          "id": "news-feed94023dbce74b29c596df-2",
-          "url": "https://atozsports.com/nfl-roster-builder/teams/buccaneers/",
-          "title": "Tampa Bay Buccaneers Depth Chart 2026 (Week 11)",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "feed94023dbce74b29c596df"
         }
       ]
     },
@@ -37566,36 +37866,6 @@
           "observedAt": "2026-12-08T01:20:00Z",
           "fetchedAt": "2026-12-08T02:59:38Z",
           "observationId": "6802be42cc912d1769d92896"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-5c726a530349b7f6477bd3a8",
-      "inputHash": "d3c9253f252814b604ce16e3ffb6db115361f23bd47aec7898cfef78a5462d11",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-1650ba327523428ff9577f7c",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "指原莉乃",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1650ba327523428ff9577f7c"
         }
       ]
     },
@@ -41422,6 +41692,63 @@
       ]
     },
     {
+      "topicId": "topic-65fa568dbbc05b134708062f",
+      "inputHash": "0ecb9fd478bd9ac9a93b8e21d033bd30bcbc37baf268285c698f15561df97984",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-f7cae5dbe40612073bb31bd7",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "costa",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f7cae5dbe40612073bb31bd7"
+        },
+        {
+          "id": "news-f7cae5dbe40612073bb31bd7-0",
+          "url": "https://www.surinenglish.com/malaga/45magnitude-earthquake-strongly-20261222000500-nt.html",
+          "title": "Malaga and the Costa del Sol shake with 4.5-magnitude earthquake",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f7cae5dbe40612073bb31bd7"
+        },
+        {
+          "id": "news-f7cae5dbe40612073bb31bd7-1",
+          "url": "https://www.mirror.co.uk/news/world-news/granada-earthquake-spain-tourists-malaga-38005233",
+          "title": "Granada earthquake: Brits in Spanish tourist hotspot 'freak out' as 4.8 tremor strikes",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f7cae5dbe40612073bb31bd7"
+        },
+        {
+          "id": "news-f7cae5dbe40612073bb31bd7-2",
+          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23876248/quake-felt-Dec-22-2026-Near-Granada-Andalusia-Spain.html",
+          "title": "Mag. 4.8 earthquake - 2 km WNW of Agrón, Spain, on Tuesday, Dec 22, 2026, at 05:32 pm (Madrid time) - just now",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f7cae5dbe40612073bb31bd7"
+        }
+      ]
+    },
+    {
       "topicId": "topic-6609d3068217c073e274a9e6",
       "inputHash": "9687627a13e048962a7dea498ce541814df25184609c17c29b6bd3eb03cb7add",
       "generatedAt": "",
@@ -44503,6 +44830,63 @@
       ]
     },
     {
+      "topicId": "topic-6e6a1347657188a3566d1844",
+      "inputHash": "b889f19e130b0119628a80122b910a18eeefdf68b0bebf8ca64f554112fe3b09",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-701a0bfb5f39ff3a0f6ff1d5",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "lily collins",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "701a0bfb5f39ff3a0f6ff1d5"
+        },
+        {
+          "id": "news-701a0bfb5f39ff3a0f6ff1d5-0",
+          "url": "https://www.cnn.com/2026/12/23/business/emily-in-paris-tourism-europe-intl",
+          "title": "Greece gets ready for its ‘Emily in Paris’ moment",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "701a0bfb5f39ff3a0f6ff1d5"
+        },
+        {
+          "id": "news-701a0bfb5f39ff3a0f6ff1d5-1",
+          "url": "https://www.reuters.com/business/media-telecom/emily-paris-star-lily-collins-credits-show-her-move-europe-2026-12-21/",
+          "title": "'Emily in Paris' star Lily Collins credits show for her move to Europe",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "701a0bfb5f39ff3a0f6ff1d5"
+        },
+        {
+          "id": "news-701a0bfb5f39ff3a0f6ff1d5-2",
+          "url": "https://www.independent.co.uk/bulletin/culture/lily-collins-emily-in-paris-family-move-uk-b3106319.html",
+          "title": "Why Lily Collins moved her family to UK after filming hit Netflix series",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "701a0bfb5f39ff3a0f6ff1d5"
+        }
+      ]
+    },
+    {
       "topicId": "topic-6e89a409c8f76c13ed324dc0",
       "inputHash": "a9a43a6ad1ccc916fe24340fefca2b25c0c0e1027d5be6b167bf18d09e0753db",
       "generatedAt": "",
@@ -44617,6 +45001,63 @@
       ]
     },
     {
+      "topicId": "topic-6ecc024d93e7302726939546",
+      "inputHash": "21a47622f5c2406896567b6f1de0665127f4357325ec2e2b58d2a5a5ce850ed7",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-f0c734c8a0322c03746a9538",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "sigourney weaver",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f0c734c8a0322c03746a9538"
+        },
+        {
+          "id": "news-f0c734c8a0322c03746a9538-0",
+          "url": "https://www.euronews.com/2026/12/21/sigourney-weaver-set-to-become-british-citizen-before-christmas",
+          "title": "Sigourney Weaver set to become British citizen before Christmas",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f0c734c8a0322c03746a9538"
+        },
+        {
+          "id": "news-f0c734c8a0322c03746a9538-1",
+          "url": "https://www.the-independent.com/arts-entertainment/films/news/sigourney-weaver-desert-island-discs-british-b3106255.html",
+          "title": "Alien star Sigourney Weaver reveals surprise move to become British citizen before Christmas",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f0c734c8a0322c03746a9538"
+        },
+        {
+          "id": "news-f0c734c8a0322c03746a9538-2",
+          "url": "https://people.com/sigourney-weaver-will-formally-become-a-british-citizen-12402600",
+          "title": "Sigourney Weaver Reveals She Will Officially Become a British Citizen Next Week",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "f0c734c8a0322c03746a9538"
+        }
+      ]
+    },
+    {
       "topicId": "topic-6f07f479b9a4cbf43b8d9523",
       "inputHash": "86a267abd3ca439acded286541052d6800b8f941348787c23bdf0a46e69d1722",
       "generatedAt": "",
@@ -44727,63 +45168,6 @@
           "observedAt": "2026-11-25T21:20:00Z",
           "fetchedAt": "2026-11-25T22:34:33Z",
           "observationId": "1b0d449ba9067f3d78382097"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-6f3182d328a03a7ffe109a8b",
-      "inputHash": "061f561f6a09b955b427bdb7c3532dbb508bbddca66a421c8fe904633a8f4223",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-c6e1f98e7fcfabeffc77d011",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "원자력",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c6e1f98e7fcfabeffc77d011"
-        },
-        {
-          "id": "news-c6e1f98e7fcfabeffc77d011-0",
-          "url": "https://www.esnews.kr/news/articleView.html?idxno=7518",
-          "title": "한전원자력연료, 기술본부장 이재일 등 15명 보직이동",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c6e1f98e7fcfabeffc77d011"
-        },
-        {
-          "id": "news-c6e1f98e7fcfabeffc77d011-1",
-          "url": "http://www.ksw-news.com/news/articleView.html?idxno=3066015",
-          "title": "[인사] 한전원자력연료",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c6e1f98e7fcfabeffc77d011"
-        },
-        {
-          "id": "news-c6e1f98e7fcfabeffc77d011-2",
-          "url": "https://www.energykorea.co.kr/news/articleView.html?idxno=67093",
-          "title": "[인사] 한전원자력연료",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c6e1f98e7fcfabeffc77d011"
         }
       ]
     },
@@ -45726,6 +46110,63 @@
           "observedAt": "2026-12-20T05:10:00Z",
           "fetchedAt": "2026-12-20T06:23:28Z",
           "observationId": "4a0ea5861a9125328fa052d6"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-71861a1ac106d9d3f1b08cc1",
+      "inputHash": "cf388e51a5b942025a1c01e018bf282b6aaffe578b2b4b8df352a826f66bd6ab",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-a614d85ce5fcce6aea47e331",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "門脇誠",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "a614d85ce5fcce6aea47e331"
+        },
+        {
+          "id": "news-a614d85ce5fcce6aea47e331-0",
+          "url": "https://www.giants.jp/news/31987/",
+          "title": "来季の背番号追加・変更について",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "a614d85ce5fcce6aea47e331"
+        },
+        {
+          "id": "news-a614d85ce5fcce6aea47e331-1",
+          "url": "https://news.yahoo.co.jp/articles/b58c21536410b9345af01752c370b3987a217cca",
+          "title": "巨人、来季の背番号変更を発表 井上温大『97』→『26』（ベースボールキング）",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "a614d85ce5fcce6aea47e331"
+        },
+        {
+          "id": "news-a614d85ce5fcce6aea47e331-2",
+          "url": "https://hochi.news/articles/20261223-OHT1T51086.html",
+          "title": "【巨人】井上温大「９７」→「２６」 浅野翔吾「５１」→「０５１」 門脇誠「３８」 新背番号発表",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "a614d85ce5fcce6aea47e331"
         }
       ]
     },
@@ -48694,6 +49135,63 @@
       ]
     },
     {
+      "topicId": "topic-79b15d922df5f0731f6a1c4a",
+      "inputHash": "6a285bbc32c2f202ede8acc73eb8a96acf9cc7d48d17a4f68336f70de471ccc8",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-81b11ac620c780543497a9e5",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "헌혈",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "81b11ac620c780543497a9e5"
+        },
+        {
+          "id": "news-81b11ac620c780543497a9e5-0",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790822",
+          "title": "해군잠수함사, 바자회 수익금 기부와 헌혈로 이웃사랑 실천",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "81b11ac620c780543497a9e5"
+        },
+        {
+          "id": "news-81b11ac620c780543497a9e5-1",
+          "url": "https://www.yna.co.kr/view/AKR20261223095900055",
+          "title": "\"이웃에 희망 되길\"…전주시 직원 5명, 헌혈증 334장 기증",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "81b11ac620c780543497a9e5"
+        },
+        {
+          "id": "news-81b11ac620c780543497a9e5-2",
+          "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579463&sc_section_code=S1N8",
+          "title": "생명을 잇는 가장 따뜻한 온기는 헌혈이다",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "81b11ac620c780543497a9e5"
+        }
+      ]
+    },
+    {
       "topicId": "topic-7a28bd0d64ed21a16155a06d",
       "inputHash": "b76cd3f51884040e09c806a1638e6fd7fb71efb410e98b3fe1021715543c7cea",
       "generatedAt": "",
@@ -50848,36 +51346,6 @@
       ]
     },
     {
-      "topicId": "topic-7df13d74773de3330d0b6573",
-      "inputHash": "537fe5297d6059dd4bc1e150a8401308d91fedac2018b1e0ac3c1ceab63a33f6",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-74f8f1355e6336900b3916bd",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "klasemen liverpool vs manchester united f.c.",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "74f8f1355e6336900b3916bd"
-        }
-      ]
-    },
-    {
       "topicId": "topic-7e08b50f6903cba2f4e18e60",
       "inputHash": "5917c59c2110ac01e0bb073b3d61531558ccd878290c3765c368e264a4ed3cf4",
       "generatedAt": "",
@@ -51255,63 +51723,6 @@
           "observedAt": "2026-12-22T19:00:00Z",
           "fetchedAt": "2026-12-22T19:55:27Z",
           "observationId": "5f33208888fb9124304d044a"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-7e8ab23bb7d2d591bf2b1755",
-      "inputHash": "bbaa55c629173b63005f6e575bef36b92af712b7f969057af2742979aededbed",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-4fa8b4067a42aa34cf8c6190",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "권한쟁의심판",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "4fa8b4067a42aa34cf8c6190"
-        },
-        {
-          "id": "news-4fa8b4067a42aa34cf8c6190-0",
-          "url": "https://www.kmib.co.kr/article/20261123500952",
-          "title": "[단독] “李 파기환송 사건은 민주당 선거비 반환 직결사안”⋯ 국힘, 특검법 권한쟁의 청구",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "4fa8b4067a42aa34cf8c6190"
-        },
-        {
-          "id": "news-4fa8b4067a42aa34cf8c6190-1",
-          "url": "https://www.donga.com/news/Politics/article/all/20261123/135074392/1",
-          "title": "국힘, ‘조작기소 특검법’ 권한쟁의심판 청구…“표결권 침해”",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "4fa8b4067a42aa34cf8c6190"
-        },
-        {
-          "id": "news-4fa8b4067a42aa34cf8c6190-2",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6867762_36911.html",
-          "title": "한병도 \"국힘, 내란 옹호하며 쿠데타 언급‥뻔뻔한 막말 정치\"",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "4fa8b4067a42aa34cf8c6190"
         }
       ]
     },
@@ -52031,7 +52442,7 @@
     },
     {
       "topicId": "topic-803b3eb2b6af027151950019",
-      "inputHash": "cd4651ea9e3a06d2cdaaeabc77998b002f3f084fc16b287729752d39475d6745",
+      "inputHash": "bcd36c01027d8683db9a97d75a57b73c4605f25df5d915c6e176934195f29da4",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -52048,195 +52459,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-1cb5644ff6c8010c1b0ec083",
-          "url": "https://www.larazon.es/opinion/candidata-que-promete-arreglarlo-todo_202611236b037b0aff6fec2921986e13.html",
-          "title": "La IA , la candidata que promete arreglarlo todo",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "1cb5644ff6c8010c1b0ec083"
-        },
-        {
-          "id": "obs-2a05a5feba4dea7abeab9fa9",
-          "url": "https://www.stdaily.com/web/gdxw/2026-11/23/content_617389.html",
-          "title": "输电线路零值绝缘子智能化诊断机器人制成",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "2a05a5feba4dea7abeab9fa9"
-        },
-        {
-          "id": "obs-324bd92620c3a0c425939e7f",
-          "url": "https://www.quadratin.com.mx/cultura/proyecta-ensamble-japones-nomad-colaboracion-con-rodrigo-sigal-en-tokio/",
-          "title": "Proyecta ensamble japonés NOMAD colaboración con Rodrigo Sigal en Tokio - Quadratín",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "324bd92620c3a0c425939e7f"
-        },
-        {
-          "id": "obs-458e5da3ebdc1386f53b62cc",
-          "url": "https://www.huelvainformacion.es/opinion/articulos/pasion-vence-ia_0_2008565435.html",
-          "title": "La pasión vence a la IA",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "458e5da3ebdc1386f53b62cc"
-        },
-        {
-          "id": "obs-4a75aa6e517d2cb682eb1df9",
-          "url": "https://canaltech.com.br/inteligencia-artificial/gemini-intelligence-recursos-para-celulares-android/",
-          "title": "10 recursos do Gemini Intelligence para celulares Android",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "4a75aa6e517d2cb682eb1df9"
-        },
-        {
-          "id": "obs-50a39a986ee6b850164e27a7",
-          "url": "https://aif.ru/society/mvd-predupredilo-o-novoy-moshennicheskoy-sheme-s-ii-prilozheniem",
-          "title": "МВД предупредило о новой мошеннической схеме с ИИ - приложением",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "50a39a986ee6b850164e27a7"
-        },
-        {
-          "id": "obs-65a5861a675f27dcbd079066",
-          "url": "https://rg.ru/2026/11/23/reuters-germaniia-na-ucheniiah-v-litve-ispytala-novye-drony-kamikadze.html",
-          "title": "Reuters : Германия на учениях в Литве испытала новые дроны - камикадзе",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "65a5861a675f27dcbd079066"
-        },
-        {
-          "id": "obs-6d6b534da59e0623b8ac2e58",
-          "url": "https://www.quadratin.com.mx/opinion/otredades-18/",
-          "title": "Otredades - Quadratín",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "6d6b534da59e0623b8ac2e58"
-        },
-        {
-          "id": "obs-718ffb8e125f71df50e7620a",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01853206645648672&mediaCodeNo=257",
-          "title": "스마트워치 AI 심전도 , 좌심실 기능 저하 선별 가능성 제시",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "718ffb8e125f71df50e7620a"
-        },
-        {
-          "id": "obs-7ed4c80a8aa36b03eded6aa9",
-          "url": "https://mignews.com/news/politic/glava-razvedki-ssha-predupredil-o-novyh-tehnologicheskih-sboyah.html",
-          "title": "Глава разведки США предупредил о новых технологических сбоях",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "7ed4c80a8aa36b03eded6aa9"
-        },
-        {
-          "id": "obs-965dc4b558ed5d9e327cf69f",
-          "url": "https://www.lasprovincias.es/economia/startups/inteligencia-artificial-valenciana-pone-prueba-palabra-politicos-20261116100912-nt.html",
-          "title": "La inteligencia artificial valenciana que pone a prueba la palabra de los políticos",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "965dc4b558ed5d9e327cf69f"
-        },
-        {
-          "id": "obs-b5d0ff715167478836a06be4",
-          "url": "https://www.corriere.it/opinioni/26_novembre_22/il-futuro-con-l-ai-e-la-bolla-in-borsa-023b74a8-bc44-4d1a-bbd3-492cb8627xlk.shtml",
-          "title": "Opinioni | Il futuro con lAI e la bolla in Borsa",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "b5d0ff715167478836a06be4"
-        },
-        {
-          "id": "obs-b6f23c2607008600d59ae0f4",
-          "url": "http://mignews.com/news/politic/glava-razvedki-ssha-predupredil-o-novyh-tehnologicheskih-sboyah.html",
-          "title": "Глава разведки США предупредил о новых технологических сбоях",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "b6f23c2607008600d59ae0f4"
-        },
-        {
-          "id": "obs-d6ac2f32e1c3511b0a7d5316",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01886006645648672&mediaCodeNo=257",
-          "title": "  AI 커닝  세무사시험 수석 , 경찰 4차 출석 … 포렌식 선별 참여",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "d6ac2f32e1c3511b0a7d5316"
-        },
-        {
-          "id": "obs-fd827d9c8428885a36617685",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/23/south-korea-s-education-minister-quits-over-exam-cheating-chaos",
-          "title": "South Korea education minister quits over exam cheating chaos",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T02:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "fd827d9c8428885a36617685"
-        },
-        {
-          "id": "obs-29e11d27c2cfcdef1a21699f",
-          "url": "https://economictimes.indiatimes.com/tech/technology/global-electrical-infrastructure-spending-to-reach-32-trillion-over-next-decade-ubs/articleshow/136087595.cms",
-          "title": "electrical infrastructure : Global electrical infrastructure spending to reach $32 trillion over next decade : UBS",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "29e11d27c2cfcdef1a21699f"
-        },
-        {
-          "id": "obs-67bb927161335301a2f1509d",
-          "url": "http://inews24.com/view/2029109",
-          "title": "  교사냥이  도 대거 출몰 ? ⋯  임용고시에서 대놓고 계산기 쓰는데 제지 안 해  ",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "67bb927161335301a2f1509d"
-        },
-        {
-          "id": "obs-72e16df9a8dee0f69c8eda96",
-          "url": "https://www.bbc.com/persian/articles/cvze71njjzyzo",
-          "title": "پایان محدودیت‌های تاریخی ؛ جاسوسان آلمانی وارد عصر عملیات مخفی می‌شوند",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "72e16df9a8dee0f69c8eda96"
-        },
-        {
-          "id": "obs-7667e96b17452a1f8a9a1fd8",
-          "url": "https://www.granadahoy.com/opinion/articulos/pasion-vence-ia_0_2008565426.html",
-          "title": "La pasión vence a la IA",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "7667e96b17452a1f8a9a1fd8"
-        },
-        {
-          "id": "obs-d5f079b42a0d6bfd58b60d4f",
-          "url": "http://inews24.com/view/2029180",
-          "title": "본선 진출자 39 % 가 비전문가⋯카카오 , 대국민 AI 경진대회 성료",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "d5f079b42a0d6bfd58b60d4f"
-        },
-        {
-          "id": "obs-f98b0be24c0a00771f2ce3bc",
-          "url": "https://www.pressian.com/pages/articles/2026112307191252189",
-          "title": "국가 시험 AI 커닝 의혹 일파만파 … 변리사 시험 2차 고득점자 갑자기 14배 급증",
-          "source": "gdelt",
-          "observedAt": "2026-11-23T03:30:00Z",
-          "fetchedAt": "2026-11-24T00:54:31Z",
-          "observationId": "f98b0be24c0a00771f2ce3bc"
-        },
         {
           "id": "obs-0557b4b0ae59bc39360ce82a",
           "url": "https://www.ibtimes.co.in/honoured-return-reinstated-jensen-huang-says-cant-wait-get-back-work-he-vows-lead-nvidia-908623",
@@ -61276,6 +61498,63 @@
       ]
     },
     {
+      "topicId": "topic-822edd0a72a34226b934ac00",
+      "inputHash": "cb4a5682ff8beff0db88f27337cf5c2defaf6630d3bae6d23ac84e846dd4531a",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-c4f49c940cb5a2a0432a7136",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "darts results",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c4f49c940cb5a2a0432a7136"
+        },
+        {
+          "id": "news-c4f49c940cb5a2a0432a7136-0",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo",
+          "title": "PDC World Darts Championship results: Gary Anderson claims birthday win over Michael Smith",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c4f49c940cb5a2a0432a7136"
+        },
+        {
+          "id": "news-c4f49c940cb5a2a0432a7136-1",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
+          "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c4f49c940cb5a2a0432a7136"
+        },
+        {
+          "id": "news-c4f49c940cb5a2a0432a7136-2",
+          "url": "https://www.pdc.tv/news/2026/december/22/michael-smith-relishing-return-to-world-championship-limelight/",
+          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:10:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c4f49c940cb5a2a0432a7136"
+        }
+      ]
+    },
+    {
       "topicId": "topic-828408e40d4fe651488b1469",
       "inputHash": "d639123ba53aecd3bded66442fad439baf0122145aeeadb6b8414a8d949c67d1",
       "generatedAt": "",
@@ -63652,6 +63931,63 @@
       ]
     },
     {
+      "topicId": "topic-8867bff198f130ee6507bb7c",
+      "inputHash": "bdcda886dab9e1cb987eb1e3539173463695ab96b03f9f787f200d2ef5ddcf6d",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-c96e59b70ee8ed0d82b3dba8",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "natal",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c96e59b70ee8ed0d82b3dba8"
+        },
+        {
+          "id": "news-c96e59b70ee8ed0d82b3dba8-0",
+          "url": "https://www.diariodocentrodomundo.com.br/onu-alerta-riscos-brinquedos-ia-criancas/",
+          "title": "Brinquedos com IA podem expor crianças a conteúdo sobre sexo e violência, diz ONU",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c96e59b70ee8ed0d82b3dba8"
+        },
+        {
+          "id": "news-c96e59b70ee8ed0d82b3dba8-1",
+          "url": "https://revistakdea360.com.br/noticia/112192/especialistas-fazem-alerta-aos-pais-apos-inteligencia-artificial-elogiar-suposta-adolescente-por-esconder-relacao-com-professor",
+          "title": "Especialistas fazem alerta aos pais após inteligência artificial elogiar suposta adolescente por esconder…",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c96e59b70ee8ed0d82b3dba8"
+        },
+        {
+          "id": "news-c96e59b70ee8ed0d82b3dba8-2",
+          "url": "https://www.gazetaweb.com/noticias/artigos/o-presente-de-natal-que-pode-ouvir-seu-filho-os-riscos-escondidos-nos-brinquedos-com-inteligencia-artificial-966819",
+          "title": "O presente de Natal que pode ouvir seu filho: os riscos escondidos nos brinquedos com inteligência artificial",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "c96e59b70ee8ed0d82b3dba8"
+        }
+      ]
+    },
+    {
       "topicId": "topic-88a44f313610a8f2eb933251",
       "inputHash": "82451e2d20dbf47cd4c4c0b245674628d3b5cac805bedf71e9991289acab1c3b",
       "generatedAt": "",
@@ -64653,6 +64989,36 @@
           "observedAt": "2026-12-12T06:20:00Z",
           "fetchedAt": "2026-12-12T06:34:22Z",
           "observationId": "bd0ed3884ca610565fe6bed6"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-8afa17007095b5bcc2b9c44b",
+      "inputHash": "4b3feca9b2af2bca834b1d7fad3511ff79abc6a21c32ad7ad4cb8b901fa5ed29",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-3531bcb478534a8c3b3ab106",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "대전광역시",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "3531bcb478534a8c3b3ab106"
         }
       ]
     },
@@ -67267,63 +67633,6 @@
       ]
     },
     {
-      "topicId": "topic-902485d6f701fe6fdab6f3e1",
-      "inputHash": "6acae2f45beb4cd992aea14697580db40f7dab73e3e927a2463d1f6a77ff2796",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-1e2d764f7336b46c2cf89fd7",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "鳥インフルエンザ",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1e2d764f7336b46c2cf89fd7"
-        },
-        {
-          "id": "news-1e2d764f7336b46c2cf89fd7-0",
-          "url": "https://news.yahoo.co.jp/articles/d62c4f098f19ed95d20dba657b98fa9ef5a98c2c",
-          "title": "豊橋市の養鶏場で鳥インフルエンザの疑い… 愛知県内では今シーズン初 （メ〜テレ（名古屋テレビ））",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1e2d764f7336b46c2cf89fd7"
-        },
-        {
-          "id": "news-1e2d764f7336b46c2cf89fd7-1",
-          "url": "https://ryukyushimpo.jp/national/entry-5611651.html",
-          "title": "愛知採卵鶏農場 鳥インフル疑い",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1e2d764f7336b46c2cf89fd7"
-        },
-        {
-          "id": "news-1e2d764f7336b46c2cf89fd7-2",
-          "url": "https://newsdig.tbs.co.jp/articles/-/3104328",
-          "title": "養鶏所から｢死ぬニワトリが増加した｣と通報 鳥インフルエンザの簡易検査で陽性 県が精密検査を実施中 感染なら全国で今シーズン3例目 愛知･豊橋市",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:00:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "1e2d764f7336b46c2cf89fd7"
-        }
-      ]
-    },
-    {
       "topicId": "topic-902a3219ff8e7f9a0cbdbdcd",
       "inputHash": "a1df525dd2127068540e4cb39bef0113e5bc31e60791d8ebe382687452cabdca",
       "generatedAt": "",
@@ -67662,63 +67971,6 @@
           "observedAt": "2026-12-07T09:00:00Z",
           "fetchedAt": "2026-12-07T09:52:15Z",
           "observationId": "d69e28c8415c78e3d1ce8478"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-90debd1035145e9fbd001a21",
-      "inputHash": "587d06cd9910c4e4e00da2c6b7f59d6f9caa54a4a440d57b9fa221aa762a41e9",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-864d10593ae5b75c374c3068",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "휴림로봇",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "864d10593ae5b75c374c3068"
-        },
-        {
-          "id": "news-864d10593ae5b75c374c3068-0",
-          "url": "https://www.mt.co.kr/stock/2026/11/23/2026112308413335800",
-          "title": "휴림로봇, 한화로보틱스 등과 자동화 장비 로봇 공급 계약 체결 - 머니투데이",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "864d10593ae5b75c374c3068"
-        },
-        {
-          "id": "news-864d10593ae5b75c374c3068-1",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452641",
-          "title": "휴림로봇 주가 장중 상한가, 삼성전기 자동화 장비로봇 공급 본계약 체결",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "864d10593ae5b75c374c3068"
-        },
-        {
-          "id": "news-864d10593ae5b75c374c3068-2",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2186567",
-          "title": "현림로봇, 삼성전기 공급 계약 체결에 주가 30% 급등",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T06:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "864d10593ae5b75c374c3068"
         }
       ]
     },
@@ -69078,6 +69330,36 @@
           "observedAt": "2026-12-14T02:20:00Z",
           "fetchedAt": "2026-12-14T04:25:06Z",
           "observationId": "dcc50d813052f9792f44d9aa"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-95892dafe804ac24efc7b801",
+      "inputHash": "3764a0bd4a61934dc3a5431bad3d5f2807d3ab90de9f600a3cb5bdf673701fee",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-257658933023f32b75800477",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "中川翔子",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "257658933023f32b75800477"
         }
       ]
     },
@@ -75589,6 +75871,63 @@
       ]
     },
     {
+      "topicId": "topic-a4fe98b7a79f0ee0a9a905d0",
+      "inputHash": "ff28470155140ea5e9f9dbf3590eea6808dad019939db64f782ecb9c84c6f966",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-9b0db1d3766c47ee0fcd9705",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "김용빈",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "9b0db1d3766c47ee0fcd9705"
+        },
+        {
+          "id": "news-9b0db1d3766c47ee0fcd9705-0",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854358",
+          "title": "7세 최연소부터 설운도 아들까지 올하트 9명 폭발…‘미스터트롯4’ 첫방 10.6% 1위",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "9b0db1d3766c47ee0fcd9705"
+        },
+        {
+          "id": "news-9b0db1d3766c47ee0fcd9705-1",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/23/GBQTQYZZMVTDINBRMM4GMOBTME/",
+          "title": "안산 장윤정·구로 김용빈까지…'미스터트롯4' 실력자 무대에 마스터들 긴장",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "9b0db1d3766c47ee0fcd9705"
+        },
+        {
+          "id": "news-9b0db1d3766c47ee0fcd9705-2",
+          "url": "https://sports.donga.com/ent/article/all/20261223/135252465/1",
+          "title": "김용빈도 못 알아봤다…특별한 인연 구로 김용빈 누구? (미스터트롯4)",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "9b0db1d3766c47ee0fcd9705"
+        }
+      ]
+    },
+    {
       "topicId": "topic-a51c31db2bc0ac5f6130d1b0",
       "inputHash": "4b311c6fc0b4b69d68306798c4d78b3a9d91d4e5a4d163bbbf413f0b0253a3ec",
       "generatedAt": "",
@@ -76822,6 +77161,120 @@
       ]
     },
     {
+      "topicId": "topic-a72d1b09d6227810fc4b6c1c",
+      "inputHash": "766457b409f845ee103223fee423960fdf1ac1a5bab69d01ddf60ee860c6221d",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-e4ef6e1369693622dbe98992",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "daily record",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4ef6e1369693622dbe98992"
+        },
+        {
+          "id": "news-e4ef6e1369693622dbe98992-0",
+          "url": "https://www.goskagit.com/news/nation/food-for-health-brings-seasonal-cheer-food-pantry-and-holiday-party-to-sinclair-la/image_cd40014d-180d-5b03-ad35-7ac6f4bdf3c0.html",
+          "title": "Food for Health Brings Seasonal Cheer, Food Pantry and Holiday Party to Sinclair LAÊ",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4ef6e1369693622dbe98992"
+        },
+        {
+          "id": "news-e4ef6e1369693622dbe98992-1",
+          "url": "https://www.nbclosangeles.com/video/news/local/nbc4-telemundo-52-free-groceries-toys-westlake/3984799/",
+          "title": "NBC4 and Telemundo 52 hand out free groceries and toys during Westlake event",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4ef6e1369693622dbe98992"
+        },
+        {
+          "id": "news-e4ef6e1369693622dbe98992-2",
+          "url": "https://www.chronicleonline.com/news/national/food-for-health-brings-seasonal-cheer-food-pantry-and-holiday-party-to-sinclair-la/image_693debc3-aeb5-5244-9b35-caf8a0a9004b.html",
+          "title": "Food for Health Brings Seasonal Cheer, Food Pantry and Holiday Party to Sinclair LAÊ",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4ef6e1369693622dbe98992"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-a735a35dd6eac61bec6311f2",
+      "inputHash": "3247d55b2dc288656e83647ebfa4aff1c4ec98bef8fc432ea2124c5ac0c509d1",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-0556b55782def45186480044",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "namor",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "0556b55782def45186480044"
+        },
+        {
+          "id": "news-0556b55782def45186480044-0",
+          "url": "https://movieweb.com/mcu-namor-x-men/",
+          "title": "'Avengers: Doomsday' Star Tenoch Huerta Addresses Namor's Connection to the X-Men",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "0556b55782def45186480044"
+        },
+        {
+          "id": "news-0556b55782def45186480044-1",
+          "url": "https://comicbook.com/movies/news/mcu-namor-reveals-what-separates-his-character-from-doctor-doom-and-its-a-major-difference-exclusive/",
+          "title": "MCU Namor Reveals What Separates His Character From Doctor Doom, And It’s a Major Difference [EXCLUSIVE]",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "0556b55782def45186480044"
+        },
+        {
+          "id": "news-0556b55782def45186480044-2",
+          "url": "https://www.slashfilm.com/2354864/avengers-doomsday-actor-tenoch-huerta-secret-wars-return-namor/",
+          "title": "One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "0556b55782def45186480044"
+        }
+      ]
+    },
+    {
       "topicId": "topic-a75d620268e49d260e48b5dc",
       "inputHash": "5aadd2663acb391d532fd608223e6e98ce192fc2eb705129e0a06f7d33a0835b",
       "generatedAt": "",
@@ -76932,6 +77385,63 @@
           "observedAt": "2026-12-06T20:50:00Z",
           "fetchedAt": "2026-12-06T21:18:40Z",
           "observationId": "ddf8750f4bd0c788c8ce6d0c"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-a7864186bd65a0dd574e0306",
+      "inputHash": "b19bc11e97183164451f402f2784af673da95addbf7a628f668fcaba3836e7b0",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-73bce08d86e3ca6b1e5d742e",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "그랜드 테프트 오토 vi",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "73bce08d86e3ca6b1e5d742e"
+        },
+        {
+          "id": "news-73bce08d86e3ca6b1e5d742e-0",
+          "url": "https://kr.ign.com/grand-theft-auto-vi/16135/gta-6reul-apeuro-myeoc-nyeonigo-jeulgil-iyu-saeroun-singgeul-peulrei-pyeongsaeng-geimyi-tansaeng",
+          "title": "GTA 6를 앞으로 몇 년이고 즐길 이유 – 새로운 싱글 플레이 '평생 게임'의 탄생",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "73bce08d86e3ca6b1e5d742e"
+        },
+        {
+          "id": "news-73bce08d86e3ca6b1e5d742e-1",
+          "url": "https://games.gg/ko/news/gta-6-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%9C%A0%EC%B6%9C-%EC%A3%BC%EC%9E%A5-ps5xbox-%ED%81%AC%EB%A1%9C%EC%8A%A4-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%99%80-gold-bars/",
+          "title": "GTA 6 온라인 유출 주장: PS5·Xbox 크로스 플레이와 Gold Bars",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "73bce08d86e3ca6b1e5d742e"
+        },
+        {
+          "id": "news-73bce08d86e3ca6b1e5d742e-2",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501287",
+          "title": "GTA 6와 2028년 출시 창이 다시 나온 이유",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "73bce08d86e3ca6b1e5d742e"
         }
       ]
     },
@@ -81226,6 +81736,120 @@
       ]
     },
     {
+      "topicId": "topic-b1626ff944cf940a6371e160",
+      "inputHash": "64b83d457670e8f256fd466ba971a7eb3c753acad9199e93248b9123143b869c",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-fd9ef92aeb1e66bd36d3dec9",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "christmas eve eve",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fd9ef92aeb1e66bd36d3dec9"
+        },
+        {
+          "id": "news-fd9ef92aeb1e66bd36d3dec9-0",
+          "url": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/",
+          "title": "Christmas Eve storm: Flood watch, strong winds for NYC area | Live updates",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fd9ef92aeb1e66bd36d3dec9"
+        },
+        {
+          "id": "news-fd9ef92aeb1e66bd36d3dec9-1",
+          "url": "https://www.nbcnewyork.com/weather/weather-stories/how-much-rain-inches-snow-christmas-storm-nyc-update/6587393/",
+          "title": "Christmas Eve storm 2026: 4 inches of rain equals how much snow?",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fd9ef92aeb1e66bd36d3dec9"
+        },
+        {
+          "id": "news-fd9ef92aeb1e66bd36d3dec9-2",
+          "url": "https://pix11.com/news/travel-advisory-issued-for-nyc-through-christmas-what-to-know/",
+          "title": "Travel advisory issued for NYC through Christmas: What to know",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fd9ef92aeb1e66bd36d3dec9"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-b17269ba45beae2b7f0e0bb9",
+      "inputHash": "e9ddbd13938a91e92b6e31ffa1684f39cacd2038a5e0a885897e4ded79476f37",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-4a4aa92f833dcb486ea2f8e5",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "apple security flaw",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "4a4aa92f833dcb486ea2f8e5"
+        },
+        {
+          "id": "news-4a4aa92f833dcb486ea2f8e5-0",
+          "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+          "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "4a4aa92f833dcb486ea2f8e5"
+        },
+        {
+          "id": "news-4a4aa92f833dcb486ea2f8e5-1",
+          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "4a4aa92f833dcb486ea2f8e5"
+        },
+        {
+          "id": "news-4a4aa92f833dcb486ea2f8e5-2",
+          "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now",
+          "title": "Apple issues security update to stop \"extremely sophistacted attack\": update now!",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "4a4aa92f833dcb486ea2f8e5"
+        }
+      ]
+    },
+    {
       "topicId": "topic-b1c4837118f630a201c61498",
       "inputHash": "1dd795639c8e6329e0aab9ab1efa532c9ba49517d0de4f90d909f42912d1fc0a",
       "generatedAt": "",
@@ -82454,7 +83078,7 @@
     },
     {
       "topicId": "topic-b4d8844df7682f5b19c4158f",
-      "inputHash": "d9ba3427189e8e5eb67bae43ddd2bbb45562bda0e26d37f29a7cc82a07dd83b3",
+      "inputHash": "dec67c9ebc948347e15c393bcb99893c77e4aa879e633b43775699a9272b68d1",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -82471,42 +83095,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-e9636d89540730c2cb78c75e",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "谷川萌々子",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "e9636d89540730c2cb78c75e"
-        },
-        {
-          "id": "news-e9636d89540730c2cb78c75e-0",
-          "url": "https://news.yahoo.co.jp/articles/32a20d24693dca4d9a297a1f0a1b3fcbdb98d74c",
-          "title": "なんだこれは！？ 谷川萌々子、バケモノ級…脳がバグる“衝撃の強烈弾丸ショット”「天才かよ」「エグいって」ドイツ代表DF2人を“爆速切り返し”→圧巻ゴラッソ（ABEMA TIMES）",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "e9636d89540730c2cb78c75e"
-        },
-        {
-          "id": "news-e9636d89540730c2cb78c75e-1",
-          "url": "https://www.asahi.com/sp/articles/photo/AS20261120000907.html",
-          "title": "女子欧州ＣＬ、谷川フル出場快勝 バイエルン・ミュンヘン所属",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "e9636d89540730c2cb78c75e"
-        },
-        {
-          "id": "news-e9636d89540730c2cb78c75e-2",
-          "url": "https://www.nikkei.com/article/DGXZQOKC200GF0Q6A121C2000000/",
-          "title": "サッカー女子欧州CL、谷川萌々子はフル出場 バイエルン快勝",
-          "source": "google-trends",
-          "observedAt": "2026-11-22T20:10:00Z",
-          "fetchedAt": "2026-11-22T20:22:17Z",
-          "observationId": "e9636d89540730c2cb78c75e"
-        },
         {
           "id": "obs-976bf0cd6e798f4a991098ee",
           "url": "https://trends.google.com/trending/rss?geo=JP",
@@ -83732,7 +84320,7 @@
     },
     {
       "topicId": "topic-b87a5d266161a92fc30e7ab0",
-      "inputHash": "d0a9834cc5c8a9d0c7a496c7425e6b231dc6be2d19b03ec1283f3165012a85ca",
+      "inputHash": "64f03137a2cabadb32ddbc76ec90f28216cda9410f3d762c469df80ccc7b1b02",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -83749,24 +84337,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-9b096f7e1c9f112478155c9b",
-          "url": "https://wwd.com/shop/shop-beauty/augustinus-bader-black-friday-sale-2026-rich-cream-discount-1239461358/",
-          "title": "Augustinus Bader Black Friday Sale 2026 : 25 % Off Discount , Deal Online",
-          "source": "gdelt",
-          "observedAt": "2026-11-22T20:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "9b096f7e1c9f112478155c9b"
-        },
-        {
-          "id": "obs-9fe2ba97d88e2b9d9d94c75e",
-          "url": "https://www.birminghammail.co.uk/news/midlands-news/birmingham-singer-jamelia-goes-viral-34951093",
-          "title": "Birmingham singer Jamelia goes viral with full skincare routine as people cant believe her real age",
-          "source": "gdelt",
-          "observedAt": "2026-11-22T20:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "9fe2ba97d88e2b9d9d94c75e"
-        },
         {
           "id": "obs-3426125421151dba567c7433",
           "url": "https://www.wcpo.com/science-and-tech/artificial-intelligence/ai-is-changing-black-friday-and-it-could-mean-smaller-discounts",
@@ -90238,6 +90808,63 @@
       ]
     },
     {
+      "topicId": "topic-c2027063246d2b7b550668c0",
+      "inputHash": "d7d663f919dda49d5b398f71d2cdbd7bd1b64bd79753def279912f0099151b6c",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-b7de560aaa0d55d67e82ea34",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "ゴールデンステート・ウォリアーズ 対 ダラス・マーベリックス",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "b7de560aaa0d55d67e82ea34"
+        },
+        {
+          "id": "news-b7de560aaa0d55d67e82ea34-0",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910171",
+          "title": "Mavericks 128-118 Warriors (Dec 22, 2026) Game Recap",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "b7de560aaa0d55d67e82ea34"
+        },
+        {
+          "id": "news-b7de560aaa0d55d67e82ea34-1",
+          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64801/mavericks-vs-warriors-recap-dallas-pulls-out-128-118-win-at-golden-state-cooper-flagg-zaccharie-risacher-max-christie",
+          "title": "3 thoughts as the Mavericks pull out a 128-118 win over the Golden State Warriors",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "b7de560aaa0d55d67e82ea34"
+        },
+        {
+          "id": "news-b7de560aaa0d55d67e82ea34-2",
+          "url": "https://www.nba.com/mavs/news/mavericks-warriors-preview-flagg-roaring-into-the-20s-after-being-a-teenage-sensation",
+          "title": "Mavericks-Warriors preview: Flagg roaring into the 20s after being a teenage sensation",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "b7de560aaa0d55d67e82ea34"
+        }
+      ]
+    },
+    {
       "topicId": "topic-c21dee4a35ad739ca03ef1e3",
       "inputHash": "54673b6653283266660e7efecef8e6c82608f714869de3d101baaebc5cd3e7dc",
       "generatedAt": "",
@@ -95372,7 +95999,7 @@
     },
     {
       "topicId": "topic-cfd5adb3dbf2ff5e68ebafe7",
-      "inputHash": "ed63434c6fcbf8feb70444e44faa8a8f958b9fc8c5523e21894c29326c85bc50",
+      "inputHash": "a2873f960c00893c429d42087011e3ecf57b59bc136b214e4faf8bb4c63f0444",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -95424,6 +96051,42 @@
           "observedAt": "2026-12-21T06:20:00Z",
           "fetchedAt": "2026-12-21T07:17:33Z",
           "observationId": "ce344eb573a687feaa1b77a8"
+        },
+        {
+          "id": "obs-063a17ccaa16d633c935f9a8",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "morrisons",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "063a17ccaa16d633c935f9a8"
+        },
+        {
+          "id": "news-063a17ccaa16d633c935f9a8-0",
+          "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+          "title": "Christmas 1p supermarket vegetable sale causes anger among farmers",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "063a17ccaa16d633c935f9a8"
+        },
+        {
+          "id": "news-063a17ccaa16d633c935f9a8-1",
+          "url": "https://www.fwi.co.uk/news/farmer-backlash-over-morrisons-1p-christmas-veg-offer",
+          "title": "Farmer backlash over Morrisons’ 1p Christmas veg offer",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "063a17ccaa16d633c935f9a8"
+        },
+        {
+          "id": "news-063a17ccaa16d633c935f9a8-2",
+          "url": "https://www.express.co.uk/life-style/food/2276401/morrisons-aldi-lidl-respond-uk",
+          "title": "Morrisons, Aldi and Lidl respond as UK farmers slam 1p vegetables",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "063a17ccaa16d633c935f9a8"
         }
       ]
     },
@@ -101281,6 +101944,63 @@
       ]
     },
     {
+      "topicId": "topic-dee11267bfc098def80aa0f7",
+      "inputHash": "55227aae3ab3c06c5891e3326e33d58e0d3cae0b3f98e0688eca853d254922ab",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-fc9ec127ab6768fb66cb940b",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "john wayne",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fc9ec127ab6768fb66cb940b"
+        },
+        {
+          "id": "news-fc9ec127ab6768fb66cb940b-0",
+          "url": "https://www.thetimes.com/us/news-today/article/my-father-john-wayne-hollywood-playboy-gdqsxzp7t",
+          "title": "My father John Wayne wouldn’t get an audition in Hollywood today",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fc9ec127ab6768fb66cb940b"
+        },
+        {
+          "id": "news-fc9ec127ab6768fb66cb940b-1",
+          "url": "https://www.latimes.com/slzbx3xzv1a-123",
+          "title": "How John Wayne’s Airport Legacy Started As A Joke",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fc9ec127ab6768fb66cb940b"
+        },
+        {
+          "id": "news-fc9ec127ab6768fb66cb940b-2",
+          "url": "https://www.yahoo.com/news/us/articles/piers-morgan-says-john-wayne-221922311.html",
+          "title": "Piers Morgan Says John Wayne Gave a ‘Big Apology’ for His Racist Remarks. His Biographer Says He Never Did",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:20:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fc9ec127ab6768fb66cb940b"
+        }
+      ]
+    },
+    {
       "topicId": "topic-defbfc0aaedf9b180c33be95",
       "inputHash": "e313e5bf79f0a8ac04078363026f08decce4fe863a06eec51efc82f611abb6b8",
       "generatedAt": "",
@@ -101448,6 +102168,63 @@
           "observedAt": "2026-12-19T05:30:00Z",
           "fetchedAt": "2026-12-19T06:15:22Z",
           "observationId": "fb4811488ee1c0c0b1a4abbf"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-df4fffce84b8aa0011dbfbf4",
+      "inputHash": "b40acd8a276481b478d146f87cacc78e122e396cb731cb793989e8b3ec8ec862",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-5e983fa4c5c880dc802483e8",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "한국은행 기준금리",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5e983fa4c5c880dc802483e8"
+        },
+        {
+          "id": "news-5e983fa4c5c880dc802483e8-0",
+          "url": "https://www.yna.co.kr/view/AKR20261223044800002",
+          "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5e983fa4c5c880dc802483e8"
+        },
+        {
+          "id": "news-5e983fa4c5c880dc802483e8-1",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318382",
+          "title": "한은 “AI 해킹, 금융시스템 신뢰 훼손·자금 이탈 우려”",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5e983fa4c5c880dc802483e8"
+        },
+        {
+          "id": "news-5e983fa4c5c880dc802483e8-2",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009642",
+          "title": "100만원 벌면 61만원 이자로…빚 허덕이는 자영업자만 늘었다",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T05:30:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5e983fa4c5c880dc802483e8"
         }
       ]
     },
@@ -106108,63 +106885,6 @@
       ]
     },
     {
-      "topicId": "topic-e89f0ec3678b82cb3d4f87f4",
-      "inputHash": "be0d6a453e48549e9c142b83c89e798bec2dfcadf51c4450cfb8af6b57eac06e",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-85bb1cb30e074bbe73e582cf",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "심진화",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "85bb1cb30e074bbe73e582cf"
-        },
-        {
-          "id": "news-85bb1cb30e074bbe73e582cf-0",
-          "url": "https://www.ytn.co.kr/_ln/0117_202611231012432150",
-          "title": "심진화, 김원효 ‘트랜스젠더 바’ 논란에 \"후배 만나러 갔다\"",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "85bb1cb30e074bbe73e582cf"
-        },
-        {
-          "id": "news-85bb1cb30e074bbe73e582cf-1",
-          "url": "https://sports.donga.com/ent/article/all/20261123/135071040/1",
-          "title": "‘심진화♥’ 김원효, 1억 재산 오해…영화관 결혼식 비하인드 (개세모2)",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "85bb1cb30e074bbe73e582cf"
-        },
-        {
-          "id": "news-85bb1cb30e074bbe73e582cf-2",
-          "url": "https://www.hankyung.com/article/2026112223507",
-          "title": "대표적 잉꼬부부인데…김원효 트렌스젠더바 방문 논란 해프닝",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "85bb1cb30e074bbe73e582cf"
-        }
-      ]
-    },
-    {
       "topicId": "topic-e8ff752ebbaaad7483a4f10a",
       "inputHash": "74df34bcd3993f0ccc641c2c45e9f096226fad779d6574855dc0170d2a196f93",
       "generatedAt": "",
@@ -106758,6 +107478,63 @@
           "observedAt": "2026-12-14T04:10:00Z",
           "fetchedAt": "2026-12-14T04:25:06Z",
           "observationId": "9d49fbf919d090f489ddaf84"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-e9aa248eedba719b4ee2be40",
+      "inputHash": "68970facb367aecdd5b5a0fe6d84c19930e2d5971471511597df38a0200cb317",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-e439efdd79f37628319a43c5",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "鈴木福",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e439efdd79f37628319a43c5"
+        },
+        {
+          "id": "news-e439efdd79f37628319a43c5-0",
+          "url": "https://www.nhk.or.jp/kouhaku/topics77/topics_20261223-1.html",
+          "title": "オープニング企画 『こえていこう、歌とともに。』SPメドレー",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e439efdd79f37628319a43c5"
+        },
+        {
+          "id": "news-e439efdd79f37628319a43c5-1",
+          "url": "https://news.yahoo.co.jp/pickup/6607284",
+          "title": "紅白OP芦田愛菜や二宮和也ら歌唱",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e439efdd79f37628319a43c5"
+        },
+        {
+          "id": "news-e439efdd79f37628319a43c5-2",
+          "url": "https://www.oricon.co.jp/news/2501226/full/",
+          "title": "【紅白】SMAP「世界に一つだけの花」を二宮和也ら豪華アーティストが歌唱",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e439efdd79f37628319a43c5"
         }
       ]
     },
@@ -107925,6 +108702,63 @@
           "observedAt": "2026-12-05T20:40:00Z",
           "fetchedAt": "2026-12-05T21:18:03Z",
           "observationId": "aca79ce546f9420b96b8197a"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-ec246492b143e7d27485c3ba",
+      "inputHash": "f4aeb94cb941d5b67c09432b7c033788b812f2787f2660e1508b01bc3c986ccc",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-29e4d33190a596400e85e5dc",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "bruce willis",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "29e4d33190a596400e85e5dc"
+        },
+        {
+          "id": "news-29e4d33190a596400e85e5dc-0",
+          "url": "https://www.tmz.com/2026/12/21/rumer-willis-custody-battle-financial-issues/",
+          "title": "Rumer Willis Claims Ex-Husband is Bleeding Her Dry In Custody Battle",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "29e4d33190a596400e85e5dc"
+        },
+        {
+          "id": "news-29e4d33190a596400e85e5dc-1",
+          "url": "https://www.hellomagazine.com/us/942539/rumer-willis-reveals-shocking-cost-of-bitter-custody-battle-with-ex/",
+          "title": "Rumer Willis reveals 6-figure cost of custody battle as she claims ex spent 'all summer ditching' visitations",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "29e4d33190a596400e85e5dc"
+        },
+        {
+          "id": "news-29e4d33190a596400e85e5dc-2",
+          "url": "https://www.celebritynetworth.com/articles/celebrity/rumer-willis-says-shes-running-out-of-money-her-ex-wants-bruce-willis-and-demi-moore-to-foot-the-bill/",
+          "title": "Rumer Willis Says She's Running Out Of Money. Her Ex Wants Bruce Willis And Demi Moore To Foot The Bill",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T04:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "29e4d33190a596400e85e5dc"
         }
       ]
     },
@@ -110011,6 +110845,63 @@
       ]
     },
     {
+      "topicId": "topic-f1d6a553546aa7a968246305",
+      "inputHash": "4161e1efa8ef4bcb6465a15c1a3d0064669607c2a605ff9153fc023da5bb3487",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-5bc880bf07388d3f22542f99",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "pregnancy",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5bc880bf07388d3f22542f99"
+        },
+        {
+          "id": "news-5bc880bf07388d3f22542f99-0",
+          "url": "https://ew.com/taylor-swift-choreographer-addresses-pregnancy-rumors-12407658",
+          "title": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5bc880bf07388d3f22542f99"
+        },
+        {
+          "id": "news-5bc880bf07388d3f22542f99-1",
+          "url": "https://thenationaldesk.com/news/entertainment/choreographer-mandy-moore-on-taylor-swift-pregnancy-rumors-everybodys-talking-about-it",
+          "title": "Choreographer Mandy Moore on Taylor Swift pregnancy rumors: 'Everybody’s talking about it'",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5bc880bf07388d3f22542f99"
+        },
+        {
+          "id": "news-5bc880bf07388d3f22542f99-2",
+          "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-travis-kelce-spotted-together-first-time-since-pregnancy-rumors",
+          "title": "Taylor Swift and Travis Kelce Spotted Together for First Time Since Pregnancy Rumors",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "5bc880bf07388d3f22542f99"
+        }
+      ]
+    },
+    {
       "topicId": "topic-f2270dfd679fd6268db42042",
       "inputHash": "cf0451a117f94a18c82fab99e24677d33d60329f185bc2e4d2869bb67475cec5",
       "generatedAt": "",
@@ -111771,6 +112662,63 @@
           "observedAt": "2026-12-09T12:30:00Z",
           "fetchedAt": "2026-12-09T12:49:04Z",
           "observationId": "fdfbdcc90415050a1718eb57"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-f5ac08a21225ae609eb793ce",
+      "inputHash": "dacd0ab1fe80aced67c5529bf0984effd329efd6f8a3a57612351ec6ba002152",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-e4538727f206ab66f6aec4d9",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "bbc news uk",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4538727f206ab66f6aec4d9"
+        },
+        {
+          "id": "news-e4538727f206ab66f6aec4d9-0",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2j2n42kvyo",
+          "title": "Man discovers he is a dad and grandad at Christmas",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4538727f206ab66f6aec4d9"
+        },
+        {
+          "id": "news-e4538727f206ab66f6aec4d9-1",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo",
+          "title": "Mistletoe claims world record for its super-sized genome",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4538727f206ab66f6aec4d9"
+        },
+        {
+          "id": "news-e4538727f206ab66f6aec4d9-2",
+          "url": "https://www.aol.com/articles/mistletoe-claims-world-record-super-060010000.html",
+          "title": "Mistletoe claims world record for its super-sized genome",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "e4538727f206ab66f6aec4d9"
         }
       ]
     },
@@ -113719,6 +114667,36 @@
       ]
     },
     {
+      "topicId": "topic-fab2f04126b32da946b5a90f",
+      "inputHash": "e9a327cecf0176f78322458dc198890d00caa59f74915ed383ef6985c0a6eea9",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-32cf543498233f31be5b2c3b",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "三浦淳宏",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:50:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "32cf543498233f31be5b2c3b"
+        }
+      ]
+    },
+    {
       "topicId": "topic-fae5eae55122a6e7346f1cce",
       "inputHash": "46c4af958a7a0da7129e2e3eb5b82e94ef73d7cb017c6993e756e760a014a542",
       "generatedAt": "",
@@ -114000,6 +114978,63 @@
           "observedAt": "2026-12-17T14:40:00Z",
           "fetchedAt": "2026-12-17T18:28:01Z",
           "observationId": "6a25a04a2e4efc7b4c771328"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-fbb24e069356319c47d09518",
+      "inputHash": "c8036119b131922316f59c6bada0debdacc87d67727b3e539f90a1def6011a61",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-183106ee8fbe133df7e02778",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "浜田雅功",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "183106ee8fbe133df7e02778"
+        },
+        {
+          "id": "news-183106ee8fbe133df7e02778-0",
+          "url": "https://news.yahoo.co.jp/articles/7e63e3cc9f57b1bc06a28e4963cc12f6c7644cb2",
+          "title": "浜田雅功の両脇にDeNA勢ずらり…佐野恵太が公開した集合ショット 別カットには“ベイユニ姿の芸人”も",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "183106ee8fbe133df7e02778"
+        },
+        {
+          "id": "news-183106ee8fbe133df7e02778-1",
+          "url": "https://www.sanspo.com/article/20261222-22BNIHNYGVJQ3JQGIBFELVTLOA/?outputType=theme_baystars",
+          "title": "DeNA・佐野、緊張も「楽しかった」 フジ系『ジャンクSPORTS』収録参加",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "183106ee8fbe133df7e02778"
+        },
+        {
+          "id": "news-183106ee8fbe133df7e02778-2",
+          "url": "https://www.baseballchannel.jp/npb/307501/2/",
+          "title": "浜田雅功の両脇にDeNA勢ずらり…佐野恵太が公開した集合ショット 別カットには“ベイユニ姿の芸人”も（2ページ目）",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T07:00:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "183106ee8fbe133df7e02778"
         }
       ]
     },
@@ -115341,6 +116376,63 @@
           "observedAt": "2026-12-18T05:50:00Z",
           "fetchedAt": "2026-12-18T06:39:08Z",
           "observationId": "75ae889f46daa38eb4261f23"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-ff1649f6ce8c4c6a266ac899",
+      "inputHash": "37d765dac63742d646b2e50f51240dca0e470330d49aa109d63dac3b235409c2",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-fb55d16041966bf14f0b1633",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "年末ジャンボ",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fb55d16041966bf14f0b1633"
+        },
+        {
+          "id": "news-fb55d16041966bf14f0b1633-0",
+          "url": "https://news.yahoo.co.jp/articles/9a7508e32c40367b025e3c2bef80d5fc5396f35b",
+          "title": "「年末ジャンボ」10億円当たっても家族・同僚と分ければ最高55%課税のリスク 回避方法を税理士指摘",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fb55d16041966bf14f0b1633"
+        },
+        {
+          "id": "news-fb55d16041966bf14f0b1633-1",
+          "url": "https://www.city.sapporo.jp/s016/242549.html",
+          "title": "令和8年度宝くじ幸運アンバサダーがお越しになりました（2026年12月14日）",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fb55d16041966bf14f0b1633"
+        },
+        {
+          "id": "news-fb55d16041966bf14f0b1633-2",
+          "url": "https://article.auone.jp/ec50eae5-ed15-4fd6-b7c7-9e726c308510",
+          "title": "12月25日まで発売「年末ジャンボ」、10億円当たっても家族・同僚と分ければ最高55%課税のリスク 回避方法を税理士指摘",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T06:40:00Z",
+          "fetchedAt": "2026-12-23T07:17:08Z",
+          "observationId": "fb55d16041966bf14f0b1633"
         }
       ]
     },
