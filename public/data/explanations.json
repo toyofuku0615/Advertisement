@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T07:19:07Z",
+  "generatedAt": "2026-12-23T19:38:56Z",
   "providerStatus": {
     "status": "disabled",
     "provider": "none",
     "model": "",
     "message": "新しい話題のAI解説は未生成です。保存済み解説と、見出しからの手がかりを利用できます。",
-    "checkedAt": "2026-12-23T07:19:07Z"
+    "checkedAt": "2026-12-23T19:38:56Z"
   },
   "explanations": [
     {
@@ -1436,7 +1436,7 @@
     },
     {
       "topicId": "topic-018ba331284f017cf9b276dc",
-      "inputHash": "fb950eae9ffa028852301b69e66c08c4ededf75654e5a902e87d45e63c7d721e",
+      "inputHash": "aa1943fd9a89e88a40c463aa69ebb3fc2d7046597fc07ec5b51add03ba6bc5d7",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -1453,42 +1453,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-66153bcd2773afdf53281b81",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "macaulay culkin",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "66153bcd2773afdf53281b81"
-        },
-        {
-          "id": "news-66153bcd2773afdf53281b81-0",
-          "url": "https://www.theguardian.com/film/2026/nov/20/home-alone-sequel-macaulay-culkin",
-          "title": "Home Alone sequel reportedly in development with Macaulay Culkin returning",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "66153bcd2773afdf53281b81"
-        },
-        {
-          "id": "news-66153bcd2773afdf53281b81-1",
-          "url": "https://variety.com/2026/film/news/chris-columbus-home-alone-reboot-reaction-catherine-ohara-1236954497/",
-          "title": "‘Home Alone’ Director Chris Columbus Said Minutes Before New Sequel Was Announced That Another Movie ‘Can’t Happen’ After Catherine O’Hara’s Death",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "66153bcd2773afdf53281b81"
-        },
-        {
-          "id": "news-66153bcd2773afdf53281b81-2",
-          "url": "https://deadline.com/2026/11/home-alone-macaulay-culkin-seth-rogen-evan-goldberg-1237230258/",
-          "title": "‘Home Alone’ Sequel With Macaulay Culkin In Early Works With Seth Rogen & Evan Goldberg Writing & Producing",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "66153bcd2773afdf53281b81"
-        },
         {
           "id": "obs-c16fe2aa5e664a1ca5772cb4",
           "url": "https://trends.google.com/trending/rss?geo=US",
@@ -4426,63 +4390,6 @@
       ]
     },
     {
-      "topicId": "topic-0866a99e11ebe15bd4c8a664",
-      "inputHash": "760de4d6febf7870c65ff1f9d9fbd557ef7d893d337ce9519052f0986b5b3d7a",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-83835e3b940fcdf403185a17",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "ldh",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "83835e3b940fcdf403185a17"
-        },
-        {
-          "id": "news-83835e3b940fcdf403185a17-0",
-          "url": "https://topics.smt.docomo.ne.jp/article/joshi_spa/trend/joshi_spa-1438448?page=4",
-          "title": "最盛期は紅白3組出場のLDHが「5年連続不出場」に。EXILE・三代目以降に立ちはだかった世代交代のリアル",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "83835e3b940fcdf403185a17"
-        },
-        {
-          "id": "news-83835e3b940fcdf403185a17-1",
-          "url": "https://joshi-spa.jp/1438448/3",
-          "title": "最盛期は紅白3組出場のLDHが「5年連続不出場」に。EXILE・三代目以降に立ちはだかった世代交代のリアル",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "83835e3b940fcdf403185a17"
-        },
-        {
-          "id": "news-83835e3b940fcdf403185a17-2",
-          "url": "https://news.livedoor.com/article/detail/32873347/?p=2",
-          "title": "最盛期は紅白3組出場のLDHが「5年連続不出場」に。EXILE・三代目以降に立ちはだかった世代交代のリアル",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "83835e3b940fcdf403185a17"
-        }
-      ]
-    },
-    {
       "topicId": "topic-08682370eb8a9cc8387cc8c3",
       "inputHash": "f63da58fa6f95c247b763f015d8b8e2c884fc098fee831a68da428b522c3c1b5",
       "generatedAt": "",
@@ -4821,6 +4728,63 @@
           "observedAt": "2026-12-21T21:10:00Z",
           "fetchedAt": "2026-12-21T21:40:57Z",
           "observationId": "9ba30e71aabb894a2c12d0ce"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-08cfae3495e57a44cd78afdf",
+      "inputHash": "eb04591ed61515fbab063378f8dea60c502bd8bb259b2294f45902aee80c351e",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-47ef816abfd26197e3b1fd68",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "ohio basketball",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "47ef816abfd26197e3b1fd68"
+        },
+        {
+          "id": "news-47ef816abfd26197e3b1fd68-0",
+          "url": "https://pickdawgz.com/college-basketball-picks/ohio-vs-robert-morris-prediction-12-23-2026-todays-college-basketball-picks/",
+          "title": "Ohio vs Robert Morris Prediction 12/23/2026 Today’s College Basketball Picks",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "47ef816abfd26197e3b1fd68"
+        },
+        {
+          "id": "news-47ef816abfd26197e3b1fd68-1",
+          "url": "https://www.foxsports.com/articles/cbk/robert-morris-hosts-simmons-and-ohio",
+          "title": "Robert Morris hosts Simmons and Ohio",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "47ef816abfd26197e3b1fd68"
+        },
+        {
+          "id": "news-47ef816abfd26197e3b1fd68-2",
+          "url": "https://ohiobobcats.com/news/2026/12/20/general-paw-prints-the-week-ahead-in-ohio-athletics",
+          "title": "PAW PRINTS: The Week Ahead in Ohio Athletics",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "47ef816abfd26197e3b1fd68"
         }
       ]
     },
@@ -6787,6 +6751,63 @@
       ]
     },
     {
+      "topicId": "topic-0d73f347e7fb2e6f1b30335b",
+      "inputHash": "be0468d4e4e14e3c6c0c486a5c7c7f2ba6187d9cc906e29be0b2fc6a5a1d2abb",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-71c46d63411717ce03ebef0e",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "알아흘리 사우디 대 알나스르",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "71c46d63411717ce03ebef0e"
+        },
+        {
+          "id": "news-71c46d63411717ce03ebef0e-0",
+          "url": "https://khelnow.com/football/al-ahli-vs-al-nassr-key-talking-points-saudi-super-cup-final-202612",
+          "title": "Al Ahli 1-3 Al Nassr - Five key talking points from Saudi Super Cup Final",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "71c46d63411717ce03ebef0e"
+        },
+        {
+          "id": "news-71c46d63411717ce03ebef0e-1",
+          "url": "https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2203698",
+          "title": "cr7: Saudi Super Cup (Dec 23, 2026) Live : Al Ahli vs Al Nassr Live updates",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "71c46d63411717ce03ebef0e"
+        },
+        {
+          "id": "news-71c46d63411717ce03ebef0e-2",
+          "url": "https://khelnow.com/football/will-ivan-toney-play-al-ahli-vs-al-nassr-saudi-super-cup-202612",
+          "title": "Will Ivan Toney play tonight in Al Ahli vs Al Nassr Saudi Super Cup 2026 final?",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "71c46d63411717ce03ebef0e"
+        }
+      ]
+    },
+    {
       "topicId": "topic-0d851b4ed0a9d170306893ac",
       "inputHash": "00acb4271c6d7b031efb0fded0f4dcbd07d425233cf5090531e598c3b715e7ba",
       "generatedAt": "",
@@ -6933,63 +6954,6 @@
           "observedAt": "2026-12-23T07:00:00Z",
           "fetchedAt": "2026-12-23T07:17:08Z",
           "observationId": "da40ecaf5f5182a1d8338d17"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-0dd46f3fd7cf78263f282d26",
-      "inputHash": "cca914233b8af495b26fa3e926181f78e2827c8aca8ec47dc3529cb2ab86fd4a",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-a6cecfc60f0dd2cf4db3aa98",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "老後2000万円問題",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a6cecfc60f0dd2cf4db3aa98"
-        },
-        {
-          "id": "news-a6cecfc60f0dd2cf4db3aa98-0",
-          "url": "https://news.yahoo.co.jp/articles/5fd80500ddccf85a383be2c79f228ffdac185741?page=2",
-          "title": "おひとりさま70歳代「平均貯蓄額と年金の平均月額、毎月の家計収支」はいくらか（LIMO）",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a6cecfc60f0dd2cf4db3aa98"
-        },
-        {
-          "id": "news-a6cecfc60f0dd2cf4db3aa98-1",
-          "url": "https://president.jp/articles/-/121958?page=1",
-          "title": "これを失うと定年後はテレビ漬けになる…平均貯蓄2000万円超の高齢者から｢やりたいこと｣を奪う\"意外なもの\"",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a6cecfc60f0dd2cf4db3aa98"
-        },
-        {
-          "id": "news-a6cecfc60f0dd2cf4db3aa98-2",
-          "url": "https://diamond.jp/articles/-/402363",
-          "title": "老後に「やるんじゃなかった」と思うお金の使い方――ムダ遣いよりも罪深いワースト1",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a6cecfc60f0dd2cf4db3aa98"
         }
       ]
     },
@@ -7222,6 +7186,63 @@
       ]
     },
     {
+      "topicId": "topic-0e9ed0fdedbc03d3a1c0fb89",
+      "inputHash": "f18aa6082e2c75116d9d9681a05520268c01944be1cfcc9a4a80b6653345b872",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-6c2a3b64a2f4bc4b2250ed83",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "제주대 학생회장",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T13:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "6c2a3b64a2f4bc4b2250ed83"
+        },
+        {
+          "id": "news-6c2a3b64a2f4bc4b2250ed83-0",
+          "url": "https://www.jejusori.net/news/articleView.html?idxno=509604",
+          "title": "제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 심야 대치",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T13:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "6c2a3b64a2f4bc4b2250ed83"
+        },
+        {
+          "id": "news-6c2a3b64a2f4bc4b2250ed83-1",
+          "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806777",
+          "title": "[사설] 탄핵소추 '규탄' 놓고 제주대 학생총회 파행…'원칙' 어기면 민주주의는 없다",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T13:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "6c2a3b64a2f4bc4b2250ed83"
+        },
+        {
+          "id": "news-6c2a3b64a2f4bc4b2250ed83-2",
+          "url": "https://www.news1.kr/local/jeju/6397275",
+          "title": "제주대 학생총회 파행 후폭풍…총학생회 탄핵 추진",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T13:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "6c2a3b64a2f4bc4b2250ed83"
+        }
+      ]
+    },
+    {
       "topicId": "topic-0eb60f8de6d014912d31d7c0",
       "inputHash": "83adceff5edd335bb91ea155aadf66fde304a07e9967d6e6a6b3ab59cdef3038",
       "generatedAt": "",
@@ -7336,63 +7357,6 @@
       ]
     },
     {
-      "topicId": "topic-0ef4ebb7d73dd1cba90b1137",
-      "inputHash": "99f278371427b433eb8f3bf3817b18745249f50964be50ecf3dd01ad1a189f15",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-f510a395ab35fb4cc8f6115a",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "sam houser",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f510a395ab35fb4cc8f6115a"
-        },
-        {
-          "id": "news-f510a395ab35fb4cc8f6115a-0",
-          "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
-          "title": "Grand Theft Auto VI Now Available",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f510a395ab35fb4cc8f6115a"
-        },
-        {
-          "id": "news-f510a395ab35fb4cc8f6115a-1",
-          "url": "https://variety.com/2026/gaming/news/gta-6-sales-billions-first-day-1236954198/",
-          "title": "‘GTA 6’ Hits Massive $3.79 Billion in First-Day Sales",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f510a395ab35fb4cc8f6115a"
-        },
-        {
-          "id": "news-f510a395ab35fb4cc8f6115a-2",
-          "url": "http://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
-          "title": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f510a395ab35fb4cc8f6115a"
-        }
-      ]
-    },
-    {
       "topicId": "topic-0f3b621724f3f151808af48f",
       "inputHash": "5492059d52e515f291010577b2007274bbdb3baad39173154066e27c6ba6304d",
       "generatedAt": "",
@@ -7503,63 +7467,6 @@
           "observedAt": "2026-11-26T20:50:00Z",
           "fetchedAt": "2026-11-26T22:22:24Z",
           "observationId": "c5c20f7f7078c24f35bc986f"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-0fb16c1940975970356e79b9",
-      "inputHash": "ff2a1bd92aa47940edfd3a9ff69addccbcc418737df94907724d2997cc980ab6",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-ab94b0e18a78e0cd721154cd",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "car accident lawyer",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ab94b0e18a78e0cd721154cd"
-        },
-        {
-          "id": "news-ab94b0e18a78e0cd721154cd-0",
-          "url": "https://unn.ua/en/news/the-lawyer-for-the-family-of-the-girl-who-died-in-a-traffic-accident-involving-an-nabu-detective-is-ready-to-testify-before-the-temporary-investigative-commission-about-pressure-and-the-dragging-out-of-the-investigation",
-          "title": "The lawyer for the family of the girl who died in a traffic accident involving an NABU detective is ready to testify before the Verkhovna Rada’s Temporary Special Commission about pressure and delays in the investigation",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ab94b0e18a78e0cd721154cd"
-        },
-        {
-          "id": "news-ab94b0e18a78e0cd721154cd-1",
-          "url": "https://unn.ua/en/news/are-you-concerned-about-the-national-anti-corruption-bureau-how-the-case-involving-a-fatal-dtp-caused-by-an-nabu-detective-has-still-not-reached-court-after-8-years",
-          "title": "\"Are you concerned about the National Anti-Corruption Bureau…\": how the case involving a fatal traffic accident involving an NABU detective has still not reached court after 8 years",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ab94b0e18a78e0cd721154cd"
-        },
-        {
-          "id": "news-ab94b0e18a78e0cd721154cd-2",
-          "url": "https://www.limapagi.id/en/lawyer-challenges-nabu-crash-investigation",
-          "title": "Lawyer Seeks Parliamentary Review of 2018 NABU Crash Case",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ab94b0e18a78e0cd721154cd"
         }
       ]
     },
@@ -9715,63 +9622,6 @@
       ]
     },
     {
-      "topicId": "topic-1468eaf29e3a30cfc509017b",
-      "inputHash": "6d6b15106895ce365ccef0ba7923e84d95b636ccf78b81b9b52afbda11114325",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-82ca2b213f0cfb62e6bb85c6",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "vicki gta 6 voice actor",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "82ca2b213f0cfb62e6bb85c6"
-        },
-        {
-          "id": "news-82ca2b213f0cfb62e6bb85c6-0",
-          "url": "https://escorenews.com/en/article/82871-can-you-romance-vicki-in-gta-6-how-to-see-her-naked-in-strip-club-and-order-a-private-dance",
-          "title": "Can you romance Vicki in GTA 6. How to see her naked in strip club and order a private dance",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "82ca2b213f0cfb62e6bb85c6"
-        },
-        {
-          "id": "news-82ca2b213f0cfb62e6bb85c6-1",
-          "url": "https://www.gamingbible.com/news/gta-6-vicki-fans-obsessed-774161-20261122",
-          "title": "Bye Mandy, GTA 6 players have moved onto being infatuated with goth girl Vicki",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "82ca2b213f0cfb62e6bb85c6"
-        },
-        {
-          "id": "news-82ca2b213f0cfb62e6bb85c6-2",
-          "url": "https://bsinews.id/en/taryn-manning-vicki-gta-six",
-          "title": "Taryn Manning Voices Vicki in Grand Theft Auto VI",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "82ca2b213f0cfb62e6bb85c6"
-        }
-      ]
-    },
-    {
       "topicId": "topic-1477e00d5b4f04e46b1bd72c",
       "inputHash": "6869b3721f4b5fde36665136b4a93e4af890a740ab2869e7631f251ffa6c6797",
       "generatedAt": "",
@@ -11341,6 +11191,63 @@
       ]
     },
     {
+      "topicId": "topic-18eba5323065c15c2466b8f7",
+      "inputHash": "5d1a53dabcf46713ea89638cfb661ab18991a294d68070cdc60e94ef4c7984c7",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-7493fa7f878dedd01eadc29d",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "al-ahli vs al-nassr",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7493fa7f878dedd01eadc29d"
+        },
+        {
+          "id": "news-7493fa7f878dedd01eadc29d-0",
+          "url": "https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2203677",
+          "title": "[Final]#@Saudi Super Cup: Al Ahli vs Al Nassr Live",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7493fa7f878dedd01eadc29d"
+        },
+        {
+          "id": "news-7493fa7f878dedd01eadc29d-1",
+          "url": "https://www.stalbertgazette.com/classifieds/homes-rentals-and-real-estate/open-houses/2203745",
+          "title": "Live CR-7: Saudi Super Cup Live : Al Nassr vs Al Ahli Live updates",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7493fa7f878dedd01eadc29d"
+        },
+        {
+          "id": "news-7493fa7f878dedd01eadc29d-2",
+          "url": "https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2203698",
+          "title": "cr7: Saudi Super Cup (Dec 23, 2026) Live : Al Ahli vs Al Nassr Live updates",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7493fa7f878dedd01eadc29d"
+        }
+      ]
+    },
+    {
       "topicId": "topic-192cfff9c5ace2f1710a920b",
       "inputHash": "255cbb1277482f7a02f0029152465829307633831d84d2bdaf86d29181480bc0",
       "generatedAt": "",
@@ -11512,6 +11419,63 @@
       ]
     },
     {
+      "topicId": "topic-1a3f30e8025d2e61afff0ef1",
+      "inputHash": "ae436f2769b20e46be176a8ac01a300d09172fbe70f535fdb0c4dbb17dd7ee76",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-d80ba0dd8466f5eb0e9a93f0",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "marco pierre white",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "d80ba0dd8466f5eb0e9a93f0"
+        },
+        {
+          "id": "news-d80ba0dd8466f5eb0e9a93f0-0",
+          "url": "https://www.independent.co.uk/news/uk/crime/marco-pierre-white-jr-domestic-violence-jail-b3107731.html",
+          "title": "Marco Pierre White Jr facing jail after domestic violence charge",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "d80ba0dd8466f5eb0e9a93f0"
+        },
+        {
+          "id": "news-d80ba0dd8466f5eb0e9a93f0-1",
+          "url": "https://www.lbc.co.uk/article/marco-pierre-white-christmas-prison-assault-5Hjdpr7_2/",
+          "title": "Marco Pierre White Jr to spend Christmas in prison following domestic violence charge",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "d80ba0dd8466f5eb0e9a93f0"
+        },
+        {
+          "id": "news-d80ba0dd8466f5eb0e9a93f0-2",
+          "url": "https://www.express.co.uk/celebrity-news/2276647/marco-pierre-white-jr-charged-assault",
+          "title": "Marco Pierre White Jr charged with assault days after mother's death",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "d80ba0dd8466f5eb0e9a93f0"
+        }
+      ]
+    },
+    {
       "topicId": "topic-1a40ff74d9aebb8eb4010d6f",
       "inputHash": "da296c2ed538b18ec106f0a801f96f07205d2e28f36322f1df9a514af06f7313",
       "generatedAt": "",
@@ -11679,6 +11643,63 @@
           "observedAt": "2026-12-23T06:00:00Z",
           "fetchedAt": "2026-12-23T07:17:08Z",
           "observationId": "c3536b5067f89e85fc6f8181"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-1aa68996c177cd307fa0ba74",
+      "inputHash": "70264d927767f0f893b943ba4303220fd5f3944ea5a079629507db5353432fbf",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-9ed94adf07a96c7faf8b5db6",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "russo brothers avengers: secret wars",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9ed94adf07a96c7faf8b5db6"
+        },
+        {
+          "id": "news-9ed94adf07a96c7faf8b5db6-0",
+          "url": "https://www.cbr.com/russo-brothers-officially-address-possible-avengers-doomsday-directors-cut/",
+          "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9ed94adf07a96c7faf8b5db6"
+        },
+        {
+          "id": "news-9ed94adf07a96c7faf8b5db6-1",
+          "url": "https://gizmodo.com/no-avengers-doomsday-didnt-cut-any-crucial-scenes-2000856292",
+          "title": "No, ‘Avengers: Doomsday’ Didn’t Cut Any Crucial Scenes",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9ed94adf07a96c7faf8b5db6"
+        },
+        {
+          "id": "news-9ed94adf07a96c7faf8b5db6-2",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+          "title": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9ed94adf07a96c7faf8b5db6"
         }
       ]
     },
@@ -14407,63 +14428,6 @@
       ]
     },
     {
-      "topicId": "topic-2309bdf8c368423929916d1c",
-      "inputHash": "186b15e4c391ee45948f71aabc67704ff4527b588c782190dd4ca42bd9155c88",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-498690829949d4b9443e0a23",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "concerts",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "498690829949d4b9443e0a23"
-        },
-        {
-          "id": "news-498690829949d4b9443e0a23-0",
-          "url": "https://ktla.com/news/california/9-people-shot-at-norteno-gang-concert-in-northern-california-sheriffs-office-says/",
-          "title": "9 people shot at Norteño gang concert in Northern California, sheriff’s office says",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "498690829949d4b9443e0a23"
-        },
-        {
-          "id": "news-498690829949d4b9443e0a23-1",
-          "url": "https://kmph.com/news/local/tulare-county-deputies-say-9-shot-at-unsanctioned-private-concert",
-          "title": "9 people injured in alleged gang related shooting at an unsanctioned concert, deputies say",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "498690829949d4b9443e0a23"
-        },
-        {
-          "id": "news-498690829949d4b9443e0a23-2",
-          "url": "https://abc30.com/post/multiple-people-shot-during-party-strathmore-deputies-say/20065547/",
-          "title": "Tulare County Sheriff's Office releases new details after 9 people shot at private concert",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "498690829949d4b9443e0a23"
-        }
-      ]
-    },
-    {
       "topicId": "topic-2332803676bae099b0c2b923",
       "inputHash": "75e6ddb6832c71913e87aa21cbba136065e2b09dcd1e4556c0ebc725fef576ee",
       "generatedAt": "",
@@ -16011,63 +15975,6 @@
           "observedAt": "2026-12-20T17:20:00Z",
           "fetchedAt": "2026-12-20T17:48:01Z",
           "observationId": "656d0f2754b51f2f0b2b24ed"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-2630d5dab4b3f719c23927ef",
-      "inputHash": "97a75cba0088b9b9f7a1b2d5703116036b5eae5eadff7fcb5a84993fcf5fb824",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-b0054a6c6a6c8773f9822788",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "山川穂高",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b0054a6c6a6c8773f9822788"
-        },
-        {
-          "id": "news-b0054a6c6a6c8773f9822788-0",
-          "url": "https://news.yahoo.co.jp/articles/81346edb027694c83fe05110fe3fb178fbbae5bc",
-          "title": "【ソフトバンク】山川穂高、誕生日に衝撃投稿 成績不振謝罪、YouTube開設発表、最後は…（日刊スポーツ）",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b0054a6c6a6c8773f9822788"
-        },
-        {
-          "id": "news-b0054a6c6a6c8773f9822788-1",
-          "url": "https://www.chunichi.co.jp/article/1343548",
-          "title": "【実際の投稿】山川穂高、巨人・坂本らと談笑も…衝撃の体験を告白",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b0054a6c6a6c8773f9822788"
-        },
-        {
-          "id": "news-b0054a6c6a6c8773f9822788-2",
-          "url": "https://sportsbull.jp/p/2462755/",
-          "title": "ソフトバンク・山川が誕生日前日に誓い 「３５歳の目標は３５本ホームラン、３５回お立ち台、３５回ベンチで大きい声」 坂本、秋広との３Ｓなど投稿",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b0054a6c6a6c8773f9822788"
         }
       ]
     },
@@ -18589,6 +18496,63 @@
       ]
     },
     {
+      "topicId": "topic-2be17413ec0c0cc878025d77",
+      "inputHash": "386ee9a266f2129716bf4449ff8a77c2b70816c2247ed2e42c2831a33b5c6510",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-1766dbf0e177f770038de1ce",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "louisiana vs jax state",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "1766dbf0e177f770038de1ce"
+        },
+        {
+          "id": "news-1766dbf0e177f770038de1ce-0",
+          "url": "https://www.actionnetwork.com/ncaaf/college-football-picks-predictions-best-bets-ncaaf-wednesday-december-23",
+          "title": "College Football Picks, Predictions: Our 4 Best Bets for Wednesday, Dec. 23",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "1766dbf0e177f770038de1ce"
+        },
+        {
+          "id": "news-1766dbf0e177f770038de1ce-1",
+          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-get-50-bonus-stanford-oregon-state-liberty-new-mexico-college-football/",
+          "title": "Novig promo code CBSSPORTS: Get $50 bonus for Stanford-Oregon State, Liberty-New Mexico, college football",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "1766dbf0e177f770038de1ce"
+        },
+        {
+          "id": "news-1766dbf0e177f770038de1ce-2",
+          "url": "https://bizneworleans.com/the-19m-business-of-the-new-orleans-bowl/",
+          "title": "The $19M Business of the New Orleans Bowl",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "1766dbf0e177f770038de1ce"
+        }
+      ]
+    },
+    {
       "topicId": "topic-2c65b0537fe996ce06a98925",
       "inputHash": "c2bc6ff941e195f64d1e30765bd41c58491404b7a693cebdbd40cbd7ab76c503",
       "generatedAt": "",
@@ -18642,63 +18606,6 @@
           "observedAt": "2026-11-24T10:40:00Z",
           "fetchedAt": "2026-11-24T10:57:51Z",
           "observationId": "5248006e9dbe6ce428dd4e1d"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-2c78a4db37ee330c617a4979",
-      "inputHash": "f545c90a777f7ce1309d9d2a45fe0ba39173dcaade69269fbc689fcb940afbda",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-9c85e69233a2c3dcaad088c9",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "韓国総合株価指数",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "9c85e69233a2c3dcaad088c9"
-        },
-        {
-          "id": "news-9c85e69233a2c3dcaad088c9-0",
-          "url": "https://news.yahoo.co.jp/articles/13ce7927b44c026a6a4d02b5f6b8b524a82bb3c1",
-          "title": "韓国個人投資家は563兆ウォン損失で借金苦…外国人は224兆ウォン売却（朝鮮日報日本語版）",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "9c85e69233a2c3dcaad088c9"
-        },
-        {
-          "id": "news-9c85e69233a2c3dcaad088c9-1",
-          "url": "https://www.reuters.com/jp/markets/japan/VS52XSAJCJIEPGU2JFDVWI76RU-2026-11-20/",
-          "title": "アングル：ＡＩブームの恩恵届かぬ韓国個人投資家、株乱高下で消費も冷え込む",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "9c85e69233a2c3dcaad088c9"
-        },
-        {
-          "id": "news-9c85e69233a2c3dcaad088c9-2",
-          "url": "https://japanese.joins.com/JArticle/357968",
-          "title": "「ブラックマンデー」の懸念に…証券市場安定ファンド稼働に着手する韓国政府",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "9c85e69233a2c3dcaad088c9"
         }
       ]
     },
@@ -19554,6 +19461,63 @@
           "observedAt": "2026-12-15T09:30:00Z",
           "fetchedAt": "2026-12-15T10:50:26Z",
           "observationId": "0e9ce8d01d00f9cf59162134"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-2e9c69a57deac6780d59f0f7",
+      "inputHash": "046d8fecdfde1beec2c43212dcc8c07eaf46f9946269750f1b55552afdde1807",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-efa46d0bc7c95bddbef97f80",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "jax state football",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "efa46d0bc7c95bddbef97f80"
+        },
+        {
+          "id": "news-efa46d0bc7c95bddbef97f80-0",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
+          "title": "Iowa vs. Notre Dame (Jan 1, 2027) Live Score",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "efa46d0bc7c95bddbef97f80"
+        },
+        {
+          "id": "news-efa46d0bc7c95bddbef97f80-1",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings",
+          "title": "Lions 27-24 Vikings (Dec 20, 2026) Final Score",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "efa46d0bc7c95bddbef97f80"
+        },
+        {
+          "id": "news-efa46d0bc7c95bddbef97f80-2",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401938765",
+          "title": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Box Score",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "efa46d0bc7c95bddbef97f80"
         }
       ]
     },
@@ -24377,7 +24341,7 @@
     },
     {
       "topicId": "topic-3cde097cfdeaa2736fbc7eae",
-      "inputHash": "096873c181d7541431c667aa49858c7b48c049c972fb19d9fdd86065e3db7268",
+      "inputHash": "ba77ff86add850b09d150eb4e93c982985634c84b6d05e7c10d3ad9e0f6603c5",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -24402,6 +24366,15 @@
           "observedAt": "2026-11-29T08:00:00Z",
           "fetchedAt": "2026-11-29T08:49:04Z",
           "observationId": "30200d4976e0551949deb9ea"
+        },
+        {
+          "id": "obs-d85deb9d2e6c6110d87075c5",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "二宮和也",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T17:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "d85deb9d2e6c6110d87075c5"
         }
       ]
     },
@@ -25377,63 +25350,6 @@
           "observedAt": "2026-12-03T15:30:00Z",
           "fetchedAt": "2026-12-03T15:53:28Z",
           "observationId": "7d7a67f45e148f6a816e5e0b"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-3e958a3f1eda578e4363a45a",
-      "inputHash": "e8aab16ccd93962d748fcd0764c36efbab9ab32cbe0bb4d8ea7740dfaee57f66",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-a66e7539d6fc5c1331f3970a",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "stranger things",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a66e7539d6fc5c1331f3970a"
-        },
-        {
-          "id": "news-a66e7539d6fc5c1331f3970a-0",
-          "url": "https://www.al.com/alabamafootball/2026/11/stranger-things-actress-makes-guest-appearance-at-alabama-football-game.html",
-          "title": "‘Stranger Things’ actress makes guest appearance at Alabama football game",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a66e7539d6fc5c1331f3970a"
-        },
-        {
-          "id": "news-a66e7539d6fc5c1331f3970a-1",
-          "url": "https://demokratis.co.id/en/stranger-things-cast-finale-theory",
-          "title": "Stranger Things Cast Rejects Secret Episode Theory as Craig Joins Alabama",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a66e7539d6fc5c1331f3970a"
-        },
-        {
-          "id": "news-a66e7539d6fc5c1331f3970a-2",
-          "url": "https://www.reutersconnect.com/item/nov-21-2026-tuscaloosa-al-usa-calista-craig-an-actress-who-is-in-the-cast-of-stranger-things-dances-with-the-alabama/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0MTY1MjM",
-          "title": "Licensable picture: Nov 21, 2026; Tuscaloosa, AL, USA; Calista Craig, an actress who is in the cast of Stranger Things, dances with the Alabama",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "a66e7539d6fc5c1331f3970a"
         }
       ]
     },
@@ -26737,63 +26653,6 @@
       ]
     },
     {
-      "topicId": "topic-4133015b065260e3a2888bff",
-      "inputHash": "a6e0a99a9ef49a1ff77ddece869f8607f3f5ea8767f62c7dc50aac6ea307a4da",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-6f8d4a7b1092299f9f7335ba",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "拠出",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6f8d4a7b1092299f9f7335ba"
-        },
-        {
-          "id": "news-6f8d4a7b1092299f9f7335ba-0",
-          "url": "https://news.yahoo.co.jp/articles/eb3db7a7ebbfecb39df1e52b7112da02abfa16e5",
-          "title": "イデコ拠出限度額12月引き上げ 月7千円増、加入年齢も拡大（共同通信）",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6f8d4a7b1092299f9f7335ba"
-        },
-        {
-          "id": "news-6f8d4a7b1092299f9f7335ba-1",
-          "url": "https://smart.shimotsuke.co.jp/articles/-/1464549",
-          "title": "イデコ拠出限度額１２月引き上げ",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6f8d4a7b1092299f9f7335ba"
-        },
-        {
-          "id": "news-6f8d4a7b1092299f9f7335ba-2",
-          "url": "https://media.rakuten-sec.net/articles/-/54091",
-          "title": "iDeCoの商品選び「ファンド名」より先に確かめたい五つのチェックポイント",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6f8d4a7b1092299f9f7335ba"
-        }
-      ]
-    },
-    {
       "topicId": "topic-41bacda4e9da5356094ec0fb",
       "inputHash": "63804e89da483291f615aa9a9e1d19614490ce4cb59d0804e9ae700ce7930a45",
       "generatedAt": "",
@@ -27777,6 +27636,63 @@
           "observedAt": "2026-12-22T19:40:00Z",
           "fetchedAt": "2026-12-22T19:55:27Z",
           "observationId": "1feff1bdede581135d516b17"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-43a5247b0c80ff6c1bffa0e7",
+      "inputHash": "333ebb07ec7ae3931fd282ecb68b42bb00ffed30d6d4d6c4825ebb25f26f2520",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-ee399cfcf68e86daf882a896",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "심형탁",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ee399cfcf68e86daf882a896"
+        },
+        {
+          "id": "news-ee399cfcf68e86daf882a896-0",
+          "url": "https://www.donga.com/news/Culture/article/all/20261224/135259692/1",
+          "title": "심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성”",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ee399cfcf68e86daf882a896"
+        },
+        {
+          "id": "news-ee399cfcf68e86daf882a896-1",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/GJQTOZBRMEZGGOBRMYYDGNBZGQ/",
+          "title": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ee399cfcf68e86daf882a896"
+        },
+        {
+          "id": "news-ee399cfcf68e86daf882a896-2",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791651",
+          "title": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ee399cfcf68e86daf882a896"
         }
       ]
     },
@@ -31144,6 +31060,63 @@
       ]
     },
     {
+      "topicId": "topic-4b2ae3602b29f0481641875b",
+      "inputHash": "8f23314ac3783ecb7b32a88aaf0a3d1d74331dd6b6675da93699faa1c6b49283",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-19bf68d96fa2bbc8fe41bbcb",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "有馬 記念 2026 ai 予想",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "19bf68d96fa2bbc8fe41bbcb"
+        },
+        {
+          "id": "news-19bf68d96fa2bbc8fe41bbcb-0",
+          "url": "https://news.netkeiba.com/?pid=news_view&no=353110",
+          "title": "【有馬記念2026】AI評価1位は単勝オッズ想定10倍台 ダノンデサイルを上回る",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "19bf68d96fa2bbc8fe41bbcb"
+        },
+        {
+          "id": "news-19bf68d96fa2bbc8fe41bbcb-1",
+          "url": "https://www.minpo.jp/articles/-/306149",
+          "title": "競馬トピ シェフザーデは皐月賞とＮＨＫマイルＣを視野",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "19bf68d96fa2bbc8fe41bbcb"
+        },
+        {
+          "id": "news-19bf68d96fa2bbc8fe41bbcb-2",
+          "url": "https://www.chunichi.co.jp/article/1356746",
+          "title": "【有力馬の動向】朝日杯FS覇者シェフザーデ、来年はクラシックとマイル路線の両にらみ 野中師「どっちでも行けるように調整」",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "19bf68d96fa2bbc8fe41bbcb"
+        }
+      ]
+    },
+    {
       "topicId": "topic-4b3ab4bb4462c51fb488d699",
       "inputHash": "a9ef7ad2e9ea652bb266c013d15f6c53070b1cd3e8d9a3cdf0bcf839741ccd01",
       "generatedAt": "",
@@ -31609,6 +31582,63 @@
       ]
     },
     {
+      "topicId": "topic-4c43c81480cc4aa3b89f4a9e",
+      "inputHash": "da197af84d75c713961ffba1dafa01ea5c203c17f108252f9b7784f066ad152c",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-c50819a033b69e10d1c0626f",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "パトリックウィズダム",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T17:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c50819a033b69e10d1c0626f"
+        },
+        {
+          "id": "news-c50819a033b69e10d1c0626f-0",
+          "url": "https://cubbiescrib.com/former-cubs-power-threat-is-already-headed-back-overseas-after-brief-mariners-stint",
+          "title": "Former Cubs power threat is already headed back overseas after brief Mariners stint",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T17:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c50819a033b69e10d1c0626f"
+        },
+        {
+          "id": "news-c50819a033b69e10d1c0626f-1",
+          "url": "https://heavy.com/sports/mlb/chicago-cubs/5-year-slugger-signs-new-team/",
+          "title": "Chicago Cubs 5-Year Slugger Suddenly Signs With New Team",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T17:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c50819a033b69e10d1c0626f"
+        },
+        {
+          "id": "news-c50819a033b69e10d1c0626f-2",
+          "url": "https://www.rotowire.com/baseball/headlines/patrick-wisdom-news-headed-back-overseas-1028947",
+          "title": "Patrick Wisdom News: Headed back overseas",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T17:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c50819a033b69e10d1c0626f"
+        }
+      ]
+    },
+    {
       "topicId": "topic-4c74dc3a99dbd1ef79d03cdf",
       "inputHash": "bf2d499ea9611dedc391e4c1cad1d2f6ca8b33e0653e14ed14bf51374e2991b7",
       "generatedAt": "",
@@ -31776,6 +31806,63 @@
           "observedAt": "2026-12-13T04:30:00Z",
           "fetchedAt": "2026-12-13T05:14:16Z",
           "observationId": "c51570d48daf10f1e396444b"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-4ce74f6df3fb45fbc555b010",
+      "inputHash": "20ad2fd22eea21c17b05302d3b9eac77bc0c37a5676fcfc56d24bcb95aa5fe1f",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-765be2d70382b029fecacd25",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "김희애",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "765be2d70382b029fecacd25"
+        },
+        {
+          "id": "news-765be2d70382b029fecacd25-0",
+          "url": "https://sports.donga.com/ent/article/all/20261223/135253247/1",
+          "title": "김희애, ♥노상현과 끈적 눈빛…다 줄 기세 (골드디거)",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "765be2d70382b029fecacd25"
+        },
+        {
+          "id": "news-765be2d70382b029fecacd25-1",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/23/GUYDAM3CMRTDIOLGGVQTQNDDMQ/",
+          "title": "김희애 목에 밀착한 노상현, 단추 풀어내며 치명적 무드…'골드디거' 포스터 공개",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "765be2d70382b029fecacd25"
+        },
+        {
+          "id": "news-765be2d70382b029fecacd25-2",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919818",
+          "title": "김희애, 23세 연하와 아슬아슬 로맨스 끝 \"스태프들 고마워\"",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T14:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "765be2d70382b029fecacd25"
         }
       ]
     },
@@ -32346,63 +32433,6 @@
           "observedAt": "2026-11-26T09:00:00Z",
           "fetchedAt": "2026-11-26T09:33:12Z",
           "observationId": "aea3f34c88c586ff97e419df"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-4e07b17f1c5352b67853a324",
-      "inputHash": "d34830b8f311f6903474c6b91d3edfa5d5c9f3ef5601544d16c45c0eb14ec378",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-f804f4097145e202d87d05ea",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "lululemon black friday",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f804f4097145e202d87d05ea"
-        },
-        {
-          "id": "news-f804f4097145e202d87d05ea-0",
-          "url": "https://shopping.yahoo.com/deals/breaking-news/article/the-best-lululemon-black-friday-finds-include-deep-discounts-on-align-leggings-scuba-hoodies-and-belt-bags-131405859.html",
-          "title": "The best Lululemon Black Friday finds include deep discounts on Align leggings, Scuba hoodies and belt bags",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f804f4097145e202d87d05ea"
-        },
-        {
-          "id": "news-f804f4097145e202d87d05ea-1",
-          "url": "https://www.goodhousekeeping.com/what-to-buy/clothing/g74465861/black-friday-clothing-deals-2026/",
-          "title": "I Shopped Hundreds of Black Friday Clothing Deals—15 Best Sales From Aritzia, Lululemon, Quince That Are Live Now",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f804f4097145e202d87d05ea"
-        },
-        {
-          "id": "news-f804f4097145e202d87d05ea-2",
-          "url": "https://www.travelandleisure.com/lululemon-black-friday-early-finds-november-2026-12251691",
-          "title": "Lululemon Quietly Added Its Popular Align Leggings to Its ‘We Made Too Much’ Section for as Low as $49",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "f804f4097145e202d87d05ea"
         }
       ]
     },
@@ -34396,63 +34426,6 @@
       ]
     },
     {
-      "topicId": "topic-5346b80dfc6157b71652e554",
-      "inputHash": "d168820526faa97a796100818fd88d44b683a2d743d432b3bbf27774455a783c",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-6868d31dfa5419d86b7eb187",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "folarin balogun",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6868d31dfa5419d86b7eb187"
-        },
-        {
-          "id": "news-6868d31dfa5419d86b7eb187-0",
-          "url": "https://www.tntsports.co.uk/football/transfers/2026-2027/folarin-balogun-manchester-united-mauricio-pochettino-arsenal-finn-jeltsch_sto23357802/story.shtml",
-          "title": "Pochettino gets come and get me plea from striker - Paper Round",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6868d31dfa5419d86b7eb187"
-        },
-        {
-          "id": "news-6868d31dfa5419d86b7eb187-1",
-          "url": "https://utdreport.co.uk/2026/11/16/romano-man-utd-joshua-zirkzee-folarin-balogun/",
-          "title": "Romano ‘wouldn’t be surprised’ if Man Utd replace Zirkzee with Pochettino favourite in January",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6868d31dfa5419d86b7eb187"
-        },
-        {
-          "id": "news-6868d31dfa5419d86b7eb187-2",
-          "url": "https://sports.yahoo.com/articles/always-encouraged-ineos-red-alert-000000772.html",
-          "title": "‘He’s always encouraged…’: INEOS will be on red alert after potential Jan striker signing lavishes praise on Pochettino",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6868d31dfa5419d86b7eb187"
-        }
-      ]
-    },
-    {
       "topicId": "topic-539dac8be71698d575ae51d1",
       "inputHash": "4281e3ffddaf4739e2d3a77a61873c4980b7cf216ab8003b6611a186b546632b",
       "generatedAt": "",
@@ -34638,6 +34611,63 @@
           "observedAt": "2026-12-17T06:50:00Z",
           "fetchedAt": "2026-12-17T07:19:49Z",
           "observationId": "23f09a0052713aea6ae7c8dd"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-53f9a3ebf2f66706590f332d",
+      "inputHash": "ee793e024ff3e986867cb19c7100d11e1e1db9c54fa06ebdf14f2a4d4cb8c064",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-15613738197534a630da1971",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "lottery uk",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "15613738197534a630da1971"
+        },
+        {
+          "id": "news-15613738197534a630da1971-0",
+          "url": "https://www.telegraph.co.uk/news/2026/12/20/three-lotto-winners-scoop-28m-each/",
+          "title": "Three Lotto winners scoop £2.8m each",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "15613738197534a630da1971"
+        },
+        {
+          "id": "news-15613738197534a630da1971-1",
+          "url": "https://www.thesun.co.uk/news/41442382/lotto-thunderball-results-december-19-2026/",
+          "title": "Lotto results LIVE: National Lottery numbers tonight, December 19, 2026",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "15613738197534a630da1971"
+        },
+        {
+          "id": "news-15613738197534a630da1971-2",
+          "url": "https://www.express.co.uk/news/uk/2275614/national-lottery-winning-numbers-december-19-live",
+          "title": "Full Lotto results with Thunderball on December 19 as £8.4m jackpot ‘must be won’",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "15613738197534a630da1971"
         }
       ]
     },
@@ -36840,6 +36870,63 @@
           "observedAt": "2026-11-27T07:10:00Z",
           "fetchedAt": "2026-11-27T09:41:56Z",
           "observationId": "50828dc0d2d7e83a39f859ce"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-5a47b38f94a16b34ce47b999",
+      "inputHash": "6a54c50ef256e179752c6cc633abfbe2d6f2165b2760797147a5a05cd626911e",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-7658a17a6030d9b6e4e1dde9",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "ユナイテッドアローズ",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7658a17a6030d9b6e4e1dde9"
+        },
+        {
+          "id": "news-7658a17a6030d9b6e4e1dde9-0",
+          "url": "https://news.yahoo.co.jp/articles/9d250793d9aaa73783a9bc21523011c99ba81190",
+          "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7658a17a6030d9b6e4e1dde9"
+        },
+        {
+          "id": "news-7658a17a6030d9b6e4e1dde9-1",
+          "url": "https://japan.cnet.com/article/35256815/",
+          "title": "ユナイテッドアローズ、約542万人分の個人情報流出 カード番号の一部や購入履歴も",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7658a17a6030d9b6e4e1dde9"
+        },
+        {
+          "id": "news-7658a17a6030d9b6e4e1dde9-2",
+          "url": "https://article.auone.jp/628eb6eb-bf79-4c37-9f52-ef5149beb417",
+          "title": "ユナイテッドアローズに不正アクセス、約542万人分の個人情報が漏えい カード番号の一部や購入履歴も",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7658a17a6030d9b6e4e1dde9"
         }
       ]
     },
@@ -41284,6 +41371,99 @@
       ]
     },
     {
+      "topicId": "topic-655aac34b9fdca1e6e094068",
+      "inputHash": "6e15733b28de830ac346b948aa09f0cd34538c380667687d9acdbcbadd9bcaa0",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-281f1e4127b3b3131f79d985",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "al nassr",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "281f1e4127b3b3131f79d985"
+        },
+        {
+          "id": "news-281f1e4127b3b3131f79d985-0",
+          "url": "https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFXOElOUg",
+          "title": "Licensable picture: Logo of fashion house Dior in Paris",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "281f1e4127b3b3131f79d985"
+        },
+        {
+          "id": "news-281f1e4127b3b3131f79d985-1",
+          "url": "https://www.reutersconnect.com/item/logo-of-fashion-house-louis-vuitton-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNEUEE5OTRTRw",
+          "title": "Licensable picture: Logo of fashion house Louis Vuitton in Paris",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "281f1e4127b3b3131f79d985"
+        },
+        {
+          "id": "news-281f1e4127b3b3131f79d985-2",
+          "url": "https://www.reutersconnect.com/item/the-moon-rises-ahead-of-the-cold-supermoon-in-ronda/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNEUEFMWUVHSA",
+          "title": "Licensable picture: The moon rises ahead of the Cold Supermoon, in Ronda",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "281f1e4127b3b3131f79d985"
+        },
+        {
+          "id": "obs-fd4b824a6b427cc13cc99cab",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "al nassr",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd4b824a6b427cc13cc99cab"
+        },
+        {
+          "id": "news-fd4b824a6b427cc13cc99cab-0",
+          "url": "https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFXOElOUg",
+          "title": "Licensable picture: Logo of fashion house Dior in Paris",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd4b824a6b427cc13cc99cab"
+        },
+        {
+          "id": "news-fd4b824a6b427cc13cc99cab-1",
+          "url": "https://www.reutersconnect.com/item/logo-of-fashion-house-louis-vuitton-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNEUEE5OTRTRw",
+          "title": "Licensable picture: Logo of fashion house Louis Vuitton in Paris",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd4b824a6b427cc13cc99cab"
+        },
+        {
+          "id": "news-fd4b824a6b427cc13cc99cab-2",
+          "url": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xR1E4NVg",
+          "title": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd4b824a6b427cc13cc99cab"
+        }
+      ]
+    },
+    {
       "topicId": "topic-655cecb320af26766cfaacb5",
       "inputHash": "08cfcb3c04ba8ea4283e403decc42c9c322eb78960881303b3927ae7df413e03",
       "generatedAt": "",
@@ -43555,63 +43735,6 @@
       ]
     },
     {
-      "topicId": "topic-6a92301c07e7d1b421157f6b",
-      "inputHash": "8e1310d2a20d7d07c53917b139488084448ed7dc41745402bc70dcf6fedf6b85",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-e4e857c29132dea3e759551e",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "glenn close",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e4e857c29132dea3e759551e"
-        },
-        {
-          "id": "news-e4e857c29132dea3e759551e-0",
-          "url": "https://people.com/glenn-close-and-ralph-fiennes-agree-their-hunger-games-characters-had-a-thing-exclusive-12261207",
-          "title": "Glenn Close and Ralph Fiennes Agree Their ‘Hunger Games’ Characters Had ‘a Thing’ (Exclusive)",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e4e857c29132dea3e759551e"
-        },
-        {
-          "id": "news-e4e857c29132dea3e759551e-1",
-          "url": "https://parade.com/movies/glenn-close-teases-that-her-sunrise-on-the-reaping-villain-had-a-thing-with-ralph-fiennes-president-snow",
-          "title": "Glenn Close Teases That Her ‘Sunrise on the Reaping’ Villain Had a ‘Thing’ With Ralph Fiennes’ President Snow",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e4e857c29132dea3e759551e"
-        },
-        {
-          "id": "news-e4e857c29132dea3e759551e-2",
-          "url": "https://creepycatalog.com/glenn-close-and-ralph-fiennes-decided-their-hunger-games-villains-once-had-a-thing/",
-          "title": "Glenn Close and Ralph Fiennes Decided Their Hunger Games Villains Once Had a Thing",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e4e857c29132dea3e759551e"
-        }
-      ]
-    },
-    {
       "topicId": "topic-6ae9e4d22c4670b9140fc378",
       "inputHash": "a0e55b50db7b5706c37beb1c469bceed14c1fcae720a1f2636fa0394458b8e40",
       "generatedAt": "",
@@ -45168,6 +45291,63 @@
           "observedAt": "2026-11-25T21:20:00Z",
           "fetchedAt": "2026-11-25T22:34:33Z",
           "observationId": "1b0d449ba9067f3d78382097"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-6f30866122a740bc11e15e85",
+      "inputHash": "9957a7c1accb8d97c34988994e5bce001313557c5ac858118178efe72a6b4f39",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-da0b1c580333eba4de12f480",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "cybercab",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "da0b1c580333eba4de12f480"
+        },
+        {
+          "id": "news-da0b1c580333eba4de12f480-0",
+          "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
+          "title": "Tesla delivers first Cybercab to private individual",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "da0b1c580333eba4de12f480"
+        },
+        {
+          "id": "news-da0b1c580333eba4de12f480-1",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/",
+          "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "da0b1c580333eba4de12f480"
+        },
+        {
+          "id": "news-da0b1c580333eba4de12f480-2",
+          "url": "https://www.businessinsider.com/mkbhd-hair-shaving-cybercab-bet-deadline-2026-12",
+          "title": "MKBHD's hair is on the line as Tesla races to deliver its first Cybercabs",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "da0b1c580333eba4de12f480"
         }
       ]
     },
@@ -49477,63 +49657,6 @@
       ]
     },
     {
-      "topicId": "topic-7aab06cd90b6efabfbc58192",
-      "inputHash": "ef0df74acd4cd7db8e8baa7d2830e2ddefeafe623e377d4ae50b6981dfafa4d5",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-0b4bbe296a99ed5b7f6b09cb",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "swimming",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "0b4bbe296a99ed5b7f6b09cb"
-        },
-        {
-          "id": "news-0b4bbe296a99ed5b7f6b09cb-0",
-          "url": "https://apnews.com/article/strait-of-hormuz-swimmer-lewis-pugh-e772be52a06d75699594a7396ec78f25",
-          "title": "Endurance athlete swims in Strait of Hormuz to highlight Iran war’s impact on wildlife",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "0b4bbe296a99ed5b7f6b09cb"
-        },
-        {
-          "id": "news-0b4bbe296a99ed5b7f6b09cb-1",
-          "url": "https://www.bbc.com/news/articles/c95y1gr27xplo",
-          "title": "Strait of Hormuz swim highlights environmental cost of war",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "0b4bbe296a99ed5b7f6b09cb"
-        },
-        {
-          "id": "news-0b4bbe296a99ed5b7f6b09cb-2",
-          "url": "https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war",
-          "title": "Briton swims length of strait of Hormuz to highlight environmental cost of war",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "0b4bbe296a99ed5b7f6b09cb"
-        }
-      ]
-    },
-    {
       "topicId": "topic-7adecf18e7712bd6d16e7ecd",
       "inputHash": "1d902bedcef28daea11acdcf4fb8ab388153d4d949645a19cf70a231a9fe32de",
       "generatedAt": "",
@@ -51723,6 +51846,63 @@
           "observedAt": "2026-12-22T19:00:00Z",
           "fetchedAt": "2026-12-22T19:55:27Z",
           "observationId": "5f33208888fb9124304d044a"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-7e86abc6d65aef06c983607c",
+      "inputHash": "aa27d547115cc2fb5d6f29da9a9292352ca90fc812e6837daafca4f9ce2111ec",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-311bcecfbd77f4fd44b988fd",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "cooper cousins",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "311bcecfbd77f4fd44b988fd"
+        },
+        {
+          "id": "news-311bcecfbd77f4fd44b988fd-0",
+          "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/what-does-cooper-cousins-plan-to-portal-mean-for-the-penn-state-offensive-line-in-2027/",
+          "title": "What does Cooper Cousins' plan to portal mean for the Penn State offensive line in 2027?",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "311bcecfbd77f4fd44b988fd"
+        },
+        {
+          "id": "news-311bcecfbd77f4fd44b988fd-1",
+          "url": "https://sports.yahoo.com/college-football/articles/penn-state-starting-offensive-linemen-190347026.html",
+          "title": "Penn State starting offensive linemen to enter transfer portal",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "311bcecfbd77f4fd44b988fd"
+        },
+        {
+          "id": "news-311bcecfbd77f4fd44b988fd-2",
+          "url": "https://onwardstate.com/2026/12/23/penn-state-football-offensive-lineman-cooper-cousins-to-return-for-2027-season/",
+          "title": "Report: Penn State Football Offensive Lineman Cooper Cousins Enters Transfer Portal",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:30:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "311bcecfbd77f4fd44b988fd"
         }
       ]
     },
@@ -62668,63 +62848,6 @@
       ]
     },
     {
-      "topicId": "topic-85055932f3b288ecdb61d8d8",
-      "inputHash": "a122d3bbb5800f7cd06a24b7616091baf6c4a050a8897b086fe1d8db2f2edd15",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-c21fa794c3bb56490ede5949",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "주제 무리뉴",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c21fa794c3bb56490ede5949"
-        },
-        {
-          "id": "news-c21fa794c3bb56490ede5949-0",
-          "url": "https://mydaily.co.kr/page/view/2026112209343705216",
-          "title": "교체 6분 만에 역전 결승골! 레알 마드리드의 복덩이 카를로스 에스피→놀라운 골 결정력",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c21fa794c3bb56490ede5949"
-        },
-        {
-          "id": "news-c21fa794c3bb56490ede5949-1",
-          "url": "https://www.besteleven.com/news/articleView.html?idxno=314225",
-          "title": "“내가 경기장 안으로 들어가서 누굴 때릴 수 없잖아”… 모리뉴 감독 입담 작렬, 음바페·에스피 공존 가능성에 수비 전환 문제 제기",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c21fa794c3bb56490ede5949"
-        },
-        {
-          "id": "news-c21fa794c3bb56490ede5949-2",
-          "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-real-madrid-vs-celta-vigo-tai-la-liga-1803472.ldo",
-          "title": "라리가 레알 마드리드 대 셀타 비고 경기 예측",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c21fa794c3bb56490ede5949"
-        }
-      ]
-    },
-    {
       "topicId": "topic-8511faeff24111c7909c217b",
       "inputHash": "0bdb134151ed8388681427f7024bfe395fa1d8bf2414682f8934f023ce5adab7",
       "generatedAt": "",
@@ -64191,6 +64314,63 @@
           "observedAt": "2026-12-22T14:50:00Z",
           "fetchedAt": "2026-12-22T19:55:27Z",
           "observationId": "bbdabe18144d73f3adde0508"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-8906275c490c2e71a000fde5",
+      "inputHash": "8c32130a1e0e761ca38011f2431eabbc38aa594828ae6f870160a5109fc44bd4",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-7dd345140612601f4e8d2a1c",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "호날두",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7dd345140612601f4e8d2a1c"
+        },
+        {
+          "id": "news-7dd345140612601f4e8d2a1c-0",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854694",
+          "title": "'호날두 통산 992골' 알나스르, 알아흘리 3-1 꺾고 사우디 슈퍼컵 우승…1000골까지 8골",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7dd345140612601f4e8d2a1c"
+        },
+        {
+          "id": "news-7dd345140612601f4e8d2a1c-1",
+          "url": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
+          "title": "호날두 향한 충격 폭언! \"누가 42세 선수를 원해\"…알나스르 레전드 소신 발언 \"우리 팀 아니면 1000골 불가능\"",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7dd345140612601f4e8d2a1c"
+        },
+        {
+          "id": "news-7dd345140612601f4e8d2a1c-2",
+          "url": "https://m.dongqiudi.com/ko/news/482709",
+          "title": "Cristiano Ronaldo, Al Nassr과 5번째 공식 결승행…앞선 4번 결승 모두 패배",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "7dd345140612601f4e8d2a1c"
         }
       ]
     },
@@ -66913,63 +67093,6 @@
       ]
     },
     {
-      "topicId": "topic-8ec2c7deed2a559e65993caf",
-      "inputHash": "6af47c8992cac7b51827587291d28138a3e32946dcd6dfe2d74218f5f5f16e88",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-42d2995400b06629f8ddbf42",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "斎藤佑樹",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "42d2995400b06629f8ddbf42"
-        },
-        {
-          "id": "news-42d2995400b06629f8ddbf42-0",
-          "url": "https://news.yahoo.co.jp/articles/96f42cc90f4dea70f9fc176b96f4ff903331620b",
-          "title": "栗山英樹氏「プロ野球はお金を動かせる場所。お金を配るには同じ形でないと難しい」 全日本野球サミットに斎藤佑樹氏と出席",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "42d2995400b06629f8ddbf42"
-        },
-        {
-          "id": "news-42d2995400b06629f8ddbf42-1",
-          "url": "https://mainichi.jp/articles/20261122/ddm/035/050/056000c",
-          "title": "全日本野球サミット 選手育成、プロ・アマ一丸",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "42d2995400b06629f8ddbf42"
-        },
-        {
-          "id": "news-42d2995400b06629f8ddbf42-2",
-          "url": "https://www.shimotsuke.co.jp/articles/-/1463943",
-          "title": "「野球協議会」 発足を議論 プロアマ合同サミット｜朝刊・夕刊ニュース｜下野新聞デジタル",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "42d2995400b06629f8ddbf42"
-        }
-      ]
-    },
-    {
       "topicId": "topic-8edcbc4f09986b08d0d07762",
       "inputHash": "9ae36ce4b121489ce832c770193041665d3788b9df3471a34f9d482e77762881",
       "generatedAt": "",
@@ -67308,63 +67431,6 @@
           "observedAt": "2026-12-18T05:20:00Z",
           "fetchedAt": "2026-12-18T06:39:08Z",
           "observationId": "5d1ff2e40dcbfc3151e3dbc7"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-8f63b63bb3ba6118919b1f15",
-      "inputHash": "bff3fd261de32b9c4ce6234ad8b8fd0d7287a15ad3ba63ffb65cc30d8abff1e0",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-c3f1ec01a00d006aaa899fe7",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "原口 元気",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c3f1ec01a00d006aaa899fe7"
-        },
-        {
-          "id": "news-c3f1ec01a00d006aaa899fe7-0",
-          "url": "https://news.yahoo.co.jp/articles/333be01e5bdfac9ae6de466e2e62e94e167e0a2a",
-          "title": "海外騒然「なんというゴールだ」 元日本代表が欧州で衝撃プレー…9連勝導く圧巻弾が「すごすぎる！」（FOOTBALL ZONE）",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c3f1ec01a00d006aaa899fe7"
-        },
-        {
-          "id": "news-c3f1ec01a00d006aaa899fe7-1",
-          "url": "https://article.auone.jp/f2609c2c-daea-4f7f-8410-12b2ab475383",
-          "title": "35歳の元日本代表MFが欧州で圧巻ミドル 首位独走チームで躍動…現地絶賛「美しいゴールで幕開け」",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c3f1ec01a00d006aaa899fe7"
-        },
-        {
-          "id": "news-c3f1ec01a00d006aaa899fe7-2",
-          "url": "https://topics.smt.docomo.ne.jp/article/qoly/sports/qoly-57b60c67772e4ebf8b7b15ca2010484c240e6cd7",
-          "title": "35歳原口元気が美ゴール！日本企業保有のベールスホットが強すぎる！「驚異的快進撃」「歴史的記録樹立」と現地驚嘆",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c3f1ec01a00d006aaa899fe7"
         }
       ]
     },
@@ -68445,6 +68511,63 @@
           "observedAt": "2026-11-26T21:50:00Z",
           "fetchedAt": "2026-11-26T22:22:24Z",
           "observationId": "71df216686a0cc4fdf3704e9"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-92a74aa3bb77424fdf3e91c4",
+      "inputHash": "94e818135b56879fd15801bce34018c8397f5ce1e43d61f3d0394638d0a04938",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-0dd6639c79e0406348e9ec8e",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "wessel nijman",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0dd6639c79e0406348e9ec8e"
+        },
+        {
+          "id": "news-0dd6639c79e0406348e9ec8e-0",
+          "url": "https://nos.nl/liveblog/2645120-nijman-begonnen-aan-wedstrijd-tegen-hopp-later-van-gerwen-tegen-barry",
+          "title": "Nijman begonnen aan wedstrijd tegen Hopp • Later Van Gerwen tegen Barry",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0dd6639c79e0406348e9ec8e"
+        },
+        {
+          "id": "news-0dd6639c79e0406348e9ec8e-1",
+          "url": "https://www.telegraaf.nl/sport/darts/live-wk-darten-wessel-nijman-trapt-avondsessie-af-michael-van-gerwen-later-in-actie/166454487.html",
+          "title": "LIVE WK darten | Wessel Nijman trapt avondsessie af, Michael van Gerwen later in actie",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0dd6639c79e0406348e9ec8e"
+        },
+        {
+          "id": "news-0dd6639c79e0406348e9ec8e-2",
+          "url": "https://www.ad.nl/darts/joyce-heeft-eenvoudige-middag-in-ally-pally-en-mag-nu-mogelijk-tegen-michael-van-gerwen~a534e770a/",
+          "title": "Joyce heeft eenvoudige middag in Ally Pally en mag nu mogelijk tegen Michael van Gerwen",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0dd6639c79e0406348e9ec8e"
         }
       ]
     },
@@ -69592,63 +69715,6 @@
       ]
     },
     {
-      "topicId": "topic-9631f6a1b0346850a4e78b32",
-      "inputHash": "6a2d31c6b12ed2a146c24bf9a6c6670ec8eb125aa382717ea1e0194dba823d4c",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-b974612e530c1d9e3b99878d",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "brian ochoiski",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b974612e530c1d9e3b99878d"
-        },
-        {
-          "id": "news-b974612e530c1d9e3b99878d-0",
-          "url": "https://www.tntsports.co.uk/snooker/uk-championship/2026/jimmy-white-brian-ochoiski-ben-mertens_sto23357684/story.shtml",
-          "title": "White continues impressive winning run to dump Ochoiski in UK Championship opener",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b974612e530c1d9e3b99878d"
-        },
-        {
-          "id": "news-b974612e530c1d9e3b99878d-1",
-          "url": "https://www.thesun.co.uk/sport/41111558/world-snooker-tour-apology-stream-crash-uk-championship-white/",
-          "title": "Snooker broadcaster forced to apologise after technical glitch saw streams crash on day Jimmy White rolled back years",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b974612e530c1d9e3b99878d"
-        },
-        {
-          "id": "news-b974612e530c1d9e3b99878d-2",
-          "url": "https://www.totallysnookered.com/sport/snooker/tournaments/uk-championship/in-form-snooker-legend-jimmy-white-begins-latest-uk-championship-campaign-with-comfortable-win-9366432",
-          "title": "In-form snooker legend Jimmy White begins latest UK Championship campaign with comfortable win",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b974612e530c1d9e3b99878d"
-        }
-      ]
-    },
-    {
       "topicId": "topic-9639df6e8eae7ce4885ec9ef",
       "inputHash": "d5382de443a2a6a546b681f316eeb256dc6293e126a0b9a3df402c8a1c74bfed",
       "generatedAt": "",
@@ -70049,7 +70115,7 @@
     },
     {
       "topicId": "topic-97ebea4d508f6c5b99d03a9a",
-      "inputHash": "50d10b8e84be58735dce1b99f2f1deb2780042b4eb6aa392fad4ba6bc039d194",
+      "inputHash": "174bc113df5fe04f3ea6252e547e0d973d7a2a3ef3b8b04e9f0c4b9d478c88e6",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -70066,42 +70132,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-b30b252042c707a5dcdf7684",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "marvel avengers doomsday",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b30b252042c707a5dcdf7684"
-        },
-        {
-          "id": "news-b30b252042c707a5dcdf7684-0",
-          "url": "https://variety.com/2026/film/news/hailee-steinfeld-avengers-doomsday-kate-bishop-1236955585/",
-          "title": "'Avengers: Doomsday' Adds Hailee Steinfeld as Kate Bishop to Cast",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b30b252042c707a5dcdf7684"
-        },
-        {
-          "id": "news-b30b252042c707a5dcdf7684-1",
-          "url": "https://collider.com/avengers-doomsday-cast-hailee-steinfeld-kate-bishop/",
-          "title": "Marvel Officially Confirms Hawkeye’s Replacement in ‘Avengers: Doomsday’",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b30b252042c707a5dcdf7684"
-        },
-        {
-          "id": "news-b30b252042c707a5dcdf7684-2",
-          "url": "https://comicbook.com/movies/news/an-unannounced-avenger-just-got-their-doomsday-chair-ahead-of-new-trailer-release/",
-          "title": "An Unannounced Avenger Just Got Their Doomsday Chair Ahead of New Trailer Release",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "b30b252042c707a5dcdf7684"
-        },
         {
           "id": "obs-a79a6966a9ff4a85a352ba0f",
           "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -70883,7 +70913,7 @@
     },
     {
       "topicId": "topic-99a95296c14859ddd0a381ed",
-      "inputHash": "b87025f8eab4f7438b4a22e869abbdf7730486a1f86e4557be88f0fed60834e4",
+      "inputHash": "32e1766170a43d5029c819609eef86aa4fed7fb505747ef5e0ff6e6dbbe2ece1",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -70935,6 +70965,42 @@
           "observedAt": "2026-12-22T19:20:00Z",
           "fetchedAt": "2026-12-22T19:55:27Z",
           "observationId": "9772bd0c1115b0a46bd2a9e3"
+        },
+        {
+          "id": "obs-c5279f4780df406cf614cfd3",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "turkish cup",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c5279f4780df406cf614cfd3"
+        },
+        {
+          "id": "news-c5279f4780df406cf614cfd3-0",
+          "url": "https://www.hurriyet.com.tr/sporarena/galeri-mac-programi-23-aralik-2026-bugun-hangi-maclar-var-kimin-maci-var-saat-kacta-43424306",
+          "title": "BUGÜNKÜ MAÇ PROGRAMI VE SAATLERİ 23 ARALIK ÇARŞAMBA || Bu akşam maç var mı? Bugün hangi maçlar var, kimin maçı var, saat kaçta?",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c5279f4780df406cf614cfd3"
+        },
+        {
+          "id": "news-c5279f4780df406cf614cfd3-1",
+          "url": "https://www.habercitv.com.tr/24-aralik-hangi-maclar-var-mac-programi-ve-kanallari",
+          "title": "24 Aralık hangi maçlar var? Maç programı ve kanalları",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c5279f4780df406cf614cfd3"
+        },
+        {
+          "id": "news-c5279f4780df406cf614cfd3-2",
+          "url": "https://www.besniguncel.com/turkiye-kupasinda-bugun-6-karsilasma-var",
+          "title": "Türkiye Kupası’nda Bugün 6 Karşılaşma Var",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c5279f4780df406cf614cfd3"
         }
       ]
     },
@@ -71596,6 +71662,63 @@
       ]
     },
     {
+      "topicId": "topic-9b3663dc49214e452825a81f",
+      "inputHash": "557ba71b53d36295b53e529d91668afc300a4b6ef69a9d614f84dbd3ee95572a",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-ca1afd8f17f47ac05c947058",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "モロゾフ クリスマスケーキ",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ca1afd8f17f47ac05c947058"
+        },
+        {
+          "id": "news-ca1afd8f17f47ac05c947058-0",
+          "url": "https://news.yahoo.co.jp/articles/ac14967b2fdf00ad7c3a9fe3bc0a6c266d7f744b",
+          "title": "モロゾフ、600円台クリスマスケーキが話題⇨「今年はこれにする！」「おいしいんだよな〜」（ハフポスト日本版）",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ca1afd8f17f47ac05c947058"
+        },
+        {
+          "id": "news-ca1afd8f17f47ac05c947058-1",
+          "url": "https://www.huffingtonpost.jp/entry/story_jp_6b2b3259e4b02ac3e347725e",
+          "title": "【画像】モロゾフ、600円台クリスマスケーキが話題⇨「今年はこれにする！」「おいしいんだよな〜」",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ca1afd8f17f47ac05c947058"
+        },
+        {
+          "id": "news-ca1afd8f17f47ac05c947058-2",
+          "url": "https://www.daily.co.jp/leisure/kansai/2026/12/19/0021159682.shtml",
+          "title": "【きょうから】モロゾフに「サンタチーズケーキ」、7日間限定で登場",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ca1afd8f17f47ac05c947058"
+        }
+      ]
+    },
+    {
       "topicId": "topic-9b47e04481b7bc72a82e5b2c",
       "inputHash": "ce18311aa04b2bd0cc97945759b883a4028cc7ed0a0f4704d4155ee61f207546",
       "generatedAt": "",
@@ -71711,7 +71834,7 @@
     },
     {
       "topicId": "topic-9b63ad6b656caa330e3b64da",
-      "inputHash": "bf6ef2e2baa198bf8dea7dede32708ea7832de9896a8f82adaf8b75b10296ca4",
+      "inputHash": "8ff46bfcc2fb417189d278c245d17f4d6a0c1d0f6756ea108aa61f3983a05b93",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -71728,42 +71851,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-90ced5560cf02fb61512fc24",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "채무",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "90ced5560cf02fb61512fc24"
-        },
-        {
-          "id": "news-90ced5560cf02fb61512fc24-0",
-          "url": "https://www.mt.co.kr/finance/2026/11/23/2026112316561632954",
-          "title": "포용금융 활성화하려면…\"주담대 쏠림 완화·금융기본권 보장\" - 머니투데이",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "90ced5560cf02fb61512fc24"
-        },
-        {
-          "id": "news-90ced5560cf02fb61512fc24-1",
-          "url": "https://view.asiae.co.kr/article/2026112316050545053",
-          "title": "하나금융연구소, 포용금융 토론…강경훈 교수 \"금융기본권 정립 필요\"",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "90ced5560cf02fb61512fc24"
-        },
-        {
-          "id": "news-90ced5560cf02fb61512fc24-2",
-          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1428051",
-          "title": "하나금융연구소, 라운드테이블 개최…민간 금융사 역할 모색",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "90ced5560cf02fb61512fc24"
-        },
         {
           "id": "obs-d469f576cc3d48b2757671ad",
           "url": "https://trends.google.com/trending/rss?geo=KR",
@@ -71970,6 +72057,63 @@
           "observedAt": "2026-12-05T08:10:00Z",
           "fetchedAt": "2026-12-05T09:07:23Z",
           "observationId": "a58aabdcbf6cdfeccef8553d"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-9c13c2881831f16acdbff7d1",
+      "inputHash": "e99890ad3ef223982c4f75195796fec6d8c6abfcbf460835049b2de220830c35",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-825091aa1550b9a8094e0095",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "catherine tyldesley",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "825091aa1550b9a8094e0095"
+        },
+        {
+          "id": "news-825091aa1550b9a8094e0095-0",
+          "url": "https://www.digitalspy.com/tv/a74756914/good-ship-murder-catherine-tyldesley-final-scenes/",
+          "title": "The Good Ship Murder star responds to Catherine Tyldesley's final scenes and future of show",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "825091aa1550b9a8094e0095"
+        },
+        {
+          "id": "news-825091aa1550b9a8094e0095-1",
+          "url": "https://www.thesun.ie/tv/18076946/catherine-tyldesley-quits-hit-show/",
+          "title": "Catherine Tyldesley bids sad farewell to hit show as final scenes air – leaving fans gutted",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "825091aa1550b9a8094e0095"
+        },
+        {
+          "id": "news-825091aa1550b9a8094e0095-2",
+          "url": "https://www.tvguide.co.uk/articles/the-good-ship-murder-christmas-special-2026-guest-cast-stars-from-outnumbered-coronation-street-doctor-foster/",
+          "title": "The Good Ship Murder Christmas Special 2026 has a huge cast",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "825091aa1550b9a8094e0095"
         }
       ]
     },
@@ -72519,6 +72663,63 @@
           "observedAt": "2026-12-09T12:20:00Z",
           "fetchedAt": "2026-12-09T12:49:04Z",
           "observationId": "0e5a28ccf0b36754f917736c"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-9db9c449da328499810b34cc",
+      "inputHash": "740f5b1d486050de8a32849cd03a5c7e4c28ce4f2ffc37fe6d246cf201fd0a57",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-97ad527bc3cfcb109ba5e029",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "darts tonight",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "97ad527bc3cfcb109ba5e029"
+        },
+        {
+          "id": "news-97ad527bc3cfcb109ba5e029-0",
+          "url": "https://www.skysports.com/darts/live-blog/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace",
+          "title": "World Darts Championship LIVE! Michael van Gerwen, Ryan Searle, Damon Heta all in second-round action at Alexandra Palace",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "97ad527bc3cfcb109ba5e029"
+        },
+        {
+          "id": "news-97ad527bc3cfcb109ba5e029-1",
+          "url": "https://betting.betfair.com/other-sports/darts/2027-world-darts-championship-betting-tips-predictions-day-13-wednesday-preview-best-bets-221226-1063.html",
+          "title": "World Darts Championship Day 13 Tips: Back MVG in four sets and 20/1 Acca Christmas cracker",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "97ad527bc3cfcb109ba5e029"
+        },
+        {
+          "id": "news-97ad527bc3cfcb109ba5e029-2",
+          "url": "https://www.live-darts.com/pdc-darts-news/pdc-world-championship/world-championship-2027-results-and-tournament-schedule/",
+          "title": "World Darts Championship 2026/27 | Draw, Live Scores, Results & Schedule",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "97ad527bc3cfcb109ba5e029"
         }
       ]
     },
@@ -75814,63 +76015,6 @@
       ]
     },
     {
-      "topicId": "topic-a4de8c95259ae38433a43a72",
-      "inputHash": "5b760d1a5380f9eff47ca377f722e7a52e2f0b337c9638986fed462a34b4a4b4",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-c0f7b9084c9cbba99a256fe1",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "sa vs ban",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c0f7b9084c9cbba99a256fe1"
-        },
-        {
-          "id": "news-c0f7b9084c9cbba99a256fe1-0",
-          "url": "https://www.cricinfo.com/story/aiden-markram-says-it-s-quite-a-smooth-transition-to-be-leading-south-africa-again-1563619",
-          "title": "'It's quite a smooth transition'- Markram on stepping in for Bavuma",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c0f7b9084c9cbba99a256fe1"
-        },
-        {
-          "id": "news-c0f7b9084c9cbba99a256fe1-1",
-          "url": "https://www.cricbuzz.com/cricket-news/141019/south-africa-vs-bangladesh-2nd-test-injuries-wont-take-the-sting-out-of-centurion-test-cricbuzzcom",
-          "title": "South Africa vs Bangladesh, 2nd Test: Injuries won't take the sting out of Centurion Test",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c0f7b9084c9cbba99a256fe1"
-        },
-        {
-          "id": "news-c0f7b9084c9cbba99a256fe1-2",
-          "url": "https://novanews.co.za/anrich-nortje-returns-south-africa-bangladesh-second-test-supersport-park/",
-          "title": "Double blow for Bangladesh as Nortje returns to supercharge Proteas pace",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c0f7b9084c9cbba99a256fe1"
-        }
-      ]
-    },
-    {
       "topicId": "topic-a4fe98b7a79f0ee0a9a905d0",
       "inputHash": "ff28470155140ea5e9f9dbf3590eea6808dad019939db64f782ecb9c84c6f966",
       "generatedAt": "",
@@ -76534,63 +76678,6 @@
       ]
     },
     {
-      "topicId": "topic-a5e7c002443743c5836758c7",
-      "inputHash": "adf76adfef1f5ade56a0d6dc811811a2345ef8dfab3ee1ae2aed838fee4dce7c",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-c7e4db579e88007b8d120920",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "boss",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c7e4db579e88007b8d120920"
-        },
-        {
-          "id": "news-c7e4db579e88007b8d120920-0",
-          "url": "https://www.bbc.com/sport/formula1/articles/c6j9mepj0j1go",
-          "title": "Las Vegas Grand Prix: Lewis Hamilton and Charles Leclerc face tense discussion over ability to race together",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c7e4db579e88007b8d120920"
-        },
-        {
-          "id": "news-c7e4db579e88007b8d120920-1",
-          "url": "https://www.skysports.com/f1/news/13615086/lewis-hamilton-charles-leclerc-clashes-cannot-continue-after-las-vegas-gp-with-frederic-vasseur-to-speak-to-drivers-again",
-          "title": "Lewis Hamilton, Charles Leclerc clashes 'cannot continue' after Las Vegas GP with Frederic Vasseur to speak to drivers again",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c7e4db579e88007b8d120920"
-        },
-        {
-          "id": "news-c7e4db579e88007b8d120920-2",
-          "url": "https://www.formula1.com/en/latest/article/its-a-lack-of-respect-vasseur-calls-latest-hamilton-leclerc-clash-in-las-vegas-unacceptable.5NGehhmEEtLqzDKxm7bi4z",
-          "title": "‘It's a lack of respect’ – Ferrari boss Fred Vasseur calls latest Hamilton-Leclerc clash in Las Vegas ‘unacceptable’",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:10:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "c7e4db579e88007b8d120920"
-        }
-      ]
-    },
-    {
       "topicId": "topic-a603779a745e4958a170ee91",
       "inputHash": "f48d7f461e630c6cfbe026b1261bb034b544757027a70c92f1a4a800b9bd9c53",
       "generatedAt": "",
@@ -77100,63 +77187,6 @@
           "observedAt": "2026-12-16T21:10:00Z",
           "fetchedAt": "2026-12-16T21:46:17Z",
           "observationId": "1f09b725e26f5419cef6600d"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-a71eb56549b45fc0017cdce4",
-      "inputHash": "fc5dcb6d79fead9c94e0eb14b71d2820f7b1d4708a254bee7c5a56c33849b066",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-ec721dc0f71b580366563880",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "ian holloway",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec721dc0f71b580366563880"
-        },
-        {
-          "id": "news-ec721dc0f71b580366563880-0",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c5yrg1r6ezno",
-          "title": "Ian Holloway: Swindon manager sacked after two seasons in charge",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec721dc0f71b580366563880"
-        },
-        {
-          "id": "news-ec721dc0f71b580366563880-1",
-          "url": "https://talksport.com/football/4725035/ian-holloway-sacked-swindon-town-statement/",
-          "title": "EFL boss sacked days after confronting own fans and ripping into players",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec721dc0f71b580366563880"
-        },
-        {
-          "id": "news-ec721dc0f71b580366563880-2",
-          "url": "https://uk.sports.yahoo.com/news/league-two-side-dismiss-first-084852342.html",
-          "title": "League Two side dismiss first-team manager after disappointing results",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec721dc0f71b580366563880"
         }
       ]
     },
@@ -79045,6 +79075,63 @@
       ]
     },
     {
+      "topicId": "topic-abfcd7a552812a9d8b762679",
+      "inputHash": "ffa70f081cfd26b382e023258345bfd8cc4c3cb2f5fc54f5e34c24c581186363",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-ea564736c53ae455c523d5a6",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "現金",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ea564736c53ae455c523d5a6"
+        },
+        {
+          "id": "news-ea564736c53ae455c523d5a6-0",
+          "url": "https://news.yahoo.co.jp/pickup/6607368",
+          "title": "名古屋で強盗 1.2億円が奪われる",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ea564736c53ae455c523d5a6"
+        },
+        {
+          "id": "news-ea564736c53ae455c523d5a6-1",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3179611",
+          "title": "【速報】30代くらいの男性が突然殴られ…現金約1億2000万円が入ったトランクケースなどを奪われる 男性は時計買い取りのために現場へ 名古屋･東区",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ea564736c53ae455c523d5a6"
+        },
+        {
+          "id": "news-ea564736c53ae455c523d5a6-2",
+          "url": "https://www.chunichi.co.jp/article/1357334",
+          "title": "【動画】約1億2千万円が奪われたか 名古屋市東区の路上で襲われる、連日の強盗致傷事件",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:40:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "ea564736c53ae455c523d5a6"
+        }
+      ]
+    },
+    {
       "topicId": "topic-ac0ebf8b5f4092b0348bbbb9",
       "inputHash": "ef1b02bcec0448b60b19df285c68777b4ca351a0d18f00e87fba83ec8c676b5e",
       "generatedAt": "",
@@ -80174,7 +80261,7 @@
     },
     {
       "topicId": "topic-ae4d4db51ad49a0cbfa68341",
-      "inputHash": "88cc9956f12d508f761bb78691b53a14316af0bb0cb6ae98eed64cb353027e84",
+      "inputHash": "f5e8e92d8fb70b3770926b93f960e29bd5460735e6487a5d687cc807c255d001",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -80191,42 +80278,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-dc6ca2097ea7686ce3ddc6d0",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "김동현",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "dc6ca2097ea7686ce3ddc6d0"
-        },
-        {
-          "id": "news-dc6ca2097ea7686ce3ddc6d0-0",
-          "url": "https://www.mk.co.kr/news/culture/12215432",
-          "title": "“창문 내렸더니 입술이 덜덜”…김동현에 보복 운전 시비 걸던 운전자의 최후",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "dc6ca2097ea7686ce3ddc6d0"
-        },
-        {
-          "id": "news-dc6ca2097ea7686ce3ddc6d0-1",
-          "url": "https://www.mt.co.kr/entertainment/2026/11/22/2026112217405242518",
-          "title": "창문 내리자 '입술 덜덜'…김동현에 보복 운전한 트럭 줄행랑 - 머니투데이",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "dc6ca2097ea7686ce3ddc6d0"
-        },
-        {
-          "id": "news-dc6ca2097ea7686ce3ddc6d0-2",
-          "url": "https://www.hankyung.com/article/202611233285H",
-          "title": "김동현도 보복운전 당했다…\"창문 내렸더니 입술 덜덜\"",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "dc6ca2097ea7686ce3ddc6d0"
-        },
         {
           "id": "obs-8466857bc89428b86c4ac755",
           "url": "https://trends.google.com/trending/rss?geo=KR",
@@ -83020,6 +83071,63 @@
       ]
     },
     {
+      "topicId": "topic-b48237a5e5e850650ac63784",
+      "inputHash": "1a58dc132e4a03b9704c7dff33c62ec5c28b5c9511108d568397cd9fe01d1fa3",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-f0569433c69fdbc8b4297e7d",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "garden tax",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f0569433c69fdbc8b4297e7d"
+        },
+        {
+          "id": "news-f0569433c69fdbc8b4297e7d-0",
+          "url": "https://www.thetimes.com/uk/politics/article/mansion-tax-gardens-labour-shbqnmbx6",
+          "title": "Homeowners face ‘garden tax’ under Labour property surcharge",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f0569433c69fdbc8b4297e7d"
+        },
+        {
+          "id": "news-f0569433c69fdbc8b4297e7d-1",
+          "url": "https://www.express.co.uk/news/uk/2276555/andy-burnham-rule-homes-gardens",
+          "title": "New Andy Burnham rule for homes with gardens confirmed as some face £2,500 charges",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f0569433c69fdbc8b4297e7d"
+        },
+        {
+          "id": "news-f0569433c69fdbc8b4297e7d-2",
+          "url": "https://www.thesun.co.uk/money/41488196/labour-slammed-garden-tax-raid-homeowners/",
+          "title": "Labour slammed over £7,500 ‘garden tax’ raid on homeowners — will YOU be hit?",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f0569433c69fdbc8b4297e7d"
+        }
+      ]
+    },
+    {
       "topicId": "topic-b4b5b973750756c7c0d995f3",
       "inputHash": "928afacbc87772c96af46f50800eeeb3856f55cedf661cde11336cd84bbe592d",
       "generatedAt": "",
@@ -84315,6 +84423,63 @@
           "observedAt": "2026-11-24T00:20:00Z",
           "fetchedAt": "2026-11-24T00:54:31Z",
           "observationId": "1c26076b59a9f54f399c37ae"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-b829d0a8cecc701c437c158d",
+      "inputHash": "4593cf79ac489d2e0a5ad1594894ff6ada05cd0c91ebc4841eb092450e51b1f4",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-fd85f4aa5541614cf17f574a",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "연세대",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd85f4aa5541614cf17f574a"
+        },
+        {
+          "id": "news-fd85f4aa5541614cf17f574a-0",
+          "url": "https://www.segye.com/newsView/20261223516523",
+          "title": "[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준호에 사과 요구…학생총회 안건 상정",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd85f4aa5541614cf17f574a"
+        },
+        {
+          "id": "news-fd85f4aa5541614cf17f574a-1",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=05316886645681472&mediaCodeNo=257",
+          "title": "연세대 미래캠 학생들, ‘학력 논란’ 한준호에 공식 사과 요구 추진",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd85f4aa5541614cf17f574a"
+        },
+        {
+          "id": "news-fd85f4aa5541614cf17f574a-2",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026122209305955205",
+          "title": "`연세대 출신` 우상호, 한준호 논란에 `다 같은 연세대…마음 아팠다`",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fd85f4aa5541614cf17f574a"
         }
       ]
     },
@@ -90088,63 +90253,6 @@
       ]
     },
     {
-      "topicId": "topic-c006c7e3ab14d686f6352413",
-      "inputHash": "a05334b43bc319299a436e21e81249fa3c9d40aa6123126816f037e55b3f0c4d",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-22785ca769b982f46248ebdb",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "black",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "22785ca769b982f46248ebdb"
-        },
-        {
-          "id": "news-22785ca769b982f46248ebdb-0",
-          "url": "https://www.hurriyetdailynews.com/turkiyes-black-sea-highlands-draw-international-races-229696",
-          "title": "Türkiye’s Black Sea highlands draw international races",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "22785ca769b982f46248ebdb"
-        },
-        {
-          "id": "news-22785ca769b982f46248ebdb-1",
-          "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo",
-          "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "22785ca769b982f46248ebdb"
-        },
-        {
-          "id": "news-22785ca769b982f46248ebdb-2",
-          "url": "https://www.ft.com/content/b3f020fc-2617-4432-bced-af2a0b120133?syn-25a6b1a6=1",
-          "title": "Ukraine blows up Russian warship in Libya’s Benghazi naval base",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "22785ca769b982f46248ebdb"
-        }
-      ]
-    },
-    {
       "topicId": "topic-c00d2db361f0c5345f158c01",
       "inputHash": "79b115080f6f1519da399b3669766b176f66e90a2d37cbf381d6f935e53b5073",
       "generatedAt": "",
@@ -92212,6 +92320,63 @@
       ]
     },
     {
+      "topicId": "topic-c59e0211956ecd542b298acd",
+      "inputHash": "ad27acf7a363e6f21de2e5f1dc9e8076cd905f7357ad89707e97fb0740778b88",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-5969b7cebff11f2b70687675",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "ayr vs greenock morton",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "5969b7cebff11f2b70687675"
+        },
+        {
+          "id": "news-5969b7cebff11f2b70687675-0",
+          "url": "https://www.bbc.co.uk/sport/football/live/c60rkr59e4p9t",
+          "title": "Ayr United vs Greenock Morton: Championship stats & head-to-head",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "5969b7cebff11f2b70687675"
+        },
+        {
+          "id": "news-5969b7cebff11f2b70687675-1",
+          "url": "https://www.sportsmole.co.uk/football/ayr-united/preview/ayr-vs-greenock-morton-prediction-team-news-lineups_611615.html",
+          "title": "Preview: Ayr United vs Greenock Morton - prediction, team news, lineups",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "5969b7cebff11f2b70687675"
+        },
+        {
+          "id": "news-5969b7cebff11f2b70687675-2",
+          "url": "https://www.greenocktelegraph.co.uk/sport/football/26833750.callum-sandilands-urges-morton-regroup-ayr-clash/",
+          "title": "Morton urged to rediscover standards after back-to-back defeats ahead of Ayr test",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "5969b7cebff11f2b70687675"
+        }
+      ]
+    },
+    {
       "topicId": "topic-c5c8c8181cedba17212524ed",
       "inputHash": "c952b72276b7f5905d3a8290ab059a20688301212ff3c70f42c559b2c5414c82",
       "generatedAt": "",
@@ -92497,8 +92662,8 @@
       ]
     },
     {
-      "topicId": "topic-c6968e0f9d52e5ab53ee4bed",
-      "inputHash": "80b5c03908816388a4946865d92bac41aee9b6765e7ae867ed8b1862e7fe6231",
+      "topicId": "topic-c6fd431be1b5603bf39c2e31",
+      "inputHash": "a69996f23d2d014adae3c2004b48eef689801d5731b9c754d1500886491c5cbb",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -92516,40 +92681,13 @@
       ],
       "evidence": [
         {
-          "id": "obs-bf5db8374731bb7ba458cfa5",
+          "id": "obs-c90bcdf0c44dfdf4fe03f667",
           "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "실사격훈련",
+          "title": "항공 승무원",
           "source": "google-trends",
-          "observedAt": "2026-11-23T07:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "bf5db8374731bb7ba458cfa5"
-        },
-        {
-          "id": "news-bf5db8374731bb7ba458cfa5-0",
-          "url": "https://www.yna.co.kr/view/AKR20261123141500704",
-          "title": "[쇼츠] 日서 불뿜은 아파치·블랙호크…주한미군 헬기, 첫 해외 실사격",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "bf5db8374731bb7ba458cfa5"
-        },
-        {
-          "id": "news-bf5db8374731bb7ba458cfa5-1",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6867862_36911.html",
-          "title": "주한미군 아파치·블랙호크 헬기, 일본에서 첫 실사격 훈련",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "bf5db8374731bb7ba458cfa5"
-        },
-        {
-          "id": "news-bf5db8374731bb7ba458cfa5-2",
-          "url": "http://www.securityfact.co.kr/news/view.php?no=8148",
-          "title": "한·미·일 '원정·핵잠' 2연타…불편한 속내 드러낸 중국",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "bf5db8374731bb7ba458cfa5"
+          "observedAt": "2026-12-23T13:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "c90bcdf0c44dfdf4fe03f667"
         }
       ]
     },
@@ -93042,6 +93180,63 @@
           "observedAt": "2026-12-08T02:30:00Z",
           "fetchedAt": "2026-12-08T02:59:38Z",
           "observationId": "c0e68a6bd07a4582dca0cd27"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-c8d0e3d5762981ce41dc1e9e",
+      "inputHash": "e2dd2822f38b45ad226d31895e1561e181f78a25c2f9e4cd4a0f1e7d1b620a61",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-0aa903314b2802ae86504814",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "adam silver",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0aa903314b2802ae86504814"
+        },
+        {
+          "id": "news-0aa903314b2802ae86504814-0",
+          "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+          "title": "NBA owners unanimously approve Las Vegas expansion team",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0aa903314b2802ae86504814"
+        },
+        {
+          "id": "news-0aa903314b2802ae86504814-1",
+          "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
+          "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0aa903314b2802ae86504814"
+        },
+        {
+          "id": "news-0aa903314b2802ae86504814-2",
+          "url": "https://www.bbc.com/sport/basketball/articles/cm9qqvpyd8ydo",
+          "title": "NBA approves new Las Vegas franchise worth reported $13bn",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T18:50:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "0aa903314b2802ae86504814"
         }
       ]
     },
@@ -95335,63 +95530,6 @@
       ]
     },
     {
-      "topicId": "topic-ce6fed91a794f21cb4258b7c",
-      "inputHash": "0646150ebdd4a7f0ca393c734b962cab34b4c091b3b5b7758b8675b5446a6547",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-e9f58a1495adb1de4ccbae80",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "ftse 100",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e9f58a1495adb1de4ccbae80"
-        },
-        {
-          "id": "news-e9f58a1495adb1de4ccbae80-0",
-          "url": "https://www.lse.co.uk/news/london-market-early-call-ftse-100-to-fall-after-tech-rout-lc2hf47r0psvqf6.html",
-          "title": "LONDON MARKET EARLY CALL: FTSE 100 to fall after tech rout",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e9f58a1495adb1de4ccbae80"
-        },
-        {
-          "id": "news-e9f58a1495adb1de4ccbae80-1",
-          "url": "https://www.proactiveinvestors.com/companies/news/1102233/markets-live-london-faces-uncertain-start-to-new-week-after-worst-sell-off-in-months-1102233.html",
-          "title": "MARKETS LIVE : London faces uncertain start to new week after worst sell-off in months",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e9f58a1495adb1de4ccbae80"
-        },
-        {
-          "id": "news-e9f58a1495adb1de4ccbae80-2",
-          "url": "https://www.cityam.com/ftse-100-live-stocks-to-fall-as-anthropic-rattles-global-markets/",
-          "title": "As it happened: FTSE 100 falls as Anthropic rattles global markets",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "e9f58a1495adb1de4ccbae80"
-        }
-      ]
-    },
-    {
       "topicId": "topic-ce749e840dcada0f9196edd4",
       "inputHash": "0e27f697c02a8ff7f5f9a342ec3e95c1ff0bded0737f558198525773df3f7d02",
       "generatedAt": "",
@@ -96811,63 +96949,6 @@
       ]
     },
     {
-      "topicId": "topic-d18b42c01a57be49fae73756",
-      "inputHash": "89c310bdac258b5bfdd38c5fa7e352f7aa03b8e0ba346bfaf755dbde3a65b031",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-fdad4c7d6d19c75607c6bccf",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "100 일 의 거짓말",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "fdad4c7d6d19c75607c6bccf"
-        },
-        {
-          "id": "news-fdad4c7d6d19c75607c6bccf-0",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12215812",
-          "title": "김유정·박진영 ‘100일의 거짓말’, 종영 2회 남기고…11.7% 자체 최고 시청률 경신",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "fdad4c7d6d19c75607c6bccf"
-        },
-        {
-          "id": "news-fdad4c7d6d19c75607c6bccf-1",
-          "url": "https://www.mt.co.kr/culture/2026/11/23/2026112316121982924",
-          "title": "\"친일 남주? 죽어도 옹호 안 돼\"…'100일의 거짓말' 시청자 반발 - 머니투데이",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "fdad4c7d6d19c75607c6bccf"
-        },
-        {
-          "id": "news-fdad4c7d6d19c75607c6bccf-2",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01574406645648672&mediaCodeNo=257",
-          "title": "'100일의 거짓말' 김유정·박진영, 송지효 정체 알았다…최고 시청률 '11.7%'",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "fdad4c7d6d19c75607c6bccf"
-        }
-      ]
-    },
-    {
       "topicId": "topic-d1af82ae910bad7240a63ddd",
       "inputHash": "8f34d7defb80d08fb651889d0769d0c39b32dcc108046848adc6e453bd1239ca",
       "generatedAt": "",
@@ -97491,63 +97572,6 @@
           "observedAt": "2026-12-07T09:00:00Z",
           "fetchedAt": "2026-12-07T09:52:15Z",
           "observationId": "f465494defefc5347eaea26c"
-        }
-      ]
-    },
-    {
-      "topicId": "topic-d3e4bac4d8fede9988c1de94",
-      "inputHash": "f704cd68581b593f362a37013d8172304460ec9c2443b15246d77ab2e25a397a",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-5ae86a6492b4a249e24056cd",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "king charles",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "5ae86a6492b4a249e24056cd"
-        },
-        {
-          "id": "news-5ae86a6492b4a249e24056cd-0",
-          "url": "https://www.telegraph.co.uk/royal-family/2026/11/23/sir-idris-elba-my-life-would-be-very-different-not-for-king/",
-          "title": "Sir Idris Elba: My life would be very different if not for King’s work",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "5ae86a6492b4a249e24056cd"
-        },
-        {
-          "id": "news-5ae86a6492b4a249e24056cd-1",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-makes-rare-personal-080100780.html",
-          "title": "King Charles makes rare personal confession: 'I am so proud of you'",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "5ae86a6492b4a249e24056cd"
-        },
-        {
-          "id": "news-5ae86a6492b4a249e24056cd-2",
-          "url": "https://www.independent.co.uk/news/uk/home-news/idris-elba-trust-charles-the-king-b3089641.html",
-          "title": "King tells Idris Elba how proud he is of him in film celebrating King’s Trust",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "5ae86a6492b4a249e24056cd"
         }
       ]
     },
@@ -99232,6 +99256,63 @@
       ]
     },
     {
+      "topicId": "topic-d762e3bd03da6b34690afb54",
+      "inputHash": "4e59dff85b388def48cea8b772cbbc3cfef639200ebe6b663695dd95409f44b0",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-469c1b3e0dbf243978679604",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "steelers tight end contract ended",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "469c1b3e0dbf243978679604"
+        },
+        {
+          "id": "news-469c1b3e0dbf243978679604-0",
+          "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179992/steelers-tight-end-terminates-contract-with-team",
+          "title": "Steelers tight end terminates contract with team",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "469c1b3e0dbf243978679604"
+        },
+        {
+          "id": "news-469c1b3e0dbf243978679604-1",
+          "url": "https://www.cbssports.com/fantasy/football/news/lake-mcree-parts-ways-from-pittsburgh/",
+          "title": "Lake McRee: Parts ways from Pittsburgh",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "469c1b3e0dbf243978679604"
+        },
+        {
+          "id": "news-469c1b3e0dbf243978679604-2",
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-tight-end-terminates-contract-163000308.html",
+          "title": "Steelers tight end terminates contract with team",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "469c1b3e0dbf243978679604"
+        }
+      ]
+    },
+    {
       "topicId": "topic-d778691cef0503a3548cc424",
       "inputHash": "ef3bf464eeaee82769e4691a221893b40018a9ee9c8f395e78673620c4a5d5a6",
       "generatedAt": "",
@@ -100882,63 +100963,6 @@
       ]
     },
     {
-      "topicId": "topic-db880a96a3ef7810029f1ddf",
-      "inputHash": "1fb14ecfbabc98bb58380890d6750fad1623538fbb6a4d3c318bd80d3e165051",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-6b0540b54d858a090adc23a4",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "近藤 サト",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6b0540b54d858a090adc23a4"
-        },
-        {
-          "id": "news-6b0540b54d858a090adc23a4-0",
-          "url": "https://news.yahoo.co.jp/articles/7ec5b8f8caac61b1853be01e94eed2e7cf5b397c",
-          "title": "58歳 近藤サト 18色の糸を使った米沢もじり織の着物姿！グレイヘアになじむ淡い色合いに「素敵な大人って感じがします」の声",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6b0540b54d858a090adc23a4"
-        },
-        {
-          "id": "news-6b0540b54d858a090adc23a4-1",
-          "url": "https://www.huffingtonpost.jp/entry/story_jp_6af641fce4b0914f133e35cd",
-          "title": "【画像】近藤サト、京友禅の着物で“猫コーデ”⇨「可愛いだけじゃなく色合いが粋で素敵」「よく見ると白猫もいる」",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6b0540b54d858a090adc23a4"
-        },
-        {
-          "id": "news-6b0540b54d858a090adc23a4-2",
-          "url": "https://limo.media/articles/-/148037",
-          "title": "58歳 近藤サト 18色の糸を使った米沢もじり織の着物姿を披露 グレイヘアに淡い色合い「帯を変えたら長く楽しめる」の声",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:00:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "6b0540b54d858a090adc23a4"
-        }
-      ]
-    },
-    {
       "topicId": "topic-dba2794206ea8c2910fbd7b0",
       "inputHash": "093196492965cc914c224b8921bdb6b96a03d108ff31e16e1b8e1bef332e6ab8",
       "generatedAt": "",
@@ -102229,63 +102253,6 @@
       ]
     },
     {
-      "topicId": "topic-dfbc3a2145cc610fee75ee85",
-      "inputHash": "4e5695aee576f86257c306881965dd484951d508414dc18f2fb1579b14f73c69",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-84da04ec007f4957fbe70482",
-          "url": "https://trends.google.com/trending/rss?geo=GB",
-          "title": "jamie lee curtis",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "84da04ec007f4957fbe70482"
-        },
-        {
-          "id": "news-84da04ec007f4957fbe70482-0",
-          "url": "https://people.com/jamie-lee-curtis-marks-68th-birthday-as-only-surviving-member-immediate-family-12273457",
-          "title": "Jamie Lee Curtis Marks 68th Birthday as ‘Only Surviving Member’ of Immediate Family",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "84da04ec007f4957fbe70482"
-        },
-        {
-          "id": "news-84da04ec007f4957fbe70482-1",
-          "url": "https://www.upi.com/Entertainment_News/Photos/Award-winning-actress-Jamie-Lee-Curtis-turns-68/16397/",
-          "title": "In photos: Award-winning actress Jamie Lee Curtis turns 68 - All Photos",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "84da04ec007f4957fbe70482"
-        },
-        {
-          "id": "news-84da04ec007f4957fbe70482-2",
-          "url": "https://www.themirror.com/entertainment/celebrity-news/gallery/jamie-lee-curtis-trump-criticism-2116301?service=responsive&pageNumber=2",
-          "title": "Jamie Lee Curtis' criticism of Donald Trump as proud Democrat celebrates 68th birthday",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "84da04ec007f4957fbe70482"
-        }
-      ]
-    },
-    {
       "topicId": "topic-dfc993639de6e68dec4c4a44",
       "inputHash": "6935c3b8297bd6d4ae6f818c685032c0316db70193b51b046e607b75647a9bba",
       "generatedAt": "",
@@ -103467,6 +103434,63 @@
           "observedAt": "2026-12-08T22:40:00Z",
           "fetchedAt": "2026-12-09T00:07:36Z",
           "observationId": "67a3b03815f686e7ae721d91"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-e209a8f1a75ebb0d6860ee6f",
+      "inputHash": "c172a6dd7f0fb73c05c9eaecb968a70ec515a6db6a99c6ddfde64635e6d46189",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-f532de3403167e3f52e9d45f",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "lunch winfield",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f532de3403167e3f52e9d45f"
+        },
+        {
+          "id": "news-f532de3403167e3f52e9d45f-0",
+          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+          "title": "College football bowl game predictions: Picks for Pop-Tarts, Holiday and Duke's Mayo Bowl among others",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f532de3403167e3f52e9d45f"
+        },
+        {
+          "id": "news-f532de3403167e3f52e9d45f-1",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/23/college-football-bowl-games-schedule-today-dec-23/93319721007/",
+          "title": "Bowl game schedule today: Previewing four college football bowls on Dec. 23",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f532de3403167e3f52e9d45f"
+        },
+        {
+          "id": "news-f532de3403167e3f52e9d45f-2",
+          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-washington-arizona-state-145256805.html",
+          "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Washington-Arizona State",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:00:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "f532de3403167e3f52e9d45f"
         }
       ]
     },
@@ -105082,63 +105106,6 @@
       ]
     },
     {
-      "topicId": "topic-e5ce00f89da4955f151d5a78",
-      "inputHash": "144d94113c51f132ee79d087e07f1baa713c45a11b18ebc7223f1f3802d45ab8",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-92ca4de37cdfa1df72f8879a",
-          "url": "https://trends.google.com/trending/rss?geo=KR",
-          "title": "김태규",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "92ca4de37cdfa1df72f8879a"
-        },
-        {
-          "id": "news-92ca4de37cdfa1df72f8879a-0",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6867878_36911.html",
-          "title": "\"내란 왜 인정? 지X\"‥판결 다음날 김태규 껄껄 웃으며 방송 '막말'",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "92ca4de37cdfa1df72f8879a"
-        },
-        {
-          "id": "news-92ca4de37cdfa1df72f8879a-1",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1288600.html",
-          "title": "“내란 인정하라고 지X 지X”…국힘 김태규, 민주당에 막말",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "92ca4de37cdfa1df72f8879a"
-        },
-        {
-          "id": "news-92ca4de37cdfa1df72f8879a-2",
-          "url": "https://www.newspim.com/news/view/20261123000524",
-          "title": "[뉴스분석] 엇갈리는 '계엄 책임론'…국민의힘, 비상계엄 2년 앞두고 갑론을박",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T07:40:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "92ca4de37cdfa1df72f8879a"
-        }
-      ]
-    },
-    {
       "topicId": "topic-e5e72beb4e3c6926d3dc9e3e",
       "inputHash": "bf0823415521bb7f9a13e6dca499a69ed44cc7460483d15dc6b178d81251f43c",
       "generatedAt": "",
@@ -105917,7 +105884,7 @@
     },
     {
       "topicId": "topic-e7298ca61af46b598786c898",
-      "inputHash": "83f496eee9ee33d855536f9d9e5d3ebdf44e5d76b2b702ba2d623a32b4a2c606",
+      "inputHash": "58cbbb73b9ee1f8787e0ef3b19302ea1751d37af1f1a175afc0bed308c2637e5",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -105969,6 +105936,42 @@
           "observedAt": "2026-12-19T04:40:00Z",
           "fetchedAt": "2026-12-19T06:15:22Z",
           "observationId": "8e016e5ba4bb6aadefd6eb75"
+        },
+        {
+          "id": "obs-bbc23179ea3c5a203c5f0820",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "이언주",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bbc23179ea3c5a203c5f0820"
+        },
+        {
+          "id": "news-bbc23179ea3c5a203c5f0820-0",
+          "url": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+          "title": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bbc23179ea3c5a203c5f0820"
+        },
+        {
+          "id": "news-bbc23179ea3c5a203c5f0820-1",
+          "url": "https://www.khan.co.kr/article/202612231710001",
+          "title": "‘집권당 오만’ 외치는 청년들, ‘탄핵 정당성’만 외치는 민주당…총궐기 전 만남도 불발",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bbc23179ea3c5a203c5f0820"
+        },
+        {
+          "id": "news-bbc23179ea3c5a203c5f0820-2",
+          "url": "https://news.jtbc.co.kr/article/NB12334503",
+          "title": "\"이 정도일 줄은\" 민주당 자성론 속 겸허한 자세로",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bbc23179ea3c5a203c5f0820"
         }
       ]
     },
@@ -106714,6 +106717,63 @@
       ]
     },
     {
+      "topicId": "topic-e862253d0cfa6a288576f0c8",
+      "inputHash": "99be012072a654bc24e14330147491923c4cb3427d58b958cce01810b445eeb0",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-fe07f7c3538bc3290847bf40",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "arbroath vs inverness",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fe07f7c3538bc3290847bf40"
+        },
+        {
+          "id": "news-fe07f7c3538bc3290847bf40-0",
+          "url": "https://www.bbc.co.uk/sport/football/live/cm4gng74je51t",
+          "title": "Arbroath vs Inverness CT: Championship stats & head-to-head",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fe07f7c3538bc3290847bf40"
+        },
+        {
+          "id": "news-fe07f7c3538bc3290847bf40-1",
+          "url": "https://www.sportsmole.co.uk/football/arbroath/preview/arbroath-vs-inverness-ct-prediction-team-news-lineups_611614.html",
+          "title": "Preview: Arbroath vs Inverness Caledonian Thistle - prediction, team news, lineups",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fe07f7c3538bc3290847bf40"
+        },
+        {
+          "id": "news-fe07f7c3538bc3290847bf40-2",
+          "url": "https://www.racingpost.com/sport/football-tips/scottish-championship/football-bet-of-the-day-for-wednesday-december-23-awBTx1N1TTEv/",
+          "title": "Football Bet of the Day: Dan Childs has a 4-5 selection from the Scottish Championship",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "fe07f7c3538bc3290847bf40"
+        }
+      ]
+    },
+    {
       "topicId": "topic-e87851e18e96aa2c0e41f609",
       "inputHash": "b3f62a52d03fcd8ab6e27cb9da0e06d5de744211b4653931e3c8e76f3247bbc8",
       "generatedAt": "",
@@ -106881,6 +106941,63 @@
           "observedAt": "2026-11-25T21:00:00Z",
           "fetchedAt": "2026-11-25T22:34:33Z",
           "observationId": "de54fd1267302ed44aca63ee"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-e8bf00e895d8c5f6a2f0a3e7",
+      "inputHash": "37bf148f5ca1ad89836223fb04a418abef6546fe8a352620368a37a4981ac728",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-004128097edd87627cbfe6b3",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "title": "국가보안법 폐지",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "004128097edd87627cbfe6b3"
+        },
+        {
+          "id": "news-004128097edd87627cbfe6b3-0",
+          "url": "https://www.tongilnews.com/news/articleView.html?idxno=218640",
+          "title": "국가보안법 제정 78년, 경남에서 울려퍼빈 '아듀! 국가보안법'",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "004128097edd87627cbfe6b3"
+        },
+        {
+          "id": "news-004128097edd87627cbfe6b3-1",
+          "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=369429",
+          "title": "[이슈] 안보공백 우려에도 국보법 폐지 추진하는 범여권",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "004128097edd87627cbfe6b3"
+        },
+        {
+          "id": "news-004128097edd87627cbfe6b3-2",
+          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325315",
+          "title": "[국민청원] \"국가보안법 전면 폐지 반대\"",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "004128097edd87627cbfe6b3"
         }
       ]
     },
@@ -108934,63 +109051,6 @@
       ]
     },
     {
-      "topicId": "topic-ec74a012f99108248314326e",
-      "inputHash": "560ac6cce369da2a6e27dfe66e3238421610741ec07e6c12d669e38e0b05a980",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-94077c737b4b117841ebe907",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "jonathan blow",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "94077c737b4b117841ebe907"
-        },
-        {
-          "id": "news-94077c737b4b117841ebe907-0",
-          "url": "https://kotaku.com/gta-6s-tenebrae-lux-is-a-hilarious-parody-of-video-game-auteurs-and-a-surprisingly-good-puzzle-diversion-2000758837",
-          "title": "GTA 6′ s Tenebrae Lux Is A Hilarious Parody Of Video Game Auteurs, And A Surprisingly Good Puzzle Diversion",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "94077c737b4b117841ebe907"
-        },
-        {
-          "id": "news-94077c737b4b117841ebe907-1",
-          "url": "https://www.a90skid.com/polygon-identifies-gta-6s-johannes-zuch-as-a-jonathan-blow-parody/",
-          "title": "Polygon identifies GTA 6’s Johannes Zuch as a Jonathan Blow parody",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "94077c737b4b117841ebe907"
-        },
-        {
-          "id": "news-94077c737b4b117841ebe907-2",
-          "url": "https://insider-gaming.com/tenebrae-lux-gta-6/",
-          "title": "How to Complete the Tenebrae Lux Minigame Puzzle in GTA 6",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:20:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "94077c737b4b117841ebe907"
-        }
-      ]
-    },
-    {
       "topicId": "topic-ec8ce846c7bad6ef25e53bb2",
       "inputHash": "ea622ce7abe02c8d4abc6f6087d4d4ef8b76aab78b6575e1a40441d7950055d3",
       "generatedAt": "",
@@ -109194,6 +109254,63 @@
           "observedAt": "2026-12-08T23:20:00Z",
           "fetchedAt": "2026-12-09T00:07:36Z",
           "observationId": "b6e77e652e00c110bf591d33"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-ecb9b2356312793cab2f5407",
+      "inputHash": "ed066dd95a07c75aa3e47e09cfaf7794fd31027af3a6e9415cfb7e221678a6df",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-e32a696076aed47b6409d6c0",
+          "url": "https://trends.google.com/trending/rss?geo=US",
+          "title": "arianna roberson",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "e32a696076aed47b6409d6c0"
+        },
+        {
+          "id": "news-e32a696076aed47b6409d6c0-0",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/soulmate-cooper-flagg-receives-adorable-160139694.html",
+          "title": "“My Soulmate” – Cooper Flagg Receives Adorable Birthday Wish From Girlfriend Arianna Roberson as Mavs Star Turns 20",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "e32a696076aed47b6409d6c0"
+        },
+        {
+          "id": "news-e32a696076aed47b6409d6c0-1",
+          "url": "https://heavy.com/sports/nba/dallas-mavericks/mavericks-cooper-flagg-girlfriend/",
+          "title": "Mavericks Star Cooper Flagg’s Girlfriend Turns Heads on His Birthday",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "e32a696076aed47b6409d6c0"
+        },
+        {
+          "id": "news-e32a696076aed47b6409d6c0-2",
+          "url": "https://www.sportskeeda.com/basketball/news-most-perfect-human-cooper-flagg-s-girlfriend-arianna-roberson-shares-intimate-moments-with-heartfelt-message-on-mavericks-star-s-birthday",
+          "title": "\"Most perfect human\" - Cooper Flagg's Girlfriend Arianna Roberson Shares Intimate Moments And Heartfelt Message On Mavericks Star's Birthday",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "e32a696076aed47b6409d6c0"
         }
       ]
     },
@@ -111088,63 +111205,6 @@
       ]
     },
     {
-      "topicId": "topic-f259e1a631cf547eec8371d7",
-      "inputHash": "ada686f7d18a41a440cfe7421585ff0c002a1af10c31fe3a2de4cbc6bb8f3b18",
-      "generatedAt": "",
-      "provider": "none",
-      "model": "",
-      "status": "unavailable",
-      "overview": {
-        "text": "この話題のAI解説はまだ生成されていません。",
-        "kind": "interpretation",
-        "evidenceIds": []
-      },
-      "contexts": [],
-      "attention": null,
-      "marketing": null,
-      "caveats": [
-        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
-      ],
-      "evidence": [
-        {
-          "id": "obs-ec368f3a7af1dd5beae2e3f8",
-          "url": "https://trends.google.com/trending/rss?geo=JP",
-          "title": "山本耕史",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec368f3a7af1dd5beae2e3f8"
-        },
-        {
-          "id": "news-ec368f3a7af1dd5beae2e3f8-0",
-          "url": "https://news.yahoo.co.jp/pickup/6603688",
-          "title": "山本耕史 妻と来るスタバ前でイベ",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec368f3a7af1dd5beae2e3f8"
-        },
-        {
-          "id": "news-ec368f3a7af1dd5beae2e3f8-1",
-          "url": "https://mainichi.jp/articles/20261123/orc/00m/200/104000c",
-          "title": "オリコンニュース：中村倫也、ヤクザ役に苦笑い「この童顔の虫も掴んで窓から逃がす男に…」 白石監督らしいキャストに",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec368f3a7af1dd5beae2e3f8"
-        },
-        {
-          "id": "news-ec368f3a7af1dd5beae2e3f8-2",
-          "url": "https://www.sankei.com/article/20261123-25DDY5SVLZPQFHPRGAWLCLKE6A/?outputType=theme_oriconnews",
-          "title": "蒔田彩珠、『探偵はBARにいる』撮影の感想は「おいしかった」 “ツアコン”大泉洋のアテンドに感謝",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:50:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "ec368f3a7af1dd5beae2e3f8"
-        }
-      ]
-    },
-    {
       "topicId": "topic-f266db9d1d12d66034642555",
       "inputHash": "e7354ccf2bc9332cb8fa54cbdf66f90e6b0682edf6530f192ea39bdb65bf40f0",
       "generatedAt": "",
@@ -111741,6 +111801,63 @@
           "observedAt": "2026-12-08T23:00:00Z",
           "fetchedAt": "2026-12-09T00:07:36Z",
           "observationId": "c9da024a2b490c34e3cf22d6"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-f3b4a8204f851b7d696bcb15",
+      "inputHash": "8835cf15a9826b230e0a9193865b4fe195968aec8e673a32cec697b25c4f9363",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-4ab4934c58cca4b69bbdfaba",
+          "url": "https://trends.google.com/trending/rss?geo=GB",
+          "title": "michael sheen",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "4ab4934c58cca4b69bbdfaba"
+        },
+        {
+          "id": "news-4ab4934c58cca4b69bbdfaba-0",
+          "url": "https://uk.news.yahoo.com/swindon-star-announces-surprise-christmas-075942026.html",
+          "title": "Swindon star announces surprise Christmas TV appearance",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "4ab4934c58cca4b69bbdfaba"
+        },
+        {
+          "id": "news-4ab4934c58cca4b69bbdfaba-1",
+          "url": "https://www.dailystar.co.uk/tv/coronation-street-fans-say-week-38001851",
+          "title": "Coronation Street fans say 'week made' as favourite swaps Cobbles for BBC show",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "4ab4934c58cca4b69bbdfaba"
+        },
+        {
+          "id": "news-4ab4934c58cca4b69bbdfaba-2",
+          "url": "https://www.manchestereveningnews.co.uk/news/tv/coronation-streets-eva-price-star-35085828",
+          "title": "Coronation Street's Eva Price star joins BBC show after being 'done' on cobbles for 2026",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T19:20:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "4ab4934c58cca4b69bbdfaba"
         }
       ]
     },
@@ -114062,7 +114179,7 @@
     },
     {
       "topicId": "topic-f924f1300ca960c1cd1e4723",
-      "inputHash": "8eed08cbaf4803c78105ee25aa057935a4183986aeb70e1ef9b7dd23ae503c31",
+      "inputHash": "ee2e0fe5a3412db03582130b9cfc1f241000039473171e1045b1b4f4b237b96b",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -114079,42 +114196,6 @@
         "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
       ],
       "evidence": [
-        {
-          "id": "obs-06e41ae96e41e0907260b3a9",
-          "url": "https://trends.google.com/trending/rss?geo=US",
-          "title": "claudia sheinbaum",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "06e41ae96e41e0907260b3a9"
-        },
-        {
-          "id": "news-06e41ae96e41e0907260b3a9-0",
-          "url": "https://www.jornada.com.mx/noticia/2026/11/22/politica/-claudia-sheinbaum-comparte-video-de-una-clase-de-chi-kung-en-china",
-          "title": "Claudia Sheinbaum comparte video de una clase de Chi kung en China",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "06e41ae96e41e0907260b3a9"
-        },
-        {
-          "id": "news-06e41ae96e41e0907260b3a9-1",
-          "url": "https://www.vietnam.vn/es/quan-chuc-tham-gia-apec-dao-pho-tham-quyen-trai-nghiem-thai-cuc-quyen",
-          "title": "Los funcionarios de APEC pasean por Shenzhen y practican tai chi.",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "06e41ae96e41e0907260b3a9"
-        },
-        {
-          "id": "news-06e41ae96e41e0907260b3a9-2",
-          "url": "https://www.proceso.com.mx/nacional/2026/11/22/aprovecha-sheinbaum-su-viaje-a-china-para-practicar-chi-kung-384175.html",
-          "title": "Sheinbaum aprovecha su viaje a China para practicar Chi Kung",
-          "source": "google-trends",
-          "observedAt": "2026-11-23T08:30:00Z",
-          "fetchedAt": "2026-11-23T09:08:25Z",
-          "observationId": "06e41ae96e41e0907260b3a9"
-        },
         {
           "id": "obs-2eed0e95362c0b7b98da26ec",
           "url": "https://trends.google.com/trending/rss?geo=US",
@@ -116267,7 +116348,7 @@
     },
     {
       "topicId": "topic-ff05e8505859318135b6424c",
-      "inputHash": "379cd99ef9d83b42167cb705d71392b5ca2e7d14593791477bb97fc4d1a3e962",
+      "inputHash": "30aa498c65c779a7952fcce5d147aae7da3f077829f08ca166099df15277b928",
       "generatedAt": "",
       "provider": "none",
       "model": "",
@@ -116319,6 +116400,42 @@
           "observedAt": "2026-12-22T16:00:00Z",
           "fetchedAt": "2026-12-22T19:55:27Z",
           "observationId": "a50ac063900f35d38a0c6d08"
+        },
+        {
+          "id": "obs-bba8436c1190ad50b0bbf418",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "クリスヘムズワース",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bba8436c1190ad50b0bbf418"
+        },
+        {
+          "id": "news-bba8436c1190ad50b0bbf418-0",
+          "url": "https://www.vogue.co.jp/article/chris-hemsworth-speaks-after-thor-fate-avengers-doomsday",
+          "title": "クリス・ヘムズワース、『アベンジャーズ／ドゥームズデイ』の新記録に感謝のメッセージ",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bba8436c1190ad50b0bbf418"
+        },
+        {
+          "id": "news-bba8436c1190ad50b0bbf418-1",
+          "url": "https://news.yahoo.co.jp/articles/1d1f34fae597622d55ab724e511fff910196bcfa",
+          "title": "アベンジャーズ／ドゥームズデイ＞クリス・エヴァンスとクリス・ヘムズワース、2人のアベンジャーズが「俺たちも今や長老側」 撮影振り返る（MANTANWEB）",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bba8436c1190ad50b0bbf418"
+        },
+        {
+          "id": "news-bba8436c1190ad50b0bbf418-2",
+          "url": "https://marvel-guide.com/avengers/steve-rogers",
+          "title": "スティーブ・ロジャースはなぜ戻ってきた？エンドゲーム後の時系列と息子の謎",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T15:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "bba8436c1190ad50b0bbf418"
         }
       ]
     },
@@ -116490,6 +116607,63 @@
           "observedAt": "2026-11-28T18:40:00Z",
           "fetchedAt": "2026-11-28T20:56:39Z",
           "observationId": "990dfea2f420e5c00d6f8d35"
+        }
+      ]
+    },
+    {
+      "topicId": "topic-ff52a4dcd1953ce52d2f6a54",
+      "inputHash": "43683a431a7c0a5dca219d928a06e68a45f6c75fc819526acd1e99cb41ba47a0",
+      "generatedAt": "",
+      "provider": "none",
+      "model": "",
+      "status": "unavailable",
+      "overview": {
+        "text": "この話題のAI解説はまだ生成されていません。",
+        "kind": "interpretation",
+        "evidenceIds": []
+      },
+      "contexts": [],
+      "attention": null,
+      "marketing": null,
+      "caveats": [
+        "新しいAI解説の自動生成用LLMは未接続です。関連記事を直接確認できます。"
+      ],
+      "evidence": [
+        {
+          "id": "obs-9b96b50ec7d76dfc76a4ad96",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "title": "poll ai",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9b96b50ec7d76dfc76a4ad96"
+        },
+        {
+          "id": "news-9b96b50ec7d76dfc76a4ad96-0",
+          "url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
+          "title": "You Can Trust Us: Established Media’s Edge in the AI Age",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9b96b50ec7d76dfc76a4ad96"
+        },
+        {
+          "id": "news-9b96b50ec7d76dfc76a4ad96-1",
+          "url": "https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/",
+          "title": "AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9b96b50ec7d76dfc76a4ad96"
+        },
+        {
+          "id": "news-9b96b50ec7d76dfc76a4ad96-2",
+          "url": "https://www.morningbrew.com/stories/everyone-is-tiring-of-ai-content-especially-gen-z",
+          "title": "Everyone is tiring of AI content, especially Gen Z",
+          "source": "google-trends",
+          "observedAt": "2026-12-23T16:10:00Z",
+          "fetchedAt": "2026-12-23T19:36:43Z",
+          "observationId": "9b96b50ec7d76dfc76a4ad96"
         }
       ]
     },
